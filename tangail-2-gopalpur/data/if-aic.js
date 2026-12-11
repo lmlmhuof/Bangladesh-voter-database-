@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:aic"]={"aicho":[6035,1,1,1,784,914,1074,149]};

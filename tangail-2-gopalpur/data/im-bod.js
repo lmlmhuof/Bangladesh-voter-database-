@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:bod"]={"boddhona":[1651],"bodorono":[1655,1851,2165,137602,30588],"bodo":[15323,24626,114359],"bodorennocha":[23040],"bodi":[31165,125777],"bodoronnaharo":[68858],"bodiyo":[154412],"bodorennosa":[188829]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:pir"]={"pirina":[5601],"pirota":[9421],"piro":[22861,36617,65261],"pirosila":[57186],"pirorani":[168871]};

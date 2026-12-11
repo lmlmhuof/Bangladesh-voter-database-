@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:adl"]={"adlpa":[62440],"adlpotya":[63587],"adlo":[64231,120291],"adlotya":[184595]};

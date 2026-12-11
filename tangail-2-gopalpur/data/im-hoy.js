@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:hoy"]={"hoyo":[33441,75238]};

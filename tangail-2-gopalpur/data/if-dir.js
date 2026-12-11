@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:dir"]={"direddho":[24980,141267],"direno":[42073,5,41153]};

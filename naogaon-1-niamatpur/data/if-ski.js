@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ski"]={"skiso":[50391,1395,64481,8044],"skisho":[72456]};

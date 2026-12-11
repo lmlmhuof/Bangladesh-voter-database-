@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:nai"]={"naimo":[3229,40623,10464,75910,8948,8859],"naiyo":[139775],"naimulo":[177538]};

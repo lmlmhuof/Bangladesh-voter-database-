@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:pai"]={"pairo":[10320,459],"painto":[36436],"paiko":[65121,43,90],"pailina":[128427],"pairino":[154935],"pairono":[166913,1860,2059,991,366,7042],"painno":[188059],"painuro":[211250,627,768]};

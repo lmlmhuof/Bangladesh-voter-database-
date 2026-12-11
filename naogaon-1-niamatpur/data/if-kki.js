@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:kki"]={"kki":[46285],"kkiro":[65394]};

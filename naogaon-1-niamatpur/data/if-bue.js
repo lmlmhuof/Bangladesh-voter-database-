@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:bue"]={"bueddhostoro":[34734,1,1,1,7,1,332,9725,6466,8387,87,1759,11916,4431,33624,65076,20045,2535,3614,85,18],"bueddhorostoro":[35039],"bueddhosboro":[62257,60416],"bueddhoshoro":[198650,3620]};

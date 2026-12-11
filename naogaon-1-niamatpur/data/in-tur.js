@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:tur"]={"turofano":[2648],"turiyo":[7977],"turina":[44051],"turasho":[79975],"turago":[83256],"turojauno":[95708,9068,6155],"turoki":[157188],"turofono":[159157],"turofuno":[208377],"turo":[212147],"turamono":[213658]};

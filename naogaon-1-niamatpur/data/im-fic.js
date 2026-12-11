@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:fic"]={"fichi":[27309,78332]};

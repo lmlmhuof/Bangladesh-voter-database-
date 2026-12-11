@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ret"]={"rettamo":[16280,26146,1719,59556,3807,1174],"rettanuro":[134227,629],"rettanulo":[134314],"retiyo":[138650,52715]};

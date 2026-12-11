@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ety"]={"etyatoyo":[4035,182,33740,86991],"etyotoyo":[4092],"etyantoripo":[57300]};

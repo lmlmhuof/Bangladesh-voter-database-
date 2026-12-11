@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:asm"]={"asmajano":[160007,18,3,3]};

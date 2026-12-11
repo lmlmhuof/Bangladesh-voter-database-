@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ina"]={"inaye":[15024],"inatulpotya":[40308],"ina":[45318,1714,2,9547,43,4,183735],"inajomo":[51660],"inato":[169521],"inatulotya":[210412]};

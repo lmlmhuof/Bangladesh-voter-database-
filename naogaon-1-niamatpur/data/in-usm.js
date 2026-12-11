@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:usm"]={"usmulo":[80271,95064,5483],"usmono":[106191],"usmoro":[137217,9118,11504,51834,10],"usmatuno":[193721]};

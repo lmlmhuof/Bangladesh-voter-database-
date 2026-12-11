@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:bog"]={"bogomo":[17153,56035,77454,9750],"boga":[98549,28329],"bogirono":[105534],"bogi":[116709,10711],"bogiyo":[122759,1953],"boginuro":[197762]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ngm"]={"ngmamano":[25621,46229,21786,126,9494,3834,23755,40491]};

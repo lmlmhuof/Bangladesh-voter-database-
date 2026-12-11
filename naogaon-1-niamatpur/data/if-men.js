@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:men"]={"mena":[880,152247],"menna":[9887],"mengga":[37966,1031,508,199,1798],"mentaso":[86126],"menono":[87035,801],"meno":[122130],"mentosho":[122794],"menoda":[163952],"menggalo":[192584,1,1,2],"mengmomo":[193815]};

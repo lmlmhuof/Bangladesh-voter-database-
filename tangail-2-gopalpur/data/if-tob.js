@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:tob"]={"tobaroko":[16429,87332,66389,51840,5794,821,4967,5460],"tobiboro":[25869],"tobaro":[53189,174910],"tobu":[150054],"tobarako":[235596]};

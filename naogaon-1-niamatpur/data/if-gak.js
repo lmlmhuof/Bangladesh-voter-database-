@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:gak"]={"gakro":[77944,23249,9986,22298,82108,1768],"gakroro":[126590,33732]};

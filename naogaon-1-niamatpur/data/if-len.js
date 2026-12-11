@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:len"]={"lenggono":[8042,2,2]};

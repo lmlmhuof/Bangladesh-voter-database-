@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:dot"]={"doteta":[7559],"dota":[10908,1],"dotto":[12361,54726,101974,29548],"dotyasa":[35143,24596,132020,421,12406],"dotyakra":[65397],"dotyasya":[72528,123174,1451,1],"dotyagono":[80774],"dotyosya":[188539],"doto":[198780,245,96]};

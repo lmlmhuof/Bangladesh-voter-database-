@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:moe"]={"moelpa":[44606,52294],"moettafa":[97051],"moe":[143137,6271]};

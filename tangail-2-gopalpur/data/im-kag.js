@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:kag"]={"kagrono":[4490,142443,610],"kagruni":[40690],"kagoji":[71021]};

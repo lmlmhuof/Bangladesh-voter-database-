@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:bou"]={"bouni":[9547,90148,14419,1300,5,594,57274],"bourati":[12038],"bousorono":[149304],"bourani":[167843],"boudi":[188320]};

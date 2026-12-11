@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:suy"]={"suyotyo":[5429,56843,42608],"suyeityobala":[15450],"suyo":[19789,64716,1,6615,6406],"suyuibanu":[24709],"suyomini":[30129],"suyui":[56537,4458,3872,129787],"suyminiyo":[77644],"suyeida":[96492,75236,5566,657,24],"suyityo":[98546,39746],"suyeiamuni":[124944],"suyuibala":[133619],"suyi":[138719,34207,272],"suyeda":[171275]};

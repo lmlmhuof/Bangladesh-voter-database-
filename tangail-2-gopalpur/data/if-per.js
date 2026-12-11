@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:per"]={"peri":[24412,201,59301]};

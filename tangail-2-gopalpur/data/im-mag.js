@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:mag"]={"magrono":[74076,5994,36638,27,1574,43845]};

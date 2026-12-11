@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:efa"]={"efajuddhino":[723,118336,1,33125],"efajuiddhono":[1622,108243,17221,24856,2],"efajo":[2247,1,9066,90702,11,50665],"efajulo":[11340],"efatulpaho":[134893],"efatulpa":[155796],"efatulotya":[157577,1,54,16386,14]};

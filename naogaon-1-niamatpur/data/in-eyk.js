@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:eyk"]={"eyka":[126634,89500]};

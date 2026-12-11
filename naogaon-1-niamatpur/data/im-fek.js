@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:fek"]={"feki":[8793,316,89,141790,261,12],"feko":[9570,66],"fekoni":[79085,19,35802,65],"fekono":[84676],"fekiyo":[152955,230]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ehe"]={"ehetoshamo":[7063],"ehesano":[97060,80979],"eheteshamulo":[114208,56495],"eherojano":[152455],"ehechano":[177378]};

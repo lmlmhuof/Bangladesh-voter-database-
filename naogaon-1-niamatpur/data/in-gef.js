@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:gef"]={"gefari":[14004,91061,5202,8033,5112]};

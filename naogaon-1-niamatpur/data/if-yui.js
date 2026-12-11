@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:yui"]={"yuishto":[130543,67876],"yuiddhotiro":[199852,1175]};

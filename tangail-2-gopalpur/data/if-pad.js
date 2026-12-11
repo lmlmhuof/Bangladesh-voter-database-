@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:pad"]={"paditotyo":[16732],"pado":[70686,84967]};

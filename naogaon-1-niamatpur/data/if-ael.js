@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ael"]={"aelpolo":[73090,19029]};

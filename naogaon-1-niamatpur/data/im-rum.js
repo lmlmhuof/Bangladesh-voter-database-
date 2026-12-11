@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:rum"]={"rumini":[72820,42097,40,19]};

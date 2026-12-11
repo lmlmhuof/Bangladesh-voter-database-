@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:eng"]={"engmomo":[130672,22034],"enggu":[145730,79639]};

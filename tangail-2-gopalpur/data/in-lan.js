@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:lan"]={"laniyo":[55158],"lanoju":[99463]};

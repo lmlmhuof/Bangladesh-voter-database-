@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:sij"]={"sijano":[22791,1399,8199,89185,13956,2912,44205,5925,13887,22207],"sijaro":[25201,138754],"sijono":[63726,64635],"sijana":[68024],"sijodatulo":[118635],"sijabo":[134848,286],"sijanuro":[215067]};

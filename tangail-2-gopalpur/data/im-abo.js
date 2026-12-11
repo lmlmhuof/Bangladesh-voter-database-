@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:abo"]={"abojano":[17761,4130,97090,46272,27151,42153,1,3],"abojuno":[69967],"abochuno":[92593],"abochono":[123300],"abotono":[141141],"abodino":[148539],"abochano":[177178],"aboda":[211803],"abono":[220109],"abojana":[234539]};

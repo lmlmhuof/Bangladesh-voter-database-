@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:nan"]={"nangoki":[8192],"nanoki":[104356],"nanodi":[129351,81],"nangogi":[215841,1,1,1,3,1099]};

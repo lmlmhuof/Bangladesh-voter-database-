@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ral"]={"ralo":[13124,11843,30380],"ralpani":[31427,6158,83708,43501,75455]};

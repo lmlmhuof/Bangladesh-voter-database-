@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:tta"]={"ttano":[42074]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:gom"]={"gomoli":[30934],"gomiramo":[31509],"gomo":[39739,59298],"gomejo":[88269,630,857],"gomeno":[98341],"gomiro":[195767,9630]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:apn"]={"apni":[127222,1,2]};

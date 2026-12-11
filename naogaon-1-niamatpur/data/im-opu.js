@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:opu"]={"opuchi":[3869,31509,57205,76262],"opujano":[65984,112179,13823]};

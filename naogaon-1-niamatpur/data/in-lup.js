@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:lup"]={"lupasho":[26515],"lupa":[76792,13786,77638]};

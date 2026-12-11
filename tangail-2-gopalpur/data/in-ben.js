@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ben"]={"benuyo":[7536,204961],"benojiro":[16940,9588,73219,13315],"bendocho":[19444,8641,502,26803,26672,4867,81330,19244,22533,300],"benojinara":[25146],"bendojo":[61631],"benimadhobo":[83958],"benuka":[113975],"bendo":[154194,73411],"benera":[207894],"bengkaro":[219688],"beni":[232612]};

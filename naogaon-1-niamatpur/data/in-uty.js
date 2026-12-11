@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:uty"]={"utyomo":[39548,57052]};

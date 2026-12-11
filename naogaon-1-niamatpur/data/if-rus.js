@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:rus"]={"rusngmamano":[167453,8117,8006]};

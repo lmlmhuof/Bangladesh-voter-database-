@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:inn"]={"innato":[19672,446,114004,46299],"innoto":[139366,39176]};

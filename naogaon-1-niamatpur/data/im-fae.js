@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:fae"]={"faeshta":[20694,51046,39474,1,233,93895],"faengka":[104493],"fae":[111213],"faesta":[123467,41294],"faechcha":[133749],"faeshtarakki":[206361]};

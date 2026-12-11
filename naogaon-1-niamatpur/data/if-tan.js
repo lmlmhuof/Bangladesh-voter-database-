@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:tan"]={"tanojiro":[28059,132546,629],"tanojimo":[35377,40900],"tanorachanono":[43442],"tanobirolo":[53303],"tanoti":[58608,303,715,9,1,3,135,131936,149,16,60],"tanosuroddhino":[74703],"taniboro":[74898],"tangola":[81531],"tanorapodo":[107040],"tangmamulo":[112954,590],"tanesho":[118443,17175],"tanochero":[157945],"tanojila":[211603]};

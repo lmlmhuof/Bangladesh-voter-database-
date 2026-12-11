@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:oes"]={"oeshtamini":[95532],"oeshta":[98573,94401,858,4743,431,2,1],"oeshtamala":[167673],"oesmoja":[180128,19695,25],"oeshtabala":[193845,5211,10]};

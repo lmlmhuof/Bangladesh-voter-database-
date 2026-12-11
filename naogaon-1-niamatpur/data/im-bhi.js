@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:bhi"]={"bhiktodasi":[4053],"bhiketariyo":[4421],"bhino":[7850],"bhikhoni":[8006,1543,105398],"bhikto":[10489,24,4116,21300,9488,14473,13947,193,53,49917,58647,16083],"bhinostoriyo":[18100],"bhisomi":[36148,26056],"bhikoni":[39980,46424,11326,2054,702,109],"bhikho":[97992],"bhirki":[126241],"bhidi":[129328,30985]};

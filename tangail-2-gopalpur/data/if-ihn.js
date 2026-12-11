@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ihn"]={"ihnolpaho":[11189,1042,389,1361,76651,26529,48415],"ihnola":[20340,337],"ihnolotyaho":[27096],"ihnolotya":[65072,16048],"ihnolpa":[83595],"ihno":[85657,57229]};

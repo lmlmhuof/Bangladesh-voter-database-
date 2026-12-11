@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:los"]={"losumo":[36500,24123,137269],"losima":[214648]};

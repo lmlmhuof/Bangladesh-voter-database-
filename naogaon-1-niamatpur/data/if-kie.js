@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:kie"]={"kieshta":[48802,15,29413,1,346,1,1,7,3]};

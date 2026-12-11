@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ois"]={"oistoni":[12883,152414,16933,1074,7445,5327],"oiso":[120975],"oisboka":[190331],"oisbokachorono":[199447],"oisboni":[207810,1]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ghe"]={"ghetoka":[32093],"ghero":[122100],"gherolo":[125813],"ghedu":[184362,1881],"ghepu":[211715]};

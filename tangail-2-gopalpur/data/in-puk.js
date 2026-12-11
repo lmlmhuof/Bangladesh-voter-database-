@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:puk"]={"pukkiruma":[10946,8327,38672,25795,42909,40541,4,25816]};

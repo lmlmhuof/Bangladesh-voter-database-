@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ump"]={"umpa":[64757,34900]};

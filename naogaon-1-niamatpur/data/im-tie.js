@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:tie"]={"tielpaki":[23563],"tiekta":[138775]};

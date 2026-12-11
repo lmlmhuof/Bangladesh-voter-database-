@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ghi"]={"ghiyo":[23252,12295,20068,5941,91654,8517,44598,1265,4643],"ghinggo":[27929],"ghini":[30264,56,5969],"ghitro":[35952],"ghino":[52119],"ghiuno":[73088],"ghioyo":[88896],"ghiye":[99983,68,67876],"ghima":[124094],"ghio":[127467],"ghirimono":[165781],"ghittono":[209433]};

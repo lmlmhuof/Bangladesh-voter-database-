@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ipr"]={"iproyo":[364,43095,15819,74504,95483],"ipronso":[16137,169552],"iprotisho":[213299]};

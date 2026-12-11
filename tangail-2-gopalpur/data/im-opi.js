@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:opi"]={"opijano":[9638],"opiyo":[114225]};

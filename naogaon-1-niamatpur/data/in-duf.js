@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:duf"]={"dufori":[13057,10048]};

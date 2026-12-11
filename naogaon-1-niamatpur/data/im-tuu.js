@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:tuu"]={"tuu":[84989,37,7871,20557]};

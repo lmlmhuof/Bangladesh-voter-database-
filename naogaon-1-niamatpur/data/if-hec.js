@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:hec"]={"hechamuddhino":[49205],"hechamuiddhono":[54690,35341],"hechamiddhono":[55762,1,1,899,380,5646],"hecha":[91149],"hechako":[181696]};

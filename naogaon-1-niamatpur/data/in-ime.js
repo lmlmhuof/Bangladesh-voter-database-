@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ime"]={"imera":[105423,13393]};

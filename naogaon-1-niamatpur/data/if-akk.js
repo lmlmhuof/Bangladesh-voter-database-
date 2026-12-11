@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:akk"]={"akkacho":[87959,67068,34792]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:lin"]={"linomini":[8134,21179],"lino":[26216,2926],"lina":[82271,106244]};

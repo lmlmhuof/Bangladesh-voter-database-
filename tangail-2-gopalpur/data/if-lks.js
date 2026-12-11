@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:lks"]={"lksomoro":[113844,6,18603]};

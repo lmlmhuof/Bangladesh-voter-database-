@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:kun"]={"kunduu":[67480,5830]};

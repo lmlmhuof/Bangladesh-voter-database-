@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:fog"]={"fogodo":[5798,50295],"fogeno":[9589,449,13562],"fogoduso":[100764,48,28],"foga":[142391]};

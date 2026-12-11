@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:pig"]={"pigrorani":[4760],"pigroro":[69352,2340,93775],"pigrora":[97708]};

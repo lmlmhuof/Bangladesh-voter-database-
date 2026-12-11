@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:nad"]={"nadu":[82643,27200,15011,102472],"nadhuramo":[124611],"nado":[151489],"nadero":[178404,318,29428,104,1,1]};

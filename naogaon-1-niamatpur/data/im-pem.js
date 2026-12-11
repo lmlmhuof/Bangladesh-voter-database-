@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:pem"]={"pemorakki":[31815],"pemo":[125465],"pemu":[193867]};

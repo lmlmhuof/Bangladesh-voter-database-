@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:kir"]={"kirono":[368,28969],"kiriti":[43014,27021],"kiramoto":[66663],"kirochono":[159826]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ind"]={"indadulo":[47464,10774,12840]};

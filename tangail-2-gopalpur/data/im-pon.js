@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:pon"]={"ponochirono":[5269],"poninchara":[24389],"pona":[83916],"ponocho":[232661],"poncho":[233925]};

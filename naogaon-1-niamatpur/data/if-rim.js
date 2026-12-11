@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:rim"]={"rimono":[48887,40427,14161],"rimestoro":[165405]};

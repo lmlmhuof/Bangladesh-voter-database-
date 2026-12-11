@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:aip"]={"aipno":[105969,26620,17]};

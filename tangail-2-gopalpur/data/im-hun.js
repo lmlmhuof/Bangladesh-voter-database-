@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:hun"]={"hungkori":[38,174091],"hundori":[26363],"hungkuri":[51846,49508,50154],"hungku":[74390],"hungkuro":[87400],"hungkurojano":[105938],"hunila":[188811]};

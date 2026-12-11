@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:yos"]={"yoshobonto":[12200,2],"yoshai":[38551],"yosono":[39964],"yoshta":[45317],"yosefo":[91070,1,2730,34385],"yoshti":[115640],"yoshefo":[120761,4006,4,34,3606,12008],"yosodo":[134232],"yoshodo":[141084],"yoshedo":[142590],"yoshepo":[152311,10],"yoshodho":[163973,1],"yoshoda":[198987]};

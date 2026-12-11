@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:pok"]={"poko":[21285,140756,55859],"pokolo":[26129,51490],"pokomini":[129210,32754]};

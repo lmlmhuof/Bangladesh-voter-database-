@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:fuj"]={"fuja":[29811,341,44189,14283,76594,3736]};

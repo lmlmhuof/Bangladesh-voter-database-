@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:mue"]={"muenggali":[1883,480,8]};

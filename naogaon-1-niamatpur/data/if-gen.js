@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:gen"]={"genonatho":[958],"gena":[7845,28053,4580,4229,48222,23074,67947,653],"genda":[13363,71810],"genoda":[22043,46049],"geneddhonatho":[35069],"genodu":[55175],"geno":[59175],"gendoko":[62321,8583,279],"gengga":[98669,18],"geneddho":[129906,11],"geni":[172627]};

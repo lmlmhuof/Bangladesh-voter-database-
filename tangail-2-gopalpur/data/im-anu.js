@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:anu"]={"anuri":[6557,79095,131132],"anuro":[7572,146100],"anura":[50286],"anufa":[80608],"anuyo":[184410],"anurani":[210000,1,11]};

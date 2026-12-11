@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ola"]={"olamo":[125998,55998,4,1020]};

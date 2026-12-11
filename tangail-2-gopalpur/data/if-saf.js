@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:saf"]={"safiuro":[9153],"safajo":[30433],"safolu":[73717],"safi":[112998],"safuro":[122502],"safato":[161347],"safacho":[209180]};

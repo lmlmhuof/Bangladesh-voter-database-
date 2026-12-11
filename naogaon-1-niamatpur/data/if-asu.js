@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:asu"]={"asuiddhono":[509],"asuddhino":[663,497,23,892],"asu":[7563,20384,13,43757,6740,61828,498,2280,31189,17209,15655,44,321,5471,2,1,1,1,5,2],"asulpotya":[63309],"asulpaho":[73670],"asula":[82348],"asuroddhino":[136644],"asuyo":[168527],"asuriddhono":[192819],"asumalo":[206198],"asurono":[217580]};

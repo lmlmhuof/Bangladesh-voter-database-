@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:gea"]={"geanodo":[63092,22]};

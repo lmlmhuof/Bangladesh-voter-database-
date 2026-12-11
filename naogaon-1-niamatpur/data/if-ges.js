@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ges"]={"gesaro":[54273,101542],"gesboro":[81529,128558],"gesho":[94490],"ges":[99954,352],"geshta":[114264,1,41,208,9186],"gesaroddhino":[174462]};

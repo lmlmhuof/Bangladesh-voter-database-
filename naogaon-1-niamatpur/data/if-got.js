@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:got"]={"goti":[12519,20211,32863,331,34251,14740,76425,3462,421,112,5879],"gotulo":[31198],"gotiramo":[39953,125843],"gotishekho":[40398],"gotyanosaho":[81823],"gotyano":[91171,5],"gotyadono":[113592],"gotti":[121293],"gotyaneddhonatho":[122636],"gotomo":[194640],"gotishaha":[195158,3,54],"gotishaho":[200009,2039],"gotyana":[205600]};

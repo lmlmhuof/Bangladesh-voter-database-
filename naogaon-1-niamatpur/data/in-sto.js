@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:sto"]={"storola":[26785],"stori":[27959,25213,21419,6137,1011,17259,107,1401,56398,11653],"storoshoti":[29805,65872,43780],"storosoti":[82728,17356],"storodhoni":[100576],"storolota":[116667],"storostoti":[124879,48433],"storosboti":[183236]};

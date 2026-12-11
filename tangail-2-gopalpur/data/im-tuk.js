@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:tuk"]={"tukotuki":[118900],"tuki":[118900],"tukomona":[157618],"tukori":[161721],"tukiko":[224139,1]};

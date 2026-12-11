@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:aib"]={"aibabu":[40243],"aiburo":[69641,85,28046,86252,80],"aibubo":[81409],"aibo":[104948],"aibdoso":[133252]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:oks"]={"okshoyo":[33385,3253,24728,50985],"oksharani":[58871],"oksha":[154144]};

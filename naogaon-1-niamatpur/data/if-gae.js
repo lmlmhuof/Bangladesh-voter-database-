@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:gae"]={"gaenggayo":[94455]};

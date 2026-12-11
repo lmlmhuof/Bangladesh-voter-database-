@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:tta"]={"tta":[404,108749],"ttano":[41657],"ttara":[124299]};

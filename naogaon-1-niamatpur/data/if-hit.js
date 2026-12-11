@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:hit"]={"hitila":[3780],"hiteno":[34965,1160,2273,716,70202,67094]};

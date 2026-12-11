@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:oen"]={"oentosho":[43667],"oengkoso":[73295],"oengga":[100568],"oentono":[124648]};
