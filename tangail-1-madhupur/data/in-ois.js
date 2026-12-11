@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ois"]={"oisboka":[24289,227187],"oishi":[24871,2712,6002,299,104,7,6213,48124,5582,3274,123826,37415,7924],"oistoryotyo":[55125,114483,38605],"oistorajo":[169694],"oistoriyo":[170233,112,21],"oisti":[170306],"oishtona":[182618],"oishiyo":[192196],"oistoryo":[211094],"oistoni":[242689],"oisto":[267191]};

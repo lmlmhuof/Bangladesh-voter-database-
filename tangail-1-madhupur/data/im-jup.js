@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:jup"]={"jupola":[220723,25]};

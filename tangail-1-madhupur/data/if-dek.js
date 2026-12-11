@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:dek"]={"dekonatho":[125797,453],"dekosono":[186080,272,500],"deksha":[257707]};

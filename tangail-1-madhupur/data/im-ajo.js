@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ajo"]={"ajomina":[21711,82,303,16533],"ajotoli":[25609],"ajomeri":[40510,121,10153,151616,42028],"ajo":[98417,777,32433],"ajolima":[152310],"ajoto":[186451,75786],"ajorono":[215367,6560],"ajobas":[227575,400],"ajomiri":[230418],"ajonuri":[243813]};

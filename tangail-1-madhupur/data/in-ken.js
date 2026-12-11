@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ken"]={"kenedi":[166210,17542,66371],"keniyo":[183119,83351],"kenti":[225967],"keneto":[242558]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:sis"]={"sishnota":[7154,13084,1658,4778,868,168,69591,63592,35,58,8104,687,1,95751],"sisona":[25125],"sisiliyo":[159742,82014,9080],"sisototyo":[185168],"sisamango":[219884,29397],"sisomango":[221088],"sisosango":[264787]};

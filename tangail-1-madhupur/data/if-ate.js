@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ate"]={"ateddho":[218190]};

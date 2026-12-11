@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ana"]={"anamo":[18306],"anano":[70967],"anachero":[75142],"anarolo":[161648],"anaro":[164573,323,11839],"anacharo":[244624,15749],"anacho":[247130],"anamoto":[257750],"anasho":[263398]};

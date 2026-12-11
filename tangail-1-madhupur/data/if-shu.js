@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:shu"]={"shuro":[28252,21500,59737,44755,39405,36879,9656,7564],"shu":[29906,32718],"shuresho":[52031],"shungkuro":[92679],"shuenyoro":[220553]};

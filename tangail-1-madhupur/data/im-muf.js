@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:muf"]={"mufiyo":[170557,9508]};

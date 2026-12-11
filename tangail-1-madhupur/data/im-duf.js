@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:duf"]={"dufo":[169273,77788],"dufola":[207283,652],"dufu":[217728,2914]};

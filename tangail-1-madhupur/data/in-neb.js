@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:neb"]={"nebhiyo":[149287],"nebulo":[164443,85376,12433,2489],"nebuja":[173068,47716,40553,2968,166],"nebita":[185904,64081],"nebila":[220698]};

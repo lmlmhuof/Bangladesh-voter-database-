@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:bui"]={"buisha":[78330],"buida":[163493,29361,51,20,2288,61525,2225],"buingkono":[221238],"buiddhoshono":[223502],"buiyo":[260338,198]};

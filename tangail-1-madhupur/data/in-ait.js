@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ait"]={"aitro":[160945],"aittoruma":[218254],"aitali":[224948],"aitono":[251308,9111]};

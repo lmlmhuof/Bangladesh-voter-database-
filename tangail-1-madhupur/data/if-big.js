@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:big"]={"bighodhoro":[19188],"bigeno":[186225],"bigramino":[218162]};

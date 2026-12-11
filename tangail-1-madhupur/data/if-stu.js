@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:stu"]={"stuadi":[159250,208,90,225,830],"stua":[165139,114,684,417],"stuaentasho":[166513],"stuimeno":[182469,873],"stuameno":[186722],"stuanto":[221024,518],"stuainto":[261944,13]};

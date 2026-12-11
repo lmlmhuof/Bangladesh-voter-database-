@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:fih"]={"fiha":[24886,87300,49559],"fihamo":[145518],"fihado":[225464,4186,907]};

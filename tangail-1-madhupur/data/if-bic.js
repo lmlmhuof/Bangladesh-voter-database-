@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:bic"]={"bichchu":[117262],"bicheddho":[166162],"bichamo":[167980,2],"bicha":[168356],"bichilo":[182070,4016,780,22659,8359],"bichono":[262280]};

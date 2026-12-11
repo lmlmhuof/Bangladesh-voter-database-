@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:pai"]={"pai":[55048,131861],"painojoto":[221785]};

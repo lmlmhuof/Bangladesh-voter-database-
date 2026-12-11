@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:neu"]={"neula":[186550,78479]};

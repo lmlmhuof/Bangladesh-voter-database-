@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:nie"]={"nieskono":[186083,70],"niendono":[186098]};

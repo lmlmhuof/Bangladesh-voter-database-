@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ofa"]={"ofajo":[23336,66567,142243]};

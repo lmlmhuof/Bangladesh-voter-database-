@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:heb"]={"hebarosono":[150868,15604],"hebisono":[158094],"hebujuro":[173326,679],"hebojulo":[173958],"hebu":[174269],"hebodo":[247227],"hebolo":[264694,2157]};

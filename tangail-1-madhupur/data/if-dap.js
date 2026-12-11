@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:dap"]={"daposhono":[236748],"daposungo":[236835],"daposono":[237559]};

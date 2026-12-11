@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:pij"]={"pijeno":[169029,10,780,198,12749,3992,123],"pijuso":[184466,1141],"pijelo":[186094],"pijisho":[220761],"pijonatho":[258407,589,53,150],"pijoso":[266499,654]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:pti"]={"ptishtofaro":[159706,22400],"ptiishtona":[159967,323,4594,17802,3113,130,126,22513,11967,45491],"ptishta":[169753],"ptishto":[187077,34367],"ptishtaparo":[220117],"ptisba":[220773]};

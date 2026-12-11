@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:usm"]={"usmu":[189619],"usmobiyo":[256877,113]};

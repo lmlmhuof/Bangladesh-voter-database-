@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:iis"]={"iishto":[47706],"iisboyo":[191004]};

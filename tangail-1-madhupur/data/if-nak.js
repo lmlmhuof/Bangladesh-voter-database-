@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:nak"]={"nakro":[98138,1377,34446,119,2013,19300],"nakroyo":[213648]};

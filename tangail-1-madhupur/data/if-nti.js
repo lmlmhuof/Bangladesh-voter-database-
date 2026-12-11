@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:nti"]={"nti":[149669,9849,43,6360]};

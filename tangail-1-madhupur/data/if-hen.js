@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:hen"]={"hengko":[9522,156619],"hena":[71608],"hengohno":[84531],"henodo":[155018,30325,783,763],"henombori":[161727],"henono":[186089],"henuto":[186556,63564],"heneddho":[219007],"henomboriko":[267210]};

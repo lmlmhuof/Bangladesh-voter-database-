@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:jep"]={"jepeno":[182510,67,458,175],"jepono":[183957],"jepeddho":[223067],"jeposomo":[265987]};

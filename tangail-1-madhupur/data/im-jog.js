@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:jog"]={"jogoti":[19351,230618],"jogomayo":[20134,31789],"jogestori":[25209],"jogo":[84633],"jogennosa":[98005],"jogirono":[123530],"jogolo":[126251],"jogomini":[249214]};

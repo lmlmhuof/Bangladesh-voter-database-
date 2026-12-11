@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:pag"]={"pagru":[22806,116251,8926,4398,44532,3359,739],"pagolo":[25798],"pagrobali":[140532],"pagola":[153359,4712],"pagaira":[260024,180]};

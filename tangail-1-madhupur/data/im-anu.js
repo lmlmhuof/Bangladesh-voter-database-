@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:anu"]={"anuyo":[117799,36272,22529,7528,1581,23788]};

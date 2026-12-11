@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ska"]={"skaitroye":[158910,61322,1150,183],"skagha":[166902],"skamora":[183036],"skano":[247875]};

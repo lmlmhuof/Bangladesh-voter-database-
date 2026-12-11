@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:aeg"]={"aegrola":[160269,57372],"aegrayo":[254885,6451],"aegrora":[260434]};

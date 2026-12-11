@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:dat"]={"datuinnochuyo":[54852,260,101229,37101,116],"datu":[54927]};

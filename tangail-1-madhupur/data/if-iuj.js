@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:iuj"]={"iujino":[170029,24,77,240,70986,606,270,1,132,101]};

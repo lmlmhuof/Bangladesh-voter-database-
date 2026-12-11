@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:omi"]={"omito":[24270,28507],"omiyo":[25924,167954,9550,974],"omilo":[25929],"omiro":[32579,73615,102270,3828],"omijo":[138794],"omipulpa":[155691],"omilotyo":[159405],"omilpo":[165590],"omitro":[182136],"omino":[182752,36925],"omi":[184993]};

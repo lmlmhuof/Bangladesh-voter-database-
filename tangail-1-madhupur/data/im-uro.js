@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:uro"]={"urochono":[1005],"urojano":[28764,111359,11197,46099],"urosumo":[64105,32967,54791],"urosono":[72238],"urojotono":[111712,559],"urochu":[112380],"uromi":[117838],"uro":[137258,15049],"uropungmano":[142373,47,53,1],"urosi":[180697],"urochumo":[187235],"urofuli":[215617],"urobuli":[253107],"urona":[260941]};

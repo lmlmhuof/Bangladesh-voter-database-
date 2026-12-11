@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ikr"]={"ikro":[22404,145851,1203,23645],"ikromoti":[39839],"ikroposhono":[165345],"ikrora":[209704],"ikrado":[267214]};

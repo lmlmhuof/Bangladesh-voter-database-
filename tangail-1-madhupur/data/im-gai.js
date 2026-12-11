@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:gai"]={"gaingmo":[160287,22711,3647],"gaigro":[182498,4161],"gai":[186421,35186]};

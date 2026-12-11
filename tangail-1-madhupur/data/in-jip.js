@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:jip"]={"jipingkongo":[182165],"jipori":[182941],"jipeno":[186566,34488,28390],"jipu":[221534],"jipi":[223244],"jipono":[225201],"jipingo":[247900],"jiposi":[260798]};

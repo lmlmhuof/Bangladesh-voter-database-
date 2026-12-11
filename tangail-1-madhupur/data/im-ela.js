@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ela"]={"elachi":[85700,71647,82,39107],"elachono":[152373],"ela":[158862],"elashno":[182314,82811],"elato":[264996]};

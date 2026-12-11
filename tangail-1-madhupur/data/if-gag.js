@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:gag"]={"gagora":[159559,776,61279,25189,687,2460,1778],"gagodo":[219312]};

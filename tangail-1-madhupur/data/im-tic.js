@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:tic"]={"tichi":[169747,67776]};

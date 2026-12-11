@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:unc"]={"uncho":[26050,6759],"unchobihari":[54750]};

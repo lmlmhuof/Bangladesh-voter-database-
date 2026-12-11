@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:rij"]={"rijoyo":[1105],"rijeno":[35808],"rijooyo":[46609],"rija":[47806],"rijiyo":[54349,23276,75163,8526,2472,17096,429,54700],"rijita":[101293],"rijobhi":[107792,43311,23098],"rijono":[145566],"rijina":[170007],"rijuyo":[174443],"rijuoyo":[216298],"rijoye":[249708]};

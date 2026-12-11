@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ikr"]={"ikrola":[23439],"ikro":[23625,133700],"ikroposhono":[165593],"ikroyo":[220984]};

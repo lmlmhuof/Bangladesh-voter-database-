@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:jai"]={"jaidulo":[32396,1277,6252],"jaimuiddhono":[155883],"jairo":[156880],"jaisbolo":[181786,577,945,36897,26990,3821,15331],"jaishtolosho":[183100],"jaino":[221104],"jaimo":[228475,401,15],"jaiddho":[247637],"jaistono":[266446],"jaishtono":[267160]};

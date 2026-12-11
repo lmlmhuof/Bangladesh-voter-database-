@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:uin"]={"uinto":[111668],"uinucho":[151460],"uino":[176854,423,30555,12466,606,18,525],"uinaro":[182327,1789],"uingkoto":[251528]};

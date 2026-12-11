@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:adi"]={"aditotyo":[23061,1965,1792,10942,10,599,2372,117923],"adi":[24533],"aditulotya":[87726],"adinatho":[159131],"adiko":[165798]};

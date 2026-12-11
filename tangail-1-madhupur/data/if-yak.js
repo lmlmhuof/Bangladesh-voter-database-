@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:yak"]={"yakobo":[159566,2012,707,7793,79967,14911,1658,221]};

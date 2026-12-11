@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:yis"]={"yishtona":[160802,89159,301]};

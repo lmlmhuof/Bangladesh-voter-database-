@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:nem"]={"nemota":[185802,153,42],"nemoto":[186000]};

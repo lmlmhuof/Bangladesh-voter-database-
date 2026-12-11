@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:poj"]={"pojotyo":[95266],"pojina":[159531],"pojoni":[169048,1235,126],"pojiruna":[169400,971],"poji":[192834],"pojita":[223376],"pojno":[231780],"pojila":[258930]};

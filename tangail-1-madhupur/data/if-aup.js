@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:aup"]={"aupo":[123072,2636,50,968,15234]};

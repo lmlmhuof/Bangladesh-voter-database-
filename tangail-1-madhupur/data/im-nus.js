@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:nus"]={"nusorato":[21902],"nusani":[30946,190317],"nusanggi":[218529],"nusangogi":[218833,1489,1070]};

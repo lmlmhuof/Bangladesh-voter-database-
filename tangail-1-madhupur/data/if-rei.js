@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:rei"]={"rei":[186183,230],"reigroso":[187035]};

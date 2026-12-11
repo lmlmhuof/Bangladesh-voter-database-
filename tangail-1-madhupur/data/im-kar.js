@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:kar"]={"karono":[18035],"karo":[52206],"karimono":[69263,181918],"kari":[141653],"karani":[159048],"karima":[168161,55596,13876,22824],"karina":[259890,1014,4]};

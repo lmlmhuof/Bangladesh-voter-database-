@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:oin"]={"ointoko":[26599],"ointo":[100144,24357],"oinno":[167754],"ointomo":[169556,17466,50728],"oino":[182619],"oingkoto":[265061,933]};

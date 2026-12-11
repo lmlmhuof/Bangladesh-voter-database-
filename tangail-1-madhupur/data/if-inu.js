@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:inu"]={"inutulpaho":[16416,113485,62080],"inutulpotyaho":[62550],"inutulpa":[129903,1,1,78799],"inutunna":[130010],"inucho":[177300,69699,248,4490,10036],"inutulpi":[207669],"inutula":[207699],"inuso":[240967,3440]};

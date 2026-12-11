@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ti"]={"ti":[32265,8558,152895,56651]};

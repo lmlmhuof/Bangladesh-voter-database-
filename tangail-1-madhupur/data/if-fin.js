@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:fin"]={"finesho":[164883,100987],"finiso":[166553]};

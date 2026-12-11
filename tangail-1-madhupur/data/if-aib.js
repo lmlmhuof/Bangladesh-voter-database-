@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:aib"]={"aibo":[3711,63,92573,135473],"aiboro":[16492,182616],"aibharo":[37654,1,5125,23511,182145,1594],"aibdono":[41974],"aibulo":[43180],"aibdoso":[90048],"aibdolo":[96987],"aibu":[124221],"aibali":[160956,14593,88415],"aibilpa":[260320]};
