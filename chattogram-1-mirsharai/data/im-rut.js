@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:rut"]={"rutyo":[74024,26073,31501,2540]};

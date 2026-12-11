@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:pae"]={"paegroba":[14371,85795],"paegroburo":[15563],"paegrora":[107710,1,593],"paegrobero":[114066,12659],"pae":[114067],"paegro":[143248]};

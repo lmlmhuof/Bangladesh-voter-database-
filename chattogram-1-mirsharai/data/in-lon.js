@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:lon"]={"longmatuno":[1121],"lonchi":[78083],"loni":[84091,47838,7269],"longmaturo":[159772]};

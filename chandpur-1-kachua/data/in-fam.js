@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:fam"]={"famida":[19157,25377,14484],"famimo":[53239,109623]};

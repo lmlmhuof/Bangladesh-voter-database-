@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:mat"]={"mateko":[19057],"mataikotya":[20090],"matakotya":[20134],"matingka":[23001],"mattolana":[30682],"matiuro":[55231],"mattoho":[75737],"matra":[116717],"matobo":[158669]};

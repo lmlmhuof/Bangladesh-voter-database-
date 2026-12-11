@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ken"]={"keno":[21684],"kenijo":[22237,112227],"kenuso":[156017],"kenuja":[181172],"kenucho":[211571],"kenu":[212955,56893],"kenoo":[251176],"kenija":[292843]};

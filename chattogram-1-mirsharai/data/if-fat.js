@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:fat"]={"fateuro":[28349,3]};

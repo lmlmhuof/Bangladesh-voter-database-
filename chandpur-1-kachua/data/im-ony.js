@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ony"]={"onyoda":[7375,1156,15913,11216,101,50336,101030],"onyo":[26875,94453,48,53375],"onyomulli":[40242],"onyobasi":[121503]};

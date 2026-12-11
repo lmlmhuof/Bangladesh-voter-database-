@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:sik"]={"sikandoro":[5924],"sikamo":[15035],"sikto":[28121],"sikodaro":[31290,52375,22890,58,38804],"siko":[31957],"sikta":[36626,127515],"sikro":[69709,14375,15245,7709,27077,26466,1732,2720],"sikodhono":[97506],"sikriti":[99469],"sikandaro":[149381],"sikomo":[161789,2260]};

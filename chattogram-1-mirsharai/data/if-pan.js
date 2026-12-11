@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:pan"]={"panna":[36938,31875,11,1333,92539,1666,2056],"pana":[84508,577]};

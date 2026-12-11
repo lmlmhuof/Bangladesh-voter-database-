@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:aje"]={"ajeja":[28969],"ajeda":[29967,1,194,89953,102513,57057,26908],"ajedo":[67200],"ajejono":[204143],"ajeno":[208909,53]};

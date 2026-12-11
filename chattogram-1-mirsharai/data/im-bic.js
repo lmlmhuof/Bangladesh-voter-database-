@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:bic"]={"bichitro":[2901,27062,104181,3950,408],"bichitra":[69698,57801,4424,44284]};

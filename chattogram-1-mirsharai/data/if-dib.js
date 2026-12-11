@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:dib"]={"dibaso":[7311],"dibakoro":[73669,99394,346,477]};

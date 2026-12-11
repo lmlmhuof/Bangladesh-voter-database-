@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:jin"]={"jinnaho":[41250,134,24472,99,14978,2599,71008,2],"jinnato":[69831,45595],"jinami":[88458],"jinnoto":[115403],"jino":[164611]};

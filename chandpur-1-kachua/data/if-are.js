@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:are"]={"areto":[129099,13000,8774],"arecho":[168985],"arefino":[267363,1071],"arekero":[300172],"arechullobi":[309055,705]};

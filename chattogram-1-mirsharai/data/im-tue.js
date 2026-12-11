@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:tue"]={"tuennocha":[11459,3,758,28112,72197],"tuennosa":[12610,51125]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:hap"]={"hapijuro":[86687,29734]};

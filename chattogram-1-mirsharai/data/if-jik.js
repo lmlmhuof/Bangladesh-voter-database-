@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:jik"]={"jikilo":[166240,538]};

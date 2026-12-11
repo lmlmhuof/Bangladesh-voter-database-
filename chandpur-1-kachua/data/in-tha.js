@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:tha"]={"thakuro":[30266,77533,13651,2072,51582,12143,41469]};

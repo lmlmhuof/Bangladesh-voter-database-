@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:loi"]={"loijjotero":[70581,110,15783,8273,129,5015,774,3120,1499,3012,5946,3494,14937,2310,7981,33,1,337,140232],"loijjoto":[70686,50271],"loijojotero":[86505],"loijyoti":[132501],"loijyotero":[132537],"loijjoteronecha":[139679],"loijyotullecha":[176081],"loijjoti":[182407]};

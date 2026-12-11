@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:eu"]={"eu":[26238,141301]};

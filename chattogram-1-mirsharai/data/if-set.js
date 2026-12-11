@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:set"]={"settoddho":[38159],"settasho":[62021,44318],"setu":[162811,838]};

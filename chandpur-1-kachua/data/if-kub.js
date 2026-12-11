@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:kub"]={"kubuto":[93379],"kubo":[99054,155562,58141,4056],"kubado":[145842],"kubobado":[150889],"kubbodo":[151669],"kubbato":[152341]};

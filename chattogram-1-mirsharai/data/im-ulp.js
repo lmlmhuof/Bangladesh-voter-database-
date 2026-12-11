@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ulp"]={"ulpotya":[730],"ulpashi":[76556],"ulporushi":[138575]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ube"]={"ubero":[18432,257,55,149077,934,25431,368,1,8247,64355],"uberonecha":[172985,21417],"uberollecha":[194477],"ubenocho":[194961],"ubellecha":[308832],"ube":[309010]};

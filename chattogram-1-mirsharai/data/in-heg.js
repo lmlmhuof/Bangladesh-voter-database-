@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:heg"]={"hegru":[23796,61694,30108,9097,1631,11750,6272,33012],"hegruramo":[96873]};

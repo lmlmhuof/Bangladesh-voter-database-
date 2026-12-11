@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:imo"]={"imodadulo":[7948,192],"imorolo":[14133,988,15967],"imodoro":[21675],"imodhobo":[22047],"imoyo":[34349],"imolamo":[48777,50923,22064,15491],"imorano":[80696,42,1484,13774,779,45693,430,556,510,24436],"imosngmamano":[117422],"imotiyo":[157711],"imotri":[162546]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:fas"]={"fasori":[26586],"fasir":[106195,307,82880,77877,18636]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ush"]={"ushadaso":[27899],"usharonjono":[41642],"usha":[120331,40192,490,21477,4642,84551,6,15378,55779,7048],"ushachondro":[331353]};

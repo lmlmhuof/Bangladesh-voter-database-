@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:pra"]={"prano":[2882,98572,1,25808,666,2400,1099,809,3413,3550,1,8084,2049,11425],"prasado":[19073,1023],"prakko":[69094,66164,24558,16759],"pranestoro":[102065,62486,12579],"prarijato":[105380],"pranohori":[117735],"pranomborogrono":[148491]};

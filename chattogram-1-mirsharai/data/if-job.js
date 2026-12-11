@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:job"]={"joboboro":[12374,131571],"jobu":[12778],"jobedo":[15621,2258,80182,60449],"jobolo":[20458,29226,63957,4308],"jobono":[21705],"jobokero":[22274],"joboro":[51399],"jobaye":[62232,5034],"jobaidulo":[76258,38763],"jobedulo":[97811],"jobalo":[111294,57811],"jobibulo":[116511],"jobayo":[143853]};

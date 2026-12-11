@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:nan"]={"nano":[115370,42812],"nangmamo":[173705]};

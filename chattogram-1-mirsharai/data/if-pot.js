@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:pot"]={"potyalo":[1164],"potito":[1550,137120,692],"potyathuniyo":[18933],"poti":[22630,114,1548,251,124,451,26771],"potoyo":[33643,1354,113614],"potyayo":[107548],"potyari":[139571],"potu":[160665]};

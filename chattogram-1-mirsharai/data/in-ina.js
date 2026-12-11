@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ina"]={"inamulo":[8140,35840,129244],"inacho":[14309],"ina":[88072,8019,51955],"inamuro":[120219],"inano":[174044]};

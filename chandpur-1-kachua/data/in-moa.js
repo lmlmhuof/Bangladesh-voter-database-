@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:moa"]={"moasoho":[52018,32224],"moaho":[165611],"moaktaro":[190499],"moasaho":[247146]};

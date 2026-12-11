@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:gon"]={"gongga":[4093,286,913,28,5597,65486,41332,20735,23707],"goni":[5554,14,156548],"gonggona":[14827,101184],"gono":[17495,126038,11864],"gonggonorani":[76578],"gona":[100002],"gonggi":[100970],"gonaoharero":[142574],"gonotta":[168182]};

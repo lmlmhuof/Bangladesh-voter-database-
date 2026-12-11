@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:dro"]={"dropodi":[122037,220957]};

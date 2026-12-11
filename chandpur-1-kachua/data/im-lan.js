@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:lan"]={"lanuro":[48385,4615],"lana":[60763],"lano":[95773,32,48946,94516],"lanchona":[253103,15]};

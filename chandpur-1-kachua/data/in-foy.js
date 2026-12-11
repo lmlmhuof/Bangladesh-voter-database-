@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:foy"]={"foyiloto":[241852,48494]};

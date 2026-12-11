@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:lu"]={"lu":[90050,3296]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:tok"]={"toki":[23130,1897,7268,47950,1415],"tokano":[23916],"tokiulpotyaho":[81393],"tokobiro":[82612],"tokiulpotya":[104183],"tokumaro":[105839],"tokhono":[161440]};

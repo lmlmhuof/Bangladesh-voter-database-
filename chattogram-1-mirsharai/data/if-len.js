@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:len"]={"lengkoro":[1773],"lenggostoro":[138507]};

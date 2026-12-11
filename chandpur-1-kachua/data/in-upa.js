@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:upa"]={"upali":[8642,77495,154314],"upanondo":[160541,80179],"upanond":[260100]};

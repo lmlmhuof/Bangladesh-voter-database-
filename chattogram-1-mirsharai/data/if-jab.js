@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:jab"]={"jabedo":[6610,13464,54615,691,4470,230,61302,17775],"jabero":[10234],"jabeduno":[11037],"jabini":[14711],"jabulo":[16654],"jabdu":[70123],"jabedungmamano":[80122],"jabohlo":[82372],"jabedulo":[111412,6201,5266,1874,623],"jababiyo":[178110]};

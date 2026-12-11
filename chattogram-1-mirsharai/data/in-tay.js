@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:tay"]={"taye":[12515,2928,11100,6060,47990,18292]};

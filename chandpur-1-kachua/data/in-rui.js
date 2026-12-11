@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:rui"]={"rui":[29702,95,34499],"ruidaso":[62427]};

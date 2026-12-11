@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:spu"]={"spuato":[256048]};

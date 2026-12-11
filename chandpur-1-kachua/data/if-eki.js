@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:eki"]={"ekino":[102203,24185,15963]};

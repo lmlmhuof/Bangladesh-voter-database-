@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:rem"]={"remoda":[6512,81151,49032,205955],"remuja":[134716]};

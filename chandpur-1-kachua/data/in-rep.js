@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:rep"]={"repu":[115105,19891],"repuja":[234262]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:aut"]={"auto":[5147],"autuboro":[81778]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:oti"]={"otindro":[6060,21460,768,1111,56479,86,2,96947,116954]};

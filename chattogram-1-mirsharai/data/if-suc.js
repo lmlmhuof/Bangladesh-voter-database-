@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:suc"]={"suchai":[23942],"suchitro":[69069,14,6,1],"suchitra":[69105],"sucharo":[73959,31630,126,1,3027,42,1],"suchoroddho":[91734],"suchondro":[160623,91,2861]};

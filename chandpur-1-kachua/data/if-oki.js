@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:oki"]={"okilo":[24827,16517,61542,84455,153079,2230,182,275,11600],"okinto":[41089],"okilouddino":[356092]};

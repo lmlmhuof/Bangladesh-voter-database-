@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:jor"]={"jora":[44044],"jorifo":[76049,49410],"joronalo":[80886],"jorifulo":[85617],"jorofu":[152763],"jorina":[216068],"jorilo":[220791,62887,40013],"joropano":[246168],"jorino":[256280],"jorore":[310344],"jorulo":[317354,37080,1,1]};

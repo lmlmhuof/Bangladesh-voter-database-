@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ueg"]={"uegrostoro":[138300,1007,500,1800]};

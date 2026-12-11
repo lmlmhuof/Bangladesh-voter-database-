@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ten"]={"teno":[46001,35050],"tenero":[92571,35188],"tenollecha":[135045]};

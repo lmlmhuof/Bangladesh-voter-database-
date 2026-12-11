@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ton"]={"tonojubero":[1907,18,17048,71362,6887],"tonojumero":[4017],"tonojibi":[14820],"tonojurero":[19173,10733,116510],"tonojuno":[19482,896],"tono":[24186,863,20130,90851],"tonojumo":[36812],"tonojume":[86149],"tonoda":[91641],"tonguri":[101571]};

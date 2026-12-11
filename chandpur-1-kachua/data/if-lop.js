@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:lop"]={"lopote":[26899],"lopti":[30080,2,1,1073,27638],"lopte":[41993,176353],"lopta":[165885],"lopota":[205476]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:get"]={"getyonoda":[131251],"getu":[164198,429,317,9,24]};

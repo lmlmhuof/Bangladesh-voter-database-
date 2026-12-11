@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:onn"]={"onno":[1514,19795,29073],"onnoyo":[10894],"onnomala":[22711],"onnoponno":[92140],"onni":[123317],"onnokumaro":[166732],"onnopurna":[172496]};

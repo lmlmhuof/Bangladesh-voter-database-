@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:nso"]={"nsori":[83908,72332,6947]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:nri"]={"nrityo":[755,296615],"nrirulo":[12733,39753,78353,38253],"nripendro":[26948,244810,21,61729,9168,11236],"nripeno":[38377],"nriro":[147849,41130]};

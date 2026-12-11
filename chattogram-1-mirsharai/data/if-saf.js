@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:saf"]={"safayo":[2515],"safi":[9696,147280],"safaye":[15477,153448],"safiulo":[50204],"saforo":[117012],"safa":[178107]};

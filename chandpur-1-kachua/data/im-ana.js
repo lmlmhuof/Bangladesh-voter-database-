@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ana"]={"anamoti":[30762],"anarokuli":[42468],"ana":[49827,7244,51877,2498,16211,7494,111323,53002],"anaro":[60476,30583,7664],"anarokoli":[106807],"anajo":[195483]};

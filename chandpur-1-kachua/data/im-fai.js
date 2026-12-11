@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:fai"]={"faima":[137232,59592,25459,4985,21196,47291],"fainuro":[178130]};

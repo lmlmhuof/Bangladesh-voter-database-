@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:dig"]={"dighi":[12931],"digonto":[132500,7647]};
