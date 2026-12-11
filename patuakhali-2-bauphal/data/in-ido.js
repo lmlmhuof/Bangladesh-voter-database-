@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ido"]={"idoyo":[75049],"idoriso":[97976,57820],"idosolamo":[101933],"idoni":[129731],"ido":[195031],"idorako":[299979]};

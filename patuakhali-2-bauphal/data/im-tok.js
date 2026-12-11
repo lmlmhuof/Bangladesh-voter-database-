@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:tok"]={"tokomano":[4346,7,6,4489,48718,15772,3418,2405,1020,248,76,3103,4842,3048,16075,73629,2250,11922,1235,24962],"tokomanajano":[60363],"tokoye":[64694],"tokomanojano":[80428,274],"tokki":[114055],"tokabojano":[176575],"tokirono":[259760]};

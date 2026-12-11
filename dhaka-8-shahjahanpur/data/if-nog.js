@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:nog"]={"nogoro":[6521,10251,19537,21596,8271],"nogendo":[16001,55777],"nogeddho":[23355,8005,1569,15907,2582,6912,104,165],"nogeddholalo":[45483],"nogeddhonatho":[58810],"nogeno":[76035],"nogomiyo":[76421]};

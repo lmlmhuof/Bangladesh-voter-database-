@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:huf"]={"hufiyo":[105548,386,94460,9442,7940,80021,11666]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:tog"]={"togru":[46476,189,96],"togrogotya":[105890]};

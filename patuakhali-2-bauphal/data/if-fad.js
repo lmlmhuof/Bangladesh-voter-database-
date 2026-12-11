@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:fad"]={"faduko":[241872,17,1487]};

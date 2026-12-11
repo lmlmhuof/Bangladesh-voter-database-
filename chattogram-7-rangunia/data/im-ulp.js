@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ulp"]={"ulpa":[44707,556,110133,73126],"ulpasi":[147118],"ulpaho":[236036,21556,35]};

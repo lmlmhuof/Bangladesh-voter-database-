@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:onn"]={"onni":[24816,101099,95230,55296],"onno":[30788,72],"onnobala":[30988],"onnoda":[32127],"onnosti":[115774],"onnopurkko":[120879],"onnoyo":[308941]};

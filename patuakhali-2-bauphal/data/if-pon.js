@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:pon"]={"poniro":[3997,294131,1105],"pongkojo":[7097,7945,1934,124171,8323,10,321],"pongokocho":[10235,142220],"pongokojo":[14050,767,61,48348,224416],"poni":[22840],"pongkono":[23625,602],"pono":[41126],"ponotyada":[60225],"pongkosho":[157060],"ponochomo":[294245],"ponojomo":[294283],"ponilo":[305590]};

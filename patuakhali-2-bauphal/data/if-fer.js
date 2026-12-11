@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:fer"]={"ferodouso":[12636,65957,67616,14400,1252,8246,126],"ferojono":[127087],"ferodauso":[141686,19810,60,117546,10809],"ferajo":[165061]};

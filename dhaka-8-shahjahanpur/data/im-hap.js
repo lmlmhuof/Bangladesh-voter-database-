@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:hap"]={"haposa":[1053]};

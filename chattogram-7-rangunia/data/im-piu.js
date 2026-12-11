@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:piu"]={"piubala":[32746],"piu":[102622,1842,15,12,139411,531,58902,7978,7484],"piurakki":[303618]};

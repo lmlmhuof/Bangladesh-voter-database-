@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ing"]={"ingmato":[4158],"ingmoto":[4578,6793,4062,10862,2316,1576,3194,7382,6361,10820,7940,7764,3482,208,1067,695],"ingohnolo":[47012],"ingmatoto":[52501],"ingmotulpa":[57561],"inggulo":[62792],"ingmado":[71344]};

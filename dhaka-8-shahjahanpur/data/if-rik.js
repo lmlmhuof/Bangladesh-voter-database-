@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:rik"]={"rikshoto":[1028,70650],"rikabodaro":[7120,174,1465,7750]};

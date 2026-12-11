@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:lub"]={"lubonatulo":[23171],"lubona":[45601,49621,42076,8471,7355,42936,2859,36448,54945,11234],"luboli":[98593],"lubhona":[205084],"luba":[277543]};

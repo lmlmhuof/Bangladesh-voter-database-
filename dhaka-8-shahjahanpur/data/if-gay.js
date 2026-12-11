@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:gay"]={"gaye":[61920,10383]};

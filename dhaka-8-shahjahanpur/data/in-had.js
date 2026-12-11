@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:had"]={"hadisa":[8741],"hadi":[13383,6436,4357,6684,445,465,25912,8103,8689,5127],"hadichuro":[13700],"hadisuro":[40691],"hadisulo":[57402],"hadido":[60199],"hadiyo":[64186],"hadiungmamano":[74466]};

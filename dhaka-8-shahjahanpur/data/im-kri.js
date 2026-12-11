@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:kri"]={"kritoniyo":[6328],"krincho":[8265,4715,2653,6372,1267,37621],"krincha":[9727,29134,15376,982,137,2455,22,9086,1451],"kri":[55555],"krinchobala":[64581],"krishno":[71791],"krinchobashi":[72834]};

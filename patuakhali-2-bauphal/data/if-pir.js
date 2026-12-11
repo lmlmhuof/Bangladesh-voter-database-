@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:pir"]={"pirojada":[23588],"piropulpo":[36410],"pirojo":[197640],"piro":[209582,64838],"piromohasmodo":[209751],"pirtoniyo":[239368],"piropilpo":[274293]};

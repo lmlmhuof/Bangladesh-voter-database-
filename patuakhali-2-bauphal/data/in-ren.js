@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ren"]={"renuyo":[25593],"rennocha":[45866,55167,49695,137227],"renuka":[51078,254219],"renubala":[60689,78230,3108],"renufa":[76260,112499,61727],"reno":[122058],"renesano":[129743],"renggostoro":[137786,10278,107649],"rentostoro":[137822,88338],"renesa":[167917,11171,84030],"renojina":[178797],"renijo":[210032]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:rkk"]={"rkkoma":[12415,39492]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:led"]={"ledu":[6070,5496,18083,3861,4228,1551,398,24634,1],"ledhu":[28200],"leduka":[36078]};

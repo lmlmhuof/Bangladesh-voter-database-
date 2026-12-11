@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:lin"]={"lina":[18743,1625,10560,153,38720,9178],"linggmotuno":[58902]};

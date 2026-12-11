@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:rik"]={"riktomo":[849,23108,53800],"rikta":[5403,27942,167,2930,10079,9080,8822,3788],"riki":[8801],"rikabulo":[14377,36425],"rikabodaro":[16509],"rika":[54523],"riko":[61625],"rikshoto":[71678]};

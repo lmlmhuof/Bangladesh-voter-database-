@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:pag"]={"pagrubo":[3156],"pagroro":[28633],"pagolo":[48489],"pagruyo":[57977],"pagru":[64965]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:sri"]={"sriishto":[1757,7722,1647,26190,9376,9698,374],"srijoni":[8530,22456],"srijono":[18194,2154,9202,32288,17181],"srifiyo":[39740],"sriti":[55561]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:pri"]={"priti":[5890,4334,48184,4943,43351],"pritomo":[6460,35713,88746,80674],"priyo":[62847],"priddhopo":[122886],"pritha":[145995,31360],"prithi":[174230],"prispo":[294282]};

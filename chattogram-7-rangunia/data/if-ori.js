@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ori"]={"oriddho":[40896],"oribikro":[102615,1837],"orindomo":[123697,1,97773,36,711,34535,235],"ori":[190783],"orikrishto":[228093]};

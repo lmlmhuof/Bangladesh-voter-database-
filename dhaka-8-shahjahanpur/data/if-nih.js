@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:nih"]={"niharo":[20638,32045,834,4203,6259,20,62,9324,104,859],"nihalo":[23698]};

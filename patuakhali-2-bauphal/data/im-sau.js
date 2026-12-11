@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:sau"]={"saurojano":[18338],"sauri":[21800],"sauro":[122096],"saura":[136977,181],"sauriyo":[223464]};

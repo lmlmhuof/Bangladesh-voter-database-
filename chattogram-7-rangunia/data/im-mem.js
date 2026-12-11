@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:mem"]={"mema":[66878,18534,26,10131,7151,100852,9591,50377],"memajani":[80588],"memachingo":[90586],"memari":[104788,213671,272,41],"memojada":[154150],"memo":[155646],"memajano":[175560],"memashiyo":[203574],"memocha":[206382],"meme":[263726,831],"memona":[305223],"memabi":[318184]};

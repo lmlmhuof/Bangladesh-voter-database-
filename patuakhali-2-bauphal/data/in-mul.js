@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:mul"]={"mulo":[94665,166085],"mulokekoro":[134467,2096,3,2,1],"mulekokoro":[136570,539],"mulokekaro":[136616]};

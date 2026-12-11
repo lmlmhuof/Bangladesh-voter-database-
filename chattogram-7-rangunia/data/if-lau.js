@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:lau"]={"lauchai":[184371,33,311,1,14,515],"lau":[318448]};

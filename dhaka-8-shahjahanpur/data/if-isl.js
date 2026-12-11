@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:isl"]={"islam":[6675,6060,32664,19974,3348]};

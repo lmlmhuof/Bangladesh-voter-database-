@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:sic"]={"sichchoda":[225051],"sichchodanondo":[258553,241]};

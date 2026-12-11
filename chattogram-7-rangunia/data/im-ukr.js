@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ukr"]={"ukroi":[20471],"ukro":[25757,1654,21591],"ukra":[64111,934,174],"ukroima":[191007,114],"ukraichingo":[191132,1045],"ukrai":[203578],"ukraso":[203918],"ukroino":[263001,1550],"ukraroi":[263042],"ukroyo":[263094,1410,18],"ukrasungo":[265131],"ukroikongo":[265179]};

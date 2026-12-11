@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ate"]={"ateennocha":[80130],"atero":[159416]};

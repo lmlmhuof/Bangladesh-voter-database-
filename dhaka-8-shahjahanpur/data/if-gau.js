@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:gau"]={"gausulo":[7759,2014],"gaucho":[7842],"gauchulo":[8222,28432],"gauselo":[11495],"gauchoro":[12204],"gauso":[31981],"gausi":[62410,14791,1]};

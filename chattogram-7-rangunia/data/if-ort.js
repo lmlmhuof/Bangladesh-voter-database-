@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ort"]={"orthodorshi":[14108,142243]};

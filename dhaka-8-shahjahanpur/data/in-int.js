@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:int"]={"into":[10887],"intajo":[11444],"inta":[37167]};

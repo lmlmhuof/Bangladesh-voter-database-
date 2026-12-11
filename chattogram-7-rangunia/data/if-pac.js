@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:pac"]={"pachokodo":[4779,3188,231757],"pachonokhado":[79588],"pacheko":[103156,2120],"pachonokodo":[113010,184315],"pachokori":[114020,35997],"pachudo":[123619],"pacho":[311865]};

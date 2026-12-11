@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ten"]={"tennocha":[33501,2327,65821,191792],"teno":[233792]};

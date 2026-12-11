@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:nej"]={"nejaroto":[1365,168384,1],"nejarolo":[19706,43,629,19,13053,3349,8067,28950,1615],"nejemo":[23519,70818],"nejamulo":[116085],"nejabano":[165780],"nejomulo":[206706],"nejamo":[207771],"neju":[247719,398],"nejamoto":[252387]};

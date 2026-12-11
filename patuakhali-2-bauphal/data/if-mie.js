@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:mie"]={"mie":[149647,593,105664],"mietta":[240199]};

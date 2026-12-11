@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:gra"]={"granodha":[42786],"granoda":[151532,120771,4157],"graneka":[275786]};

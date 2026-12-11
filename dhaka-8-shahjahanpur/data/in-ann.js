@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ann"]={"anni":[1851],"anna":[4572,20945,225,3973,4966,946,7601,9898,9097,1004,1824],"annuro":[25833],"annafiu":[49743],"annatiko":[68312]};

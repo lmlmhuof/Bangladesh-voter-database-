@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:itr"]={"itrodebonatho":[1921],"itronatho":[10373],"itrohimo":[11477,66112,103305,85362,19608],"itrorahimo":[91420,25026],"itrano":[122283,55289,104800],"itramo":[265569]};

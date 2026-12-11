@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:lum"]={"luma":[70010,6488,132207,39921,61383]};

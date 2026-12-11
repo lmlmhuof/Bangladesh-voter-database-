@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:rek"]={"rekku":[5270,2],"rekomoto":[66217,10655,1,1085,1]};

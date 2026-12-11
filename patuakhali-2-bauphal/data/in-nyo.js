@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:nyo"]={"nyo":[66408,144578]};

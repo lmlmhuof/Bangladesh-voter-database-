@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:nop"]={"nopuro":[47710],"nopeno":[57580],"nopote":[69842],"nopalo":[89213],"nopoti":[252216]};

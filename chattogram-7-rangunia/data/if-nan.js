@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:nan"]={"nannu":[109996,69386],"nanagaji":[138746],"nanu":[219200,99003]};

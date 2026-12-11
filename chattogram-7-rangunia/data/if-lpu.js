@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:lpu"]={"lpuko":[28440,129882,23061,89637]};

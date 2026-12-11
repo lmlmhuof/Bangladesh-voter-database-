@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ien"]={"ientojo":[54248,144739],"ientojali":[84316],"iento":[164884,83718,17251],"ientojalo":[178852]};

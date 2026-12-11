@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:nna"]={"nnaharo":[8409,42707,3302,2255],"nnatuno":[57596]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:och"]={"ochi":[9708,437,17593,3411,25233,13560,59],"ochino":[12865],"ochiyo":[14105],"ochomano":[38655,32895],"ochimiddhono":[39110]};

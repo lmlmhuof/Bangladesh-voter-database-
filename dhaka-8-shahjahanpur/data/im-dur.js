@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:dur"]={"durga":[309,7867,8486,1,9374,673,3166,11062,29108,9144],"durodana":[1642]};

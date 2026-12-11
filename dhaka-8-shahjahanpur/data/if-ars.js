@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ars"]={"arshado":[5800,33,536,13427,27480,17788]};

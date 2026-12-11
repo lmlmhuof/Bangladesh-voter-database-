@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:aiu"]={"aiubo":[3755,27504,1,347]};

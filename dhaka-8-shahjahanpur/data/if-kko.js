@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:kko"]={"kko":[30671,1365,25776,14771,1290,806,786]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:bol"]={"boloramokumaro":[435],"bolohori":[11944],"bolpobho":[13450,24408,29946,500,3525,4966],"bolu":[13953,9598,20015,28202,3893],"boli":[28030],"boloramo":[28184,2590,9034,19897,648,3175,982],"bolestoro":[30549],"boloyo":[32902],"bolai":[46683,7535,9299,10039],"bola":[47622],"bolumiyo":[62941,944]};

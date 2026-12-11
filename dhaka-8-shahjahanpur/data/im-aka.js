@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:aka"]={"akabuno":[6151],"akashi":[9895,46616],"akalporenecha":[21168],"akabennocha":[31809],"akataro":[53222]};

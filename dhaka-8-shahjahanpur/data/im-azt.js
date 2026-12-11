@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:azt"]={"aztaro":[1018,30,21102,43361,1182,1190]};

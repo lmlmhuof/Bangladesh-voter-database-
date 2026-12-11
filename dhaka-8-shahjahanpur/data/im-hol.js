@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:hol"]={"holetono":[7769,55610],"holima":[41169]};

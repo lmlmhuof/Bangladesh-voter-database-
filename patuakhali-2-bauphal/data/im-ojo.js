@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ojo"]={"ojomono":[34301],"ojofa":[87638],"ojobeno":[99757],"ojobeennocha":[265290],"ojobero":[274051],"ojoneharo":[300732]};

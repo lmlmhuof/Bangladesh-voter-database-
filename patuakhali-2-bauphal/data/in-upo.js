@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:upo"]={"upoma":[210121,34340,16155]};

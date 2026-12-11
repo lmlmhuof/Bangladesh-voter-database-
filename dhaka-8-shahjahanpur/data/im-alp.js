@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:alp"]={"alpaduno":[6619],"alpaso":[7881,6826,12168,713,1114,289,13716],"alpadi":[11543,26207,248,6723,20031],"alpasi":[21191],"alpodi":[44144],"alpadomini":[67386]};

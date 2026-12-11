@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:fue"]={"fuennocha":[67950,300,16745,1409,81105]};

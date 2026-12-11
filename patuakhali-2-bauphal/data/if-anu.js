@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:anu"]={"anuminoa":[40478],"anulo":[44478,111],"anuro":[89524,1093],"anurodho":[93420],"anujo":[140890],"anumiro":[288341]};

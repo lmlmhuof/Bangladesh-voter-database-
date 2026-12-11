@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:kac"]={"kachemo":[35359,136004,22156,82835],"kachifa":[48289],"kachomiro":[126096],"kachomino":[128612,15396,34412,88926],"kachimo":[178312],"kachopino":[183981]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:rin"]={"ringmoto":[13262],"ringu":[18144,136329,65534],"ringo":[184382,4,1223],"rina":[239021]};

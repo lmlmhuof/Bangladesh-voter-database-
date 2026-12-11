@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ibo"]={"iboshakhi":[1869],"ibodotyo":[12513,8767,947,43686,752,5623],"ibonchobo":[15645,43168,7480],"iboragi":[48492,9590,4373],"ibotisamo":[64496,1,13184],"iboshnobo":[75023]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:nim"]={"nimai":[27086,21285,6749]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:aum"]={"auma":[794,174751]};

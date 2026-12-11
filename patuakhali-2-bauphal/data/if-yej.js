@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:yej"]={"yejnostoro":[4222,19642,25035,99133,5,7754,31,18813,110187],"yejnoshoro":[54860],"yejnosboro":[83236,49091,42311]};

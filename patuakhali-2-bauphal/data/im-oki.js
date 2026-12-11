@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:oki"]={"okimuno":[24187],"okimuennocha":[74438],"okituno":[100852],"okimono":[228423,48229]};

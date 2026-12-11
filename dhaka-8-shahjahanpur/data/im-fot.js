@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:fot"]={"fote":[1992,19332],"foteyo":[7614,37,8757],"fotema":[23442,5496,19502,3038,754,1750,8221,11200],"fotu":[34815],"fotero":[37769],"fotiko":[48320],"fotipuno":[59901],"fotyasoka":[68934],"fotilatuennocha":[73422],"fotoyo":[75731]};

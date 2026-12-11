@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:usi"]={"usida":[215650,6992]};

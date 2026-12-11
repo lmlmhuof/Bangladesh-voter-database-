@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ukr"]={"ukra":[64695,119865],"ukroima":[191091],"ukrachingo":[191129],"ukrai":[203567],"ukroikongo":[263002],"ukrasongo":[263752]};

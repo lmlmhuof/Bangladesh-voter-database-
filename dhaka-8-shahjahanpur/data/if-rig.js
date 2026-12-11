@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:rig"]={"rigroto":[2985,29310,4757,15438,895,3962,20410]};

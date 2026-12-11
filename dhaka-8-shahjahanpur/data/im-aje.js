@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:aje"]={"ajeba":[2271,9314],"ajeda":[3761,142,1240,80,2180,1790,2377,1154,2456,12922,31827,7491],"ajedo":[22731,20860,1205,218,781],"ajetono":[26038],"ajebuno":[48567],"ajera":[51652],"ajeduennocha":[54528,17262],"ajeno":[59408],"ajedono":[60052],"ajeduno":[64533],"ajemeri":[72287]};

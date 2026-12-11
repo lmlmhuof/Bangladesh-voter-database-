@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:usi"]={"usingo":[93004,171553],"usimongo":[93132],"usingohua":[93433],"usi":[94860],"usida":[220693],"usila":[264547],"usichingo":[266147]};

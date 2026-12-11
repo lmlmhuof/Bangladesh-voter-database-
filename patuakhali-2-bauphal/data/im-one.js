@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:one"]={"onecha":[252105],"onecho":[312295,54]};

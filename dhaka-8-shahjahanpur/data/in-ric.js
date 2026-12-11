@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ric"]={"richa":[7970,91],"richi":[10245,15490,20558,10346,236,13911],"richano":[19645],"richoma":[70351]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:chu"]={"chumona":[2629],"chureno":[4803],"chumo":[8121],"chudo":[8889],"chutono":[9735],"chunnu":[13813,966,11700,13213,224,3164,7599,22381,1886,2189],"chufiyo":[24646,3294],"chumoki":[28568,35272,4774,2116],"churaiyo":[28638],"churatuno":[43939],"churatonecha":[44257],"chunnumiyo":[47870],"chunonecha":[54207],"churiyo":[65176]};

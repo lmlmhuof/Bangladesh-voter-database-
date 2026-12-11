@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:hoc"]={"hochaino":[7925,2426,121,5485,30489,40,10181],"hocheno":[19859,30912,11243,3662]};

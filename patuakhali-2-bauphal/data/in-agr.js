@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:agr"]={"agrumuno":[3668],"agrumonara":[13027,220733],"agrumanara":[17374,83484,65995],"agrona":[21740,23369,95970,5417],"agru":[30507,544,170761],"agrumono":[65846,757,32971],"agrumano":[94400,2440,3635,3828,21494,77998,15016,35461,46764],"agrumanoara":[113588],"agromano":[209918],"agrura":[238686],"agruli":[262459]};

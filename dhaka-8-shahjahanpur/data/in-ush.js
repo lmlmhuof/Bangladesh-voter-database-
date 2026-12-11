@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ush"]={"ushonisho":[510],"usholo":[622,60881],"usha":[4648,5436,370,14276,3190,1787,4032,20122,9673,6941],"ushano":[19352],"ushinatho":[21928],"ushari":[67779,621,1041,7408],"usharogrono":[73208],"ushinoro":[74995]};

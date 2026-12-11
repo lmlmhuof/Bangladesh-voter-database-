@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:jar"]={"jarina":[15277,19355,22703,206448,28208],"jaronino":[15774],"jarajano":[86033]};

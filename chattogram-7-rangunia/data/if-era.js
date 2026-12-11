@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:era"]={"eralo":[19858,202992,19670],"era":[31348,48339,62242],"erabulo":[178449,1665,1132,10],"eradato":[195675]};

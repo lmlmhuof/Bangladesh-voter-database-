@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:uba"]={"uba":[63178,1216],"ubai":[95531,88880,28867],"ubaipru":[95532],"ubaingo":[213194],"ubaima":[263683,442]};

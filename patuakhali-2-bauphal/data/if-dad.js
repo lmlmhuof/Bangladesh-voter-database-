@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:dad"]={"dadi":[45766,205310],"dadono":[106649,200793],"dado":[176485]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:nup"]={"nupuro":[42759,13345,14285,232,7044,1691]};

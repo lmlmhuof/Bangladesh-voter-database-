@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:smo"]={"smodo":[18174,31178,8990,18275],"smono":[40300]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:lin"]={"linu":[192639,74692],"lini":[202759]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:kal"]={"kalono":[5247,46707,5231],"kaliyo":[16189,6657],"kalu":[22808,25848],"kalimono":[26646],"kalamo":[27621],"kalima":[36550],"kali":[38795,32905],"kalobani":[40905],"kala":[57612],"kalidasi":[59463,2992],"kalolima":[71936],"kalochara":[76423],"kalo":[76662]};

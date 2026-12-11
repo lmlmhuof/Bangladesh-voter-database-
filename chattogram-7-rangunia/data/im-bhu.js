@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:bhu"]={"bhubonero":[4625],"bhulu":[60381,85144,69338,58516],"bhunona":[71032],"bhusha":[75774,1756],"bhuti":[84084,37701,128461],"bhuchoni":[122641,150727],"bhuri":[136375,173487],"bhulo":[191203],"bhusu":[202421],"bhumika":[202926],"bhupoti":[225147],"bhuiya":[237133],"bhuiyo":[243315],"bhuta":[249464]};

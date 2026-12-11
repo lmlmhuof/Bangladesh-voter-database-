@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:iks"]={"ikshora":[3264],"ikshoroda":[47856,52166,130779],"ikshoritostori":[53913],"ikshoro":[60904,61870,17666,9940,40225,44648],"ikshoroja":[90041,1935],"ikshaichingo":[90791],"ikshorobala":[147315,79850,19378],"ikshorono":[147690],"ikshorodabala":[287141]};

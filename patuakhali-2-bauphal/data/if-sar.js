@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:sar"]={"saro":[3419,6799,59831,111858],"saramo":[3838,217955,29097],"sarodaro":[7936,11074,135396,13982,75232,70000],"sarengo":[25624],"sarooyo":[27754,76,39655,87873],"sarojano":[55177],"sarodakanto":[70922],"saroyo":[139072],"saroda":[147206,62088],"sarodaroro":[206601],"sarmoto":[241510]};

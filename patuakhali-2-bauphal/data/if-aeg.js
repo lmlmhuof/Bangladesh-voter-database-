@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:aeg"]={"aegrodo":[6172,155750],"aegroto":[281976,841]};

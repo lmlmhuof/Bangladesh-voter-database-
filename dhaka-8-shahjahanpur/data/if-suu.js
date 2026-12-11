@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:suu"]={"suuro":[10653,7744,726,1008,4122,17446,10135,13439],"suulo":[11245],"suumuddhino":[30553],"suumoyo":[56027],"suuriddhono":[62254],"suumali":[75441]};

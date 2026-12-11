@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:rem"]={"remapru":[89956],"remongo":[90387,1853],"remasai":[265495,453]};

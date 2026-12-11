@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:jot"]={"jotoua":[2658,1542,2066,24402,4095,16441,11537,5815],"jotyarino":[4424],"jotyaki":[20682,48831],"jotyabino":[28981],"jotona":[52800,13436],"jotosona":[54319],"jotonsa":[62677],"jotyobino":[68213]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:idd"]={"iddhono":[2336,7129,435,2255,8110,13604],"iddho":[2580,8665,1199,22911,12041,13697],"iddhojesho":[7578],"iddhopoko":[18550,8726],"iddhojito":[30028],"iddhino":[53588],"iddhojeddho":[54690,5084,12484,2326],"iddhojeno":[68374,3771]};

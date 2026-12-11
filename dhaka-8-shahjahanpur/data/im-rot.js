@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:rot"]={"rottomo":[101,3,75923],"rotono":[1047,42842,6146,23,17933,240,8687],"rottoma":[5849],"rotona":[7963,17935,2,16627,3942],"rotone":[23536],"rotonero":[23737,9958],"rototini":[35103],"rotofuti":[66763],"rotonuno":[68021]};

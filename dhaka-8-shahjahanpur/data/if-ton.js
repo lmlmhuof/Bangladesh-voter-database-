@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ton"]={"tonoyao":[26219],"tonuro":[33475],"tonai":[52235],"tonogaji":[53130],"toniko":[55717,5471],"toni":[56613],"tonuruiddhono":[74010]};

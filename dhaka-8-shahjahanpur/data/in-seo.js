@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:seo"]={"seoyo":[73844]};

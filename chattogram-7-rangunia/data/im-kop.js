@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:kop"]={"kopana":[6131],"kopiyo":[65501],"kopoti":[202769]};

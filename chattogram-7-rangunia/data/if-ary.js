@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ary"]={"aryotyo":[11631,56761,156725,24740,9165],"aryo":[75986,47706,1],"aryomitro":[76541,29338],"aryotyopalo":[78255],"aryoputro":[82641],"aryotyomitro":[104980]};

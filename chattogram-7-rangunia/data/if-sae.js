@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:sae"]={"saentasho":[122334,136990]};

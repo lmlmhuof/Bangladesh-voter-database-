@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:bok"]={"bokkiko":[2985,9211,477,192,40652,5384],"bokofulo":[15718,10991],"bokeyo":[32056],"bokoto":[32879],"bokoro":[42801],"bokosi":[56327,356,6299],"bokiyo":[72945]};

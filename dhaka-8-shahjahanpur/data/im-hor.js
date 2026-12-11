@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:hor"]={"horomuja":[6121,27542,5674],"horobhola":[7633,5],"horimoti":[13244,25944,36772],"horiproyo":[14591],"hori":[15377],"horobola":[15936,19775],"horono":[16014],"horilalo":[17409],"horina":[21220],"hororeno":[30162],"hororona":[33859],"horobala":[40345],"horimogruri":[50494],"horidasi":[57302],"horojuennocha":[64183]};

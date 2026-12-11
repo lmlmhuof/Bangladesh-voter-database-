@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:rop"]={"ropromo":[1029,237,18020],"ropono":[2376],"ropoko":[20581],"ropolalo":[22344],"ropali":[35210],"ropa":[46964],"ropomiyo":[47864],"ropo":[51308,345,106,5412,8368],"ropiko":[52289],"ropromangguro":[58592],"ropatono":[64948],"ropeddho":[65042,8718],"ropromanondono":[70069],"ropromanondo":[77803]};

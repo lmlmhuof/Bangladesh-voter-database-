@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:dik"]={"dika":[10431],"dikauro":[58504],"dikho":[66136],"dikshonarogrono":[218912],"dikshona":[249396],"dikesho":[259260]};

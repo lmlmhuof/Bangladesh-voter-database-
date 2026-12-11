@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ium"]={"iumo":[14132,71607,49715,16345,87828,17252,1382,8980],"iumosufo":[276285]};

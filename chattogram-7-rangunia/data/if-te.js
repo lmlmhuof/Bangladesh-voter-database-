@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:te"]={"te":[55465,224128]};

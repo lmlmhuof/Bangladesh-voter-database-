@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ge"]={"ge":[125227,85513]};

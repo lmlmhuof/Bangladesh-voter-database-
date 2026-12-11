@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ikt"]={"iktandoro":[23587,2352,17,22466,181434,43208],"iktadaro":[24784],"iktandaro":[228454,21473]};

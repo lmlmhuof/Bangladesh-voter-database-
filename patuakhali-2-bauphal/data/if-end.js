@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:end"]={"endajo":[21439,128279],"endato":[85082,130663]};

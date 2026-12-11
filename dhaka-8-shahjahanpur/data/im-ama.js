@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ama"]={"amaye":[4160],"amaturo":[7347],"amate":[7797],"amatuno":[9864,26163,5775,8336,1572,19919],"amatulo":[15973,1,2,1,1,13611,761,32886,1586],"amano":[18443,5021],"amatuso":[20613,6557],"amatu":[37280],"amanoto":[38953,30543,9403],"amatujo":[60077],"amani":[62072],"amatucho":[69436,8012],"amatuto":[70319],"amatumo":[74416]};

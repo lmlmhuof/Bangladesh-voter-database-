@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:dit"]={"diti":[6874,4017,65970,6515,15896,4346],"dittodaro":[16599,34416],"ditisho":[26120],"ditu":[225187]};

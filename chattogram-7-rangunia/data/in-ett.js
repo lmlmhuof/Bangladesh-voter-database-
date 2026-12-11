@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ett"]={"etta":[27904,45821,42298,187962],"ettofa":[94501],"ettafa":[103444]};

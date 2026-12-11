@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:jnu"]={"jnu":[99677,139321]};

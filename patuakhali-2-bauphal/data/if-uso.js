@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:uso"]={"usomano":[61213,35974,27782]};

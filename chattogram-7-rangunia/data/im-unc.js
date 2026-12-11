@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:unc"]={"unchuma":[8200],"uncho":[51127,29757,1707,64128],"uncha":[87977,207030]};

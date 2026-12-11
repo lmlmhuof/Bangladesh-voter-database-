@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:pat"]={"patikoro":[3949],"patoyo":[54619,29,16,61,124,6505,64630,57962,34935,9956,17679],"patuyo":[126241],"pathano":[205026],"patoni":[214082]};

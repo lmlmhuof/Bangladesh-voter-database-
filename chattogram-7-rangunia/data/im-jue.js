@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:jue"]={"juennosa":[22784],"juennocha":[26257,144,2,1,44533,38607,97192,105912,4868,750],"juenno":[276880]};

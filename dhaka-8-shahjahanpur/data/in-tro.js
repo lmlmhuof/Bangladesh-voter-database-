@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:tro"]={"troncho":[18550,8726,904],"troksho":[26538],"tropa":[68824],"troyo":[69045],"troto":[75344]};

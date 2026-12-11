@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:him"]={"himangohnoni":[572,19],"himala":[26537,131482],"himu":[40769,15514,39966,20787,14217,53611,87040,27612],"himi":[49436,7551,6,1039,216233,27348],"himo":[66325],"himola":[114608],"himangonggini":[155569],"hima":[157673],"himenggini":[259539],"himani":[276557,7130],"himangogini":[286631]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:bat"]={"batu":[133448],"batasi":[139707,70227,61335]};

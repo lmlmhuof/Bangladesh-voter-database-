@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:iin"]={"iinno":[79717,1268]};

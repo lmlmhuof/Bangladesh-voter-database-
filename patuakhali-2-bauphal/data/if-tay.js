@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:tay"]={"tayulo":[56739],"tayo":[139472,48903,76834,35400],"taye":[274578]};

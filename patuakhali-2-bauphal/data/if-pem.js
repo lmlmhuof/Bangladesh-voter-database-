@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:pem"]={"pemorogrono":[106547],"pemanoddhono":[256680],"pemanondo":[262513,11800],"pemonatho":[274959],"pemo":[276538]};

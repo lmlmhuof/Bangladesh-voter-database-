@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:rim"]={"rimajo":[59302,142233],"rimolo":[62996],"rimoo":[94808,1817],"rimao":[96529,669],"rimano":[239464,10]};

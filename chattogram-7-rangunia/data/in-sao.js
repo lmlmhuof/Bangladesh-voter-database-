@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:sao"]={"saokatulo":[26314],"saokoto":[28103,28347],"saomo":[68023],"saorino":[128644],"saoyo":[180910,3070,41876],"saono":[218027,39157],"saoda":[254462]};

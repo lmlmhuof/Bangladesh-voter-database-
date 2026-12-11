@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:mum"]={"mumino":[40099,25199,34846,121939,40191],"mumali":[43185],"muminulo":[82846]};

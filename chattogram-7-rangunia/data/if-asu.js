@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:asu"]={"asu":[668,13547,63626,5849,1946,2533,3489,4,1594,2870,158082],"asufo":[102117],"asutoso":[136159],"asutosho":[168579],"asurongmoma":[211397],"asubo":[306815]};

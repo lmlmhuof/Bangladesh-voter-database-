@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:nid"]={"nidari":[7598],"niddhono":[13637,116468,6234],"nideisho":[32310],"nidhu":[33638],"nidhano":[47756,247722],"nidhoro":[64006],"nidiyo":[127565],"nidhanyo":[141260],"nidhiro":[144605],"nidulo":[144783,4046]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:gos"]={"gosho":[6467],"gosbami":[6472,62,56679,16362],"goshto":[13438],"gos":[22811]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:iks"]={"ikshoroda":[49161,208101],"ikshorodo":[144203],"ikshoro":[146450,51142]};

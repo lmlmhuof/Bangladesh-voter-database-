@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:hua"]={"huauchingo":[90456],"huatui":[90473],"huasingou":[90773],"huachingonungo":[90795],"huasichingo":[191132],"huasuinu":[213021],"huasingonu":[263666],"huamechingo":[263703],"huami":[263791],"huasiu":[263837],"huasathui":[265492],"huathoyo":[265544],"huathuichingo":[318365],"huanochingo":[318438]};

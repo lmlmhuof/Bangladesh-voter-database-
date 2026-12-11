@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:hub"]={"hubho":[1287,209050],"hubaso":[2877],"hubhasho":[39342,169486,85858],"hubodho":[49531,60],"hubhongokoro":[92305,118032],"hubolo":[92590,82577,34505,9888],"hubhaso":[115125],"hubholo":[221035],"hubalo":[236387],"hubdoro":[240985],"hubidali":[287843]};

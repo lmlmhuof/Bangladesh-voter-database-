@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:oen"]={"oennosha":[28823,8369]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:suk"]={"sukhi":[5699,4011,15699,3840,7928,8521,5465,11728,2020],"sukorna":[6484],"sukonya":[9924,11778],"sukumaro":[12357,4390,21551,2634,7565,9476,15800,1056],"sukho":[15962],"sukojano":[35617],"sukomolo":[42749,16044,15241],"sukaiyo":[45957],"sukshono":[63672],"sukaina":[69760],"sukhomoyo":[73080],"sukesho":[74350]};

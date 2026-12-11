@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:sem"]={"seminto":[10366,15495],"semona":[25511,19429]};

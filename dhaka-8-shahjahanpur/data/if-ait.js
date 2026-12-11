@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ait"]={"aitto":[2954],"aitaili":[34390],"aitaji":[66234],"aitoli":[67136]};

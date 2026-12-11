@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:yog"]={"yogesho":[5295,7379,23340,9069,4739,10323,4983,8080],"yogeddho":[15013,614,24618,10161,1,15480,5280],"yogiddho":[16664],"yoganondo":[77952]};

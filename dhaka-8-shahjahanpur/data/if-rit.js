@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:rit"]={"ritu":[10833,9218],"rita":[34272],"ritono":[49731]};

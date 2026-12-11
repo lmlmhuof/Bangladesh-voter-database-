@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:pui"]={"puispota":[2748,26989,16459,10259,9416,4235,223],"puispoka":[70345]};

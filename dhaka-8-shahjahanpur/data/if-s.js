@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:s"]={"s":[20942,26707]};

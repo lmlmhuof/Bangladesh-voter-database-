@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:nus"]={"nusorato":[11202,51911,60080,1312,9821,39679,226,5434,1652,2853,73415,34520,353],"nushorato":[50753,231065],"nusarato":[67416],"nusuithui":[90838,1966],"nusui":[93287],"nusoroto":[174233],"nusi":[184409],"nusora":[281142]};

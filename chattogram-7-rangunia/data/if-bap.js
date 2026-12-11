@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:bap"]={"bapono":[40206,849,144292,575,32939,37900]};

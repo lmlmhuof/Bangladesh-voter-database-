@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:eme"]={"emeli":[10681,13573,73890,23513,33970,27356,31727],"emenu":[64634]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:iis"]={"iisbota":[7088,47357]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:sus"]={"sushilo":[17,171,16658,24347,17946],"sushanto":[578,14188,1980,5141,26457],"susuma":[10032],"sushomoyo":[12569],"susboyo":[20458],"sushthoyo":[20576],"sushila":[34812],"sushoma":[37329,32664],"sushobhono":[61338],"susana":[68872]};

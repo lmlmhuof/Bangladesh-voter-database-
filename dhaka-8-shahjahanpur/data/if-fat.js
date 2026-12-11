@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:fat"]={"fateuro":[5882],"fattaho":[6606,29644,5748],"fatemo":[15028],"fatta":[15769],"fatema":[38728]};
