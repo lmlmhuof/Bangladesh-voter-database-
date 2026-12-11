@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ant"]={"anto":[310461,170767]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:kur"]={"kuroni":[4200,214729,271422],"kurani":[10582],"kurmokaro":[15640],"kurochumo":[113703],"kurochiyo":[127812,193025],"kurochomu":[174747],"kuruni":[258597],"kuri":[449845]};

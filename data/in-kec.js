@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:kec"]={"kecho":[99210,651,142056,235462]};

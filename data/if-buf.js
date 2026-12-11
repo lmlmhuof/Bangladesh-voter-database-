@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:buf"]={"bufalo":[496528,179]};

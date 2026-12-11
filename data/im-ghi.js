@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ghi"]={"ghiru":[313767,2]};

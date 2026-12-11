@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:baj"]={"bajeka":[185752,14596,133392,2465,45727,13906,6197]};

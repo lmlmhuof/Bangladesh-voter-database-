@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:roc"]={"rochulo":[3771],"rochotomo":[66120],"rochumuddino":[81692,98449,169989],"rochomoto":[84465],"rochimo":[104682],"rochumoddino":[124713,8210,143197,73972,20819,3025],"rochu":[125350,224756,10,118689],"rochimuddino":[283845,88748]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:pre"]={"premoronjono":[63544],"premo":[102034,101362],"premanondo":[415485]};

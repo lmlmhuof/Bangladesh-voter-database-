@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:nai"]={"nai":[41065,49254,64309,170779,5,1340,32920,56044,11728,26546],"naili":[175866,223827],"naima":[194786,176409],"naiju":[239814],"naida":[475249],"naimujjahano":[478254],"naimujo":[478659],"naimujojahano":[478717]};

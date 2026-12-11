@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:mma"]={"mmano":[25927]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:fur"]={"furujani":[47160],"furojano":[55337,105167,75120,130],"furo":[65915,13999,59862,43832,41240,143869,83113],"furoso":[184625],"furenecha":[285107,1791],"fureno":[285150],"furoko":[335489],"furokeso":[336065],"fura":[340300],"furono":[381397],"furomuja":[394381],"furutuno":[398106],"furujo":[489980]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:dou"]={"douloto":[10183,98552,268070,26124],"doula":[68692,1428,95540,33363],"doulodi":[204878],"doululuddino":[326823],"doulu":[330656]};

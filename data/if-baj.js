@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:baj"]={"bajhi":[54500,187131,1846,37047,105446,13028,67475],"bajindo":[312653]};

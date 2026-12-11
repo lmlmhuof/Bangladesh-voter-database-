@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:soc"]={"sochi":[5330,197450,284,1256,4789,635,102752,155392,17135,10193],"sochindro":[307435],"sochirani":[485475]};

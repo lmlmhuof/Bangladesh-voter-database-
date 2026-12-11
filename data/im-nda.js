@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:nda"]={"ndapi":[94514,111704]};

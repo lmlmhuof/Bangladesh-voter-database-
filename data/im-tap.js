@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:tap"]={"taposi":[2073,907,2641,10777,33655,119895,174,35823,258,290290],"tapohima":[36654],"tapeda":[37564],"taposhi":[171213,317612],"tapoti":[282811]};

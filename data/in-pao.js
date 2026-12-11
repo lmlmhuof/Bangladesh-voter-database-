@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:pao"]={"paotari":[235510,85483,47939,66,204,105610]};

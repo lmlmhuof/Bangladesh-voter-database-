@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:pun"]={"punoja":[6224],"punni":[350270],"punilo":[354255],"puni":[368224],"punomo":[487964],"punima":[496908]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:gou"]={"gouri":[5244,892,8974,1228,74,40,189780,169193,40440,72153],"goulonuro":[87485],"gouribala":[93690],"gourodami":[431815],"gourodani":[431817],"gouro":[431840,2671,50439,71]};

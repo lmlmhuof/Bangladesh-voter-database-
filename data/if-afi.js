@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:afi"]={"afilo":[19712,38835,37310,31064,3350,163603,86221],"afino":[35291,193300],"afiro":[65693,142,19376,4588,50524,17376,10,172461],"afijouddino":[104546],"afiroddino":[159047],"afijo":[317541],"afilouddino":[379777],"afiulya":[451052],"afiulyaho":[494559]};

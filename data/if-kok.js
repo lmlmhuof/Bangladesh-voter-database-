@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:kok"]={"koka":[30658,2,69,403959,8748,131],"kokrisi":[285554],"kokado":[338189],"kokoli":[351977],"kokilo":[355642,53],"kokono":[440658,39,4,2,41,81,8]};

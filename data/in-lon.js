@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:lon"]={"loni":[12942,269861,29762,115106],"lonchi":[356234]};

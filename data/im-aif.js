@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:aif"]={"aifulo":[220509,116837,41600,4,84,1241],"aifuno":[346519]};
