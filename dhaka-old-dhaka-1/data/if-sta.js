@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:sta"]={"stanu":[424775,1799,1]};

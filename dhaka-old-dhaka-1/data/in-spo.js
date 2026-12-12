@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:spo"]={"spopna":[45650,276299],"spondono":[135334,26824,181779],"sporsho":[162286,299517],"spopa":[225658]};

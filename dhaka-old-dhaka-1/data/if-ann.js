@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ann"]={"annafo":[48946,55741,1,20436,15661,59217],"annano":[54403,403261],"annu":[75261,217996],"annaro":[176339,156623],"annicho":[278721],"annaso":[461213]};

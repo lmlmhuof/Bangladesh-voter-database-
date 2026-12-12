@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:kku"]={"kkudorote":[184010,268085,4072]};

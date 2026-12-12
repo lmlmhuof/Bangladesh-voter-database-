@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:fac"]={"fachoyo":[62189],"fachi":[367020]};

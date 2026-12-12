@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:tto"]={"ttojufa":[105009],"ttolacho":[123728],"ttoyo":[257819,12715,100178],"ttohabo":[257861],"ttomoro":[327312,90,1981],"ttohiullaho":[327703],"ttosomano":[436868]};

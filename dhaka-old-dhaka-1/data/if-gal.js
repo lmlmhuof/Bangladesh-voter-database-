@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:gal"]={"gali":[23634,377926],"galibo":[157753,16487],"galu":[369064],"galebo":[407450]};

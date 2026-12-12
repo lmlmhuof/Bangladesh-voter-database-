@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:rar"]={"rareyo":[2091],"raricha":[52620],"rara":[57123,18826],"raro":[401863]};

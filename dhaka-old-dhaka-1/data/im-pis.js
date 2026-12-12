@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:pis"]={"pista":[257349,2798,1,1,596,2]};

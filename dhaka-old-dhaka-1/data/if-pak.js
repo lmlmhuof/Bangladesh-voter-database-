@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:pak"]={"pakhi":[83025,28736,40254,1],"pakku":[206887,190912],"paku":[267305,8147,1],"pakuyo":[288660],"pakkuyo":[289573]};

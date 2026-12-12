@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:mab"]={"mabiyo":[52075],"mabudo":[126979,8941,33002,186982,66867,29957],"mabina":[156777],"mabi":[167969,37579,138481],"maboruro":[180556],"mabino":[238700],"mabeyo":[245257],"maborura":[336537],"mabu":[353945],"mabosuraho":[445635],"mabochuro":[467046]};

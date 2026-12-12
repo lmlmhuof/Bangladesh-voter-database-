@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:gao"]={"gaono":[76631],"gaoso":[141238,150663,1,1,4,1],"gaojo":[174047,292952,40],"gaocho":[239840],"gaoharo":[350379],"gaochouddino":[405604],"gaoselo":[424865],"gaororo":[439960]};

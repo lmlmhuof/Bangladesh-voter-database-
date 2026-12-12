@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ksh"]={"kshiroda":[133051,4132,9194,525,1477,1694,50,767,506,277139,6604],"kshyanti":[134719],"kshenti":[134745,12267],"kshona":[138186],"kshonoprobha":[138326,82291],"kshoma":[143553,17657,285279,22815],"kshiro":[145308,8747,21],"kshetro":[179648],"kshyanto":[273752],"kshirono":[341386],"kshyantonecha":[420046],"kshirodo":[458443]};

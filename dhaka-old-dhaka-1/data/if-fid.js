@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:fid"]={"fida":[130734,4,1,4850,69531,46664,16192]};

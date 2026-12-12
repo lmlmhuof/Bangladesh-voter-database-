@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:opa"]={"opanggo":[144822,7016],"opanggono":[144824],"opanggomohono":[151839,5],"opajo":[302361]};

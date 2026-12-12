@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:dbi"]={"dbina":[74425],"dbipa":[103727],"dbipali":[137633,305773,4723],"dbilo":[211300],"dbitiyo":[357789,97090],"dbipu":[437489,2404],"dbipti":[468021]};

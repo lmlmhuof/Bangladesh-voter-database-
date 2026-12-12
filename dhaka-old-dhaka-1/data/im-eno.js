@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:eno"]={"enosima":[65204],"eno":[104111,56435,88564,22143,123826,19860,13351,18775,1,988,22063],"enojela":[234150],"enocha":[286024],"enobo":[359611],"enosono":[402101],"enojina":[431096],"enochano":[456967]};

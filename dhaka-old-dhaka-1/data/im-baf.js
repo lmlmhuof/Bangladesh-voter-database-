@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:baf"]={"bafadeno":[75376],"bafana":[133556],"bafateno":[180658,73766,1,852,17843,18740,174119],"bafatono":[185375,12193,30856,33581,2165,51245],"bafatuno":[218321,20708,30234,12638,2341],"bafatano":[263075],"bafatulo":[269283],"bafatunnecha":[283080],"bafati":[326922,39409]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:bej"]={"bejari":[9403],"bejali":[25656],"bejomo":[72365],"bejoni":[119151],"bejolino":[138483],"bejirono":[190249],"bejuyo":[199267],"bejiyo":[395684,9844]};

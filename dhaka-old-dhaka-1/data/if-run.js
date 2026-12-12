@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:run"]={"runnobi":[22098],"runu":[137556],"rungku":[427831]};

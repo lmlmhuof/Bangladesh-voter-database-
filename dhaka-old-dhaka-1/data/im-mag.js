@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:mag"]={"magofera":[129003,52947,94352,8625,44104,126365],"magoferi":[326563],"magoferato":[347517],"magofura":[358100],"magosuda":[435108]};

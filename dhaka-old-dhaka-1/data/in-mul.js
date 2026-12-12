@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:mul"]={"mulluko":[22322,57341,14,5415,249082],"mulliko":[43999],"mulai":[56075],"mulokojano":[83559],"mulotajimuro":[216370],"mulotano":[259738,3839,44590],"mulotajimo":[264041],"mulotana":[278792,18999],"mulloko":[279324],"mulotajo":[303411],"muloko":[310317,49075],"mulofoto":[327836],"mulo":[372635],"mulolemo":[432178]};

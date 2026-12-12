@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:fij"]={"fijola":[113610],"fijja":[155488,3483,240102],"fijolatunnesa":[350325],"fija":[399598]};

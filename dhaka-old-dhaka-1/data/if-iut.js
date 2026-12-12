@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:iut"]={"iututo":[83845,1890,1]};

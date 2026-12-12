@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:gac"]={"gachi":[113355,441,88024,65661,117116],"gachoji":[300655],"gacho":[446994]};

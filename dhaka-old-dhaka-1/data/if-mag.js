@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:mag"]={"magono":[32974,113318,16137,14877,8689,42785,98094],"magoribo":[34393],"maguno":[62785],"magoro":[134920],"magolubo":[161012,382],"magoferato":[350911,9858,95483]};

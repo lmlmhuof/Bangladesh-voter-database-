@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:era"]={"erano":[3653,368172,1],"erarulo":[24291],"erajo":[39715,71034],"era":[164059],"erado":[212001,142093,101730],"eradoto":[219509,133456],"erato":[389886],"erajulo":[403275],"eramo":[430035]};

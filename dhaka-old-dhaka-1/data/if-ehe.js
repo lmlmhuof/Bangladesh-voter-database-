@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ehe"]={"eheno":[51186,88326],"eheteshamo":[130410,6,364,11,1,2,138],"eheto":[130640],"ehetesamo":[284067]};

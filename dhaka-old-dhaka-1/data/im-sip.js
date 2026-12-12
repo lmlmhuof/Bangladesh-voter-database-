@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:sip"]={"siparunnesa":[40598,346030],"sipara":[46692],"sipiyo":[113260],"sipra":[148666],"sipa":[159178,157355],"sipai":[166953,174156],"sipatono":[191097],"sipono":[291152,3694,140545,29],"sipu":[435347,21873],"sipahiro":[459756]};

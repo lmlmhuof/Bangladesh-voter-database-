@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:dit"]={"ditu":[139353,316798],"ditendro":[150587]};
