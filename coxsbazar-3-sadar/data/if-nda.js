@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:nda"]={"nda":[640],"ndakyo":[1312]};

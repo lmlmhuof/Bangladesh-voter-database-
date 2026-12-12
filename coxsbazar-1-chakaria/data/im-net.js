@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:net"]={"neta":[90652,20607,118317,3245,114239,2406,1222],"netashbori":[185995,6]};

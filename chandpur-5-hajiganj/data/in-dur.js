@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:dur"]={"duro":[17351,14070,55593,6101,12708,38950,62626,9773,4986,6039,36178,10863,7831],"duroproti":[145429],"durojoro":[153727],"durolipi":[206693],"durolobero":[242897],"durino":[269909]};

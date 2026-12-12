@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ruf"]={"rufi":[163356,76506,6069,5826]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ele"]={"eledado":[196738,62014]};

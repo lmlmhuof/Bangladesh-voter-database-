@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:bad"]={"badolo":[27612,205,152741,18065]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:mem"]={"memongo":[24700,224,212,289],"membaro":[59201,21107,26740,82513,86295]};

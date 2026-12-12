@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:lac"]={"lachingo":[306684]};

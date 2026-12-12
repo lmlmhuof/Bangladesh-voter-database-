@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:bab"]={"babe":[27656],"baboro":[36078],"baborojano":[36762],"babu":[149764,32638,37100,2248,7809,68605],"babulo":[155458],"babhini":[184751],"baboli":[249305,60]};

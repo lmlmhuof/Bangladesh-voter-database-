@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:upa"]={"upa":[25552,8007],"upasona":[106406,123033,68765,132,1,1,211,22]};

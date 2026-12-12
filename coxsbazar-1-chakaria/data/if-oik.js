@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:oik"]={"oikindro":[172802,2,23]};

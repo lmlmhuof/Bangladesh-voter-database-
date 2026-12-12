@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:lam"]={"lamongo":[25024,33,487,341483,15],"lamo":[210028],"lamango":[306278]};

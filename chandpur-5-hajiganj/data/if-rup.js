@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:rup"]={"rupo":[22215,59939,55052,37918,66952,328,12945],"rupono":[24506],"rupochanodo":[146325],"rupendro":[183906],"rupojalalo":[233230,8825,22],"rupochano":[240892],"rupi":[276204]};

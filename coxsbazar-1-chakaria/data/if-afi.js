@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:afi"]={"afi":[141768,34,9,13650,87452,89812],"afifullaho":[351974]};

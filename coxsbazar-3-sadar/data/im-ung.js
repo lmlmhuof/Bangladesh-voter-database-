@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ung"]={"ungogafru":[626],"ungkachingo":[1247,293],"ungkachino":[1597],"ungo":[203535,19597],"ungokhaino":[221342],"ungka":[223464]};

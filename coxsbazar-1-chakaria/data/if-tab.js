@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:tab"]={"tabelo":[200062],"tabinulo":[321269,1]};

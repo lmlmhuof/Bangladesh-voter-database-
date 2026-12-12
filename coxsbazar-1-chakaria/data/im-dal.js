@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:dal"]={"daliyo":[63842,124685,4,6275,89417,112,64791]};

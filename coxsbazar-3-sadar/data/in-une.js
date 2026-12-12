@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:une"]={"uneno":[941,202578],"unengoyo":[1087],"uneyo":[1470],"unekhino":[202773],"une":[213323,10787],"unengokhingo":[224009]};

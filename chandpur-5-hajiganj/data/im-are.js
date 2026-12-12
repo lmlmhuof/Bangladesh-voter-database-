@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:are"]={"arefa":[10587,10,10706,2357,45808,16687,49,8252,76247],"arekono":[11324],"arecho":[45932],"arero":[47202,6,91369],"arefatullecha":[60338],"arecha":[67232,54933,12326,47187],"areja":[75674,159171],"arepa":[85844],"arepu":[135645],"arellecha":[202277]};

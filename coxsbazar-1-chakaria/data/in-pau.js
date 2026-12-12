@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:pau"]={"pausi":[23991],"pauyo":[136937]};

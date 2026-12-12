@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ime"]={"ime":[23,182,1,1,1189,219714]};

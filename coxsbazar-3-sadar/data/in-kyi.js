@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:kyi"]={"kyi":[1110,201591,0]};

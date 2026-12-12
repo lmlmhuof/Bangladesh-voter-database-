@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:hut"]={"huthoino":[517,355],"huthoinoongo":[752],"huthoinocha":[1293,32],"hutheno":[205281,1412,14739],"huthui":[209684]};

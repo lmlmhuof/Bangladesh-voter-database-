@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:lha"]={"lhakhinu":[213322],"lha":[213349],"lhacheno":[213349]};

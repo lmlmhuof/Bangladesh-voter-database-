@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:kra"]={"krafru":[100806],"kranu":[306255],"krachongochingo":[306670,78],"krachongo":[306727]};

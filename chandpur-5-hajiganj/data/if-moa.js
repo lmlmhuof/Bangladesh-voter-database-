@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:moa"]={"moaho":[183326,52254,6986,11009,40870]};

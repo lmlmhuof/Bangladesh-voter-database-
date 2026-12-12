@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:pru"]={"prusango":[24634],"pru":[24636,572,340,254906,25750,414,124,11,24910],"pruma":[25422,281208],"prutheimongo":[306414],"prumase":[306777],"prumashe":[306798]};

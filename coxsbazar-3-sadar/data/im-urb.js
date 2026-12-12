@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:urb"]={"urboshi":[7270,85217,548,380,35,3127,62,301,52628,77943],"urboshirani":[98002],"urbosi":[221310,2379,9],"urbashi":[223048]};

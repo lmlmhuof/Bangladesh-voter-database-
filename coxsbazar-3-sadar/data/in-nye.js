@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:nye"]={"nye":[847,0,192]};

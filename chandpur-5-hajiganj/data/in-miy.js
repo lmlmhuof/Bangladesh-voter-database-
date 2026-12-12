@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:miy"]={"miya":[29362,4749,158373,39898,30091,5530]};

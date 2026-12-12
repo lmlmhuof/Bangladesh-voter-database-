@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:nap"]={"naprori":[36,26]};

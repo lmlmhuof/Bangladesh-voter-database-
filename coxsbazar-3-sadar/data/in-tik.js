@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:tik"]={"tikoli":[51561,73394,44751,66,42500],"tikolu":[91868,5680,27907,96569]};

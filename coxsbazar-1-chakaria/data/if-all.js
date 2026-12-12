@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:all"]={"allama":[46745,98]};

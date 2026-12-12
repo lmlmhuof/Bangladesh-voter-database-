@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:tac"]={"tacholima":[14056,76727,39111,5216,26886,8,21746,1,1212,11918,13546,23974,37],"tachomino":[43293],"tachonecha":[60253],"tacho":[108927],"tachonimo":[152372]};

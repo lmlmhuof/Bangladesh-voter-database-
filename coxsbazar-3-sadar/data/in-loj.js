@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:loj"]={"lojjatunnecha":[24012],"lojjatuno":[35630]};

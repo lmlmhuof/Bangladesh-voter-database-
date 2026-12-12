@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:lum"]={"lumongo":[11,857,202157,6634,5]};

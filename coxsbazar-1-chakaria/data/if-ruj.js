@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ruj"]={"ruji":[14872,83812],"rujjamano":[23260,46215,106082,190503],"rujolo":[158553],"rujo":[175190],"rujono":[306848]};

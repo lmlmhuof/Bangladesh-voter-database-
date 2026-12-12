@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:rip"]={"ripito":[87220,1],"ripono":[97256,72274,1159,38864,12387,4584],"ripruchai":[209070,647]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:fas"]={"fashero":[768,35,159],"fase":[1030,323,315]};

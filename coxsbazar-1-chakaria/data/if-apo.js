@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:apo"]={"apolatuno":[108830,695,3,5820,55233],"apono":[121686,2074,3658,190788,154,52199],"apodulo":[187458],"apotabo":[231067]};

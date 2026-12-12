@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:usa"]={"usango":[24813,38,414,280834,291,352],"usaingome":[25444],"usano":[25548],"usangome":[25563],"usama":[81188,30411,38,2866,40641,22616,982,950,16141,79495,77034,28516],"usabino":[114503],"usaido":[221098],"usaidulo":[225269],"usamabino":[250185,135012],"usaiyo":[280341],"usai":[306681],"usangopru":[306781]};

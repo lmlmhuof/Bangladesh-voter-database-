@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:pan"]={"pano":[217,7703,36487,94764,51459,5741,2676,2685,93026],"pantu":[1917,2480,309],"pande":[5660],"panocho":[27951,228469,49013],"pandobo":[49475,168984],"panochokuri":[66266],"pana":[99069],"panchu":[148612],"panori":[191992],"panochokori":[226678],"paneshboro":[228025,107],"panjoto":[291890]};

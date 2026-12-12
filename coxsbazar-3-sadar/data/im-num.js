@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:num"]={"numa":[205519],"nume":[221391,25,430]};

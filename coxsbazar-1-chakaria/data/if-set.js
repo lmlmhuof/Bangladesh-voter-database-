@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:set"]={"setu":[37493],"setarulo":[208380,18]};

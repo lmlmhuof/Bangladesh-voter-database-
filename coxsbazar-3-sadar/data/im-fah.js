@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:fah"]={"fahema":[16868,165809],"fahomida":[34158,102622,5940,3914,56695,34145],"fahamuda":[59014],"faharecha":[116459,5243,1805],"fahamida":[200609],"fahima":[220342]};

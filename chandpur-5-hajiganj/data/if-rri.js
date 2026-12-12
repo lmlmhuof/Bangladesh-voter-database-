@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:rri"]={"rri":[138540,123801],"rridamo":[306874]};

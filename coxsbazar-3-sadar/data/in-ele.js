@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ele"]={"elemuno":[23173,76098,10099,4658,95888],"elemunnaharo":[71336,22705,37264,15452,3247,89625],"elemono":[140090],"elema":[159286]};

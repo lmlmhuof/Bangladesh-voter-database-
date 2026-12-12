@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:obr"]={"obrika":[115720,9,11]};

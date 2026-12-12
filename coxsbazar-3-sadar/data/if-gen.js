@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:gen"]={"genu":[92389],"genola":[186928],"genando":[223677]};

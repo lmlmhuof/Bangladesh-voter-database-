@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:pti"]={"ptisto":[101065,1310]};

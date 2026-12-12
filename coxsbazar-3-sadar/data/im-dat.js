@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:dat"]={"dathi":[600,477],"datulo":[236806]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ech"]={"echingo":[64,727,220917],"echuro":[6363,4],"echano":[17735,83853],"echarulo":[50699,16093,123746,71,21,22083,1],"echomailo":[119073],"echo":[123593],"echohako":[126459],"echanulo":[127690],"echaro":[128544],"echamo":[199559],"echa":[203762,3268],"echi":[205048],"echako":[214313],"echingomongo":[221279]};

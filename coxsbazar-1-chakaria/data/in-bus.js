@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:bus"]={"busharatulo":[79992],"bushorato":[87001],"bushora":[108412,17849,15318,23237,42673,43149,34485,56237,8406,16479,13641],"busorato":[110909],"busora":[300713],"busongo":[306325],"busangori":[306772]};

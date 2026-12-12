@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:bic"]={"bicholokshi":[92110],"bichitra":[187387]};

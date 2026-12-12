@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:nis"]={"nishi":[92035,66259,47186,20141],"nisai":[97247],"nishato":[124710],"nistaro":[212976],"nishichondro":[234170]};

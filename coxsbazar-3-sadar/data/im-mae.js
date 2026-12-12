@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:mae"]={"maekhai":[3],"maekhaino":[59,217],"mae":[240,493,349,21,321],"maechingo":[382,817,233,213],"maesai":[525],"maenu":[542],"maecheno":[589,201656],"maecha":[1138],"maechino":[1145,269,1,201372,2282,18],"maekhino":[1628,211796],"maengko":[205027],"maengka":[206735],"maeyo":[221912]};

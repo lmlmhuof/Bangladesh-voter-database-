@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:rol"]={"rolotajo":[6210,384327]};

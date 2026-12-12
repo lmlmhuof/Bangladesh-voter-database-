@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:uto"]={"utopolo":[106493,53140,64,76,10603,51524,3343,5645,3469],"uto":[204935],"utosobo":[227054],"utopolomoyo":[227261],"utokyo":[234768]};

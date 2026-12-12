@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:lin"]={"lineto":[45288],"lingokono":[116709,171492,30987],"lina":[314492,34289,14839]};

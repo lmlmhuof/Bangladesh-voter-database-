@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ang"]={"angothoinosa":[305],"ango":[1542,102140,21,100691,386,318,18334,7476,6758,138],"angothoinochingo":[1557],"angokyomano":[80827],"angguro":[125436],"anggunoro":[125773],"angoki":[169728],"angokula":[202885],"angoshu":[210094,16513],"angohatheno":[213367],"angochatheno":[221164]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:gos"]={"gosendo":[105916],"goshto":[163408]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:tol"]={"tola":[90673,19774],"tolomo":[369758,346]};

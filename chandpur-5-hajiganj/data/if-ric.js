@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ric"]={"richalato":[75694,5317]};

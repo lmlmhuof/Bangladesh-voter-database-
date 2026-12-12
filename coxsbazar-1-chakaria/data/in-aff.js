@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:aff"]={"affano":[87312,132006]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:pah"]={"paharacha":[117787],"paharecha":[123905],"pahareja":[123940],"paharaja":[151703,62867],"paharajo":[211607]};

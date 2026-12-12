@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:tap"]={"taposiro":[45684],"taposo":[102981,63,77191,503,171667,2936,70,1430]};

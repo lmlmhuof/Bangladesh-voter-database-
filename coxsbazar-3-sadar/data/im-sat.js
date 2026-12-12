@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:sat"]={"sathi":[91452,66150,1456,65171,3463,862,9959],"sattaro":[146652],"satri":[203578,1]};

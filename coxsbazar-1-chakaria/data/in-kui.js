@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:kui"]={"kuilya":[37965,118251],"kuillya":[230094,143491],"kuino":[238514]};

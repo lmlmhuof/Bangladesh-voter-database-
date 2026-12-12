@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:gac"]={"gachi":[25968]};

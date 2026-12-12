@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:raf"]={"rafikuro":[241211],"rafu":[318377,2],"rafi":[379637,3335]};

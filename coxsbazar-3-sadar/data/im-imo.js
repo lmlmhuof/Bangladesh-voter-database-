@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:imo"]={"imotiyo":[20827,10,210,115333,47378,1314,10,15802],"imo":[142708],"imotajo":[202198]};

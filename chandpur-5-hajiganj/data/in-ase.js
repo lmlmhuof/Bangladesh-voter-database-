@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ase"]={"aseko":[69764,2425,13640,146150,52101],"asemo":[210791]};

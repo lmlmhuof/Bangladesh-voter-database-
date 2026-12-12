@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:bro"]={"brojobala":[12284,435,1,202655,91524,71939],"brojo":[13277,95030,14088,2,1,63,45967,1,1,137,216,3202,8142,49443,116729,3336],"bronchochari":[116485,1,1,1,2,158,45],"brokshochari":[116552,90],"brojeshbori":[215124],"brojomali":[229845],"bromashbori":[351088,555]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:opn"]={"opnoshori":[201913]};

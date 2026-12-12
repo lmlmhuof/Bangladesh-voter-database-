@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:pur"]={"puri":[8455,180],"purono":[12768],"puro":[124265]};

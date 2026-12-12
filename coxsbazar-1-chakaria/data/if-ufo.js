@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ufo"]={"ufochingo":[24652,2,871],"ufo":[129179,203187,58909],"ufocha":[280382,1],"ufocheno":[306691]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:hug"]={"hugyo":[24878,281284]};

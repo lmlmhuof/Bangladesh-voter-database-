@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:tan"]={"tanda":[16884,47322,69822],"tanti":[232874]};

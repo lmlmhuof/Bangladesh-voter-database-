@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ope"]={"opendro":[96553,30573,44417,24002,32779]};

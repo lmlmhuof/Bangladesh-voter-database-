@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:aky"]={"akyoe":[1087],"akyo":[1581,79127,139,128431,14012,1,820,169]};

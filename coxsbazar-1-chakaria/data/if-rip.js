@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:rip"]={"ripono":[13233,37,98317,47207,159494,62771],"ripino":[37532]};

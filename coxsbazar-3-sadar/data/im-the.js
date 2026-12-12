@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:the"]={"thesra":[60],"thei":[1127],"thenoji":[1579],"theno":[209713],"the":[221451,4029]};

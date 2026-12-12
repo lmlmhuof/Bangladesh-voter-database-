@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:nod"]={"nodorma":[24891,2]};

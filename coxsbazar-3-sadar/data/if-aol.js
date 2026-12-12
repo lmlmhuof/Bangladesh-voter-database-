@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:aol"]={"aoladaro":[111818,16442],"aoliyo":[142621],"aolado":[149656]};

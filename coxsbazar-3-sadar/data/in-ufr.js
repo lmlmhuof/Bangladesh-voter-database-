@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ufr"]={"ufrucheno":[198191]};

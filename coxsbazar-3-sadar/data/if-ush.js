@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ush"]={"usha":[588,491,126254,605,1213,80157,16421,5],"ushango":[224866],"usho":[230865]};

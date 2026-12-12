@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:buo"]={"buoyo":[212540,336]};

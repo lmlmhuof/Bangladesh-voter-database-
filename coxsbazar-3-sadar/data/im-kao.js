@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:kao"]={"kaocharo":[87213,36456,2,28124,11046,39131,9700,6451],"kaosaro":[116962,6074,4289,357,1796,44],"kaochoro":[202522],"kaochora":[225955]};

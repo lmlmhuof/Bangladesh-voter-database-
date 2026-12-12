@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:usf"]={"usfoto":[164205,10566,55680]};

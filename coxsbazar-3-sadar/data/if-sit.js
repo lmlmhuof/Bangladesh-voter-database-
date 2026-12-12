@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:sit"]={"sita":[105908,925],"sitonatho":[170203,25],"sitanatho":[170539,17954,7712],"sitabo":[207080],"sitiyo":[221545],"sitaramo":[232441]};

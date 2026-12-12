@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:tai"]={"taijulo":[397,270386,47263,60],"taijalo":[113255]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:bya"]={"byamongo":[24851,342834]};

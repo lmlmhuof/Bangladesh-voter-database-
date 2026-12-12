@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:upo"]={"upochingo":[25112,304],"upodesho":[112733,1557],"upondro":[217526,80606,150,1,11,48046,8735,30387,1420],"upondrolalo":[217624],"upo":[263060],"upolo":[298332],"upondo":[341519]};

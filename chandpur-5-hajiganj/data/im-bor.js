@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:bor"]={"boruno":[8098,42759],"borullecha":[15357],"boru":[19954,7297,42819,34330,4250,35189],"borokotero":[43391,151109,77219],"borobotero":[50502],"boroda":[104520],"borogomo":[107394,88936,26888],"borokoti":[214792,58074],"borono":[218324],"borokotellecha":[233270],"borokoterollecha":[271964],"boruni":[286818],"boro":[292675]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:rit"]={"ritono":[92138,76500],"ritu":[106061,1354,77333],"rithono":[225712],"ritipurno":[232059]};

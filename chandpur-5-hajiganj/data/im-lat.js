@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:lat"]={"latullecha":[108715,138067],"lata":[190033]};

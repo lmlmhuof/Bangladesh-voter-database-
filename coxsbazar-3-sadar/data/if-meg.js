@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:meg"]={"megyo":[1547],"meghonatho":[96689,35,9973,50543,1336,766,42023,3880,16478],"meghu":[124329,965],"megho":[124619,30694],"megu":[125494],"meghorajo":[232743]};

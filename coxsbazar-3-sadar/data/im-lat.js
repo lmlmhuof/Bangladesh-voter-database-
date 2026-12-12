@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:lat"]={"laturi":[51440,52092,2490,76,52257],"latu":[51645,116332],"latudo":[157405],"latoni":[165687],"latajja":[166559],"latuno":[192915],"latulo":[216667],"latosbi":[234034]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:res"]={"reshomoto":[113169,740,346,396,8579,110141,59278],"resoto":[144093],"reshoto":[241436]};

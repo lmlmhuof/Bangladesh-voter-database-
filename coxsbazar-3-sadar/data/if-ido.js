@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ido"]={"idoricho":[52535,41378,87777],"ido":[129263,73007]};

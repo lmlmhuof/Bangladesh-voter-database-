@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:tho"]={"thoyo":[24648,97,179,165,0,255367,25699,60987,1068],"thonochingonu":[24770],"thoi":[280213,25943,215],"thoicha":[306131],"thoingo":[306159,332,46,15],"thoino":[306201,60930],"thoiemongo":[306406],"thoingoyo":[306520]};

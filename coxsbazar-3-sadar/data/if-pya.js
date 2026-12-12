@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:pya"]={"pyatalo":[61149],"pyatano":[61245],"pyatari":[128324],"pyari":[226715],"pyadha":[235982]};

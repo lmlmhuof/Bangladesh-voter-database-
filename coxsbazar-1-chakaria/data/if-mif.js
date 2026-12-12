@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:mif"]={"mifota":[131921],"mifotabo":[137299],"mifotahulo":[150524]};

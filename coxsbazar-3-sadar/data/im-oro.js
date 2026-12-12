@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:oro"]={"oronyo":[6832,1,2,273,25,14,142232,52788,1,23426],"oropennicha":[15042],"orosi":[40378],"oropona":[124420],"oromoru":[142226,15610],"oroushono":[167898],"orongguno":[170196],"oroshi":[171851,8,1,62310],"oro":[202994,735],"orokeshbori":[227751]};

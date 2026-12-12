@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:hup"]={"hupru":[202016,28,2741]};

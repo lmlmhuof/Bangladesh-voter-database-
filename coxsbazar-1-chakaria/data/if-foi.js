@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:foi"]={"foijuro":[65931],"foirodouso":[165090,67190],"foirujo":[240166],"foiyo":[313537,20166,134,2]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:rsh"]={"rshoma":[39302,112212]};

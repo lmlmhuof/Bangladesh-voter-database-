@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:bri"]={"brindabono":[1230,21122,2626,113820,1,1672,1,83,31960,1094,78,809,24591,4,108191],"brittohorono":[91731]};

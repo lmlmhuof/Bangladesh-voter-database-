@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:aut"]={"autheno":[81065,132885]};

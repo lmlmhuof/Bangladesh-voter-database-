@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:joy"]={"joyonalo":[70990,80167,62096]};

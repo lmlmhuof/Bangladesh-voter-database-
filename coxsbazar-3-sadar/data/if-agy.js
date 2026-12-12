@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:agy"]={"agyo":[1286,131,97,25]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:shb"]={"shboroshoti":[191651],"shboro":[206961],"shbodeshi":[219575],"shbopona":[227217,10653],"shbomorotellecha":[250865]};

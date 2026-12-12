@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:let"]={"leturamo":[229391,500],"letu":[346611,2783]};

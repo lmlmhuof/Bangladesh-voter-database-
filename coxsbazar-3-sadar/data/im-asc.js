@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:asc"]={"aschefa":[85250]};

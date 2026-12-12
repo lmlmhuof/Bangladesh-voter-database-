@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:sio"]={"sioyo":[1330,360]};

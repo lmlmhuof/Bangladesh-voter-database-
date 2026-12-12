@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:gri"]={"grishochondro":[112907],"griso":[173048,178974]};

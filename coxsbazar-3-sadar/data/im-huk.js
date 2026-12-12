@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:huk"]={"hukhino":[111,205426],"hukyou":[189,966,341],"hukyokhino":[974],"hukyochingo":[1160],"hukhinungo":[1231],"hukaringo":[1307],"hukyo":[1559],"hukhingonu":[221432]};

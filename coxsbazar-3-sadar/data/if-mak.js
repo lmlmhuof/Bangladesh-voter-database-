@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:mak"]={"makochudulo":[33525],"makkalo":[56421],"makekujo":[62774],"makobulo":[85893,1735],"makhono":[107430,113553,3733,3672],"makochuduro":[127049,712,1455,65004],"makotulo":[127224],"makosuduro":[128621,39460,59587],"makosudo":[131681,976,305,17573,67536,9804],"mako":[146046],"maku":[152874,14903],"makhomo":[221459]};

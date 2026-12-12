@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ema"]={"ema":[10016,168756,93523,58,34,20,14,20362]};
