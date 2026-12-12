@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:dbi"]={"dbino":[14220,42421,30605,9,1,4,3,100406],"dbireno":[186629],"dbine":[197701]};

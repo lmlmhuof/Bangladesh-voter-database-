@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:san"]={"sano":[8422,14430],"sanopo":[34513],"sangoma":[69607,42132,2],"sana":[76040,406,18,28031,3574,78558],"sanaullaho":[107663],"santasho":[120440],"sanoyo":[152030]};

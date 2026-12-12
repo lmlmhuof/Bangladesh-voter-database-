@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:mat"]={"matu":[96606],"mata":[136812,72932],"matoyo":[165706]};

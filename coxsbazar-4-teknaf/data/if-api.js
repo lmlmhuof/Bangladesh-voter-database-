@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:api"]={"apingo":[188084,9360]};

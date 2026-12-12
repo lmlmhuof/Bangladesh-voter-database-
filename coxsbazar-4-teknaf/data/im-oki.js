@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:oki"]={"okingopu":[165470,1145]};

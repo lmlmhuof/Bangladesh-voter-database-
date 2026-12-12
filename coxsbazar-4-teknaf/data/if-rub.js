@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:rub"]={"rubelo":[7112,37]};

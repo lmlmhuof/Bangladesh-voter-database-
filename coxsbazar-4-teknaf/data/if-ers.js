@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ers"]={"ershado":[135846,228,407,24,1,63]};

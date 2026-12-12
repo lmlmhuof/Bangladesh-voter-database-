@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:jug"]={"jugiongo":[19037,292,11],"jugi":[19060],"jugyodhongo":[19274],"jugesho":[45813,10706],"jugendro":[51768,4754],"jugolo":[56534],"jugesoshoro":[147262],"jugyaso":[166812]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:bin"]={"bindu":[8534,83378,64655,39375],"binencho":[12736,628,2,25],"binoncho":[12813,627],"bincho":[13482],"binenjo":[13695],"bineda":[13745],"binonda":[13756],"binchu":[17000],"binoto":[17183],"binoda":[34374],"binodo":[34388,83855,3,1,175,67856,451],"bini":[56537,293,1],"bina":[56554],"binimohono":[56600,300],"binosho":[102226]};

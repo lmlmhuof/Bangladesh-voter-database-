@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:jum"]={"jumola":[95939,16,783,843,29465],"jumla":[96736]};

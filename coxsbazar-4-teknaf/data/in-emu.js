@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:emu"]={"emulo":[10044,172,50328,97248,32027]};

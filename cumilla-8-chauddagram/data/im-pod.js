@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:pod"]={"poddha":[7674,33984,322,12942,8193],"podnini":[55605],"poddopoti":[55742,1154],"poddo":[58399,1],"poddoni":[58404],"poddhoboti":[67615],"poddhaboti":[67630,12,454,85845,273],"poddaro":[103031,59424,548,23190,484],"poddho":[153869],"poduyo":[244385]};

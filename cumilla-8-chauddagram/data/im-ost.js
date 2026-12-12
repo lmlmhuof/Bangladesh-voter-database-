@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ost"]={"ostomi":[78683,2848,919,14595,82007,8073,118017,2,1],"ostiyo":[356828]};

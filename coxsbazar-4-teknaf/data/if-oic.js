@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:oic"]={"oichanu":[2567,16717],"oichaiyo":[18772,20]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:kej"]={"kejiro":[247938,1031]};

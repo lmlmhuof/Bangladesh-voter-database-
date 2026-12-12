@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:nep"]={"nepalo":[51760,5120,54]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ona"]={"onamika":[183240,162],"onaija":[213193,4060],"onaicha":[217214],"onaja":[360187,129,2],"onayo":[381584]};

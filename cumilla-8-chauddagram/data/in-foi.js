@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:foi"]={"foirodouso":[87024,181154,4761,16342,1493,35870],"foirodauso":[285446]};

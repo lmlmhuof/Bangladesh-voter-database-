@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ken"]={"kenochabi":[19014,60,7,239,145911],"kengocha":[166247,23,359],"kengochau":[167072,1,7,71]};

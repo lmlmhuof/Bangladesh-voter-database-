@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:pol"]={"polo":[27005],"poliyo":[29096],"poli":[76153,398]};

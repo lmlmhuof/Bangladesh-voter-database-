@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:kuh"]={"kuhinuro":[7962,91541,197,1923,63643],"kuhairo":[36868]};

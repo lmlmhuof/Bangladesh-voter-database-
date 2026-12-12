@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:pan"]={"panochokodo":[33589],"pana":[128036]};

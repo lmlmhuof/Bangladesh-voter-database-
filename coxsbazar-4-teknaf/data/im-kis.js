@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:kis"]={"kisomoto":[44714,192,1634,3505,1705]};

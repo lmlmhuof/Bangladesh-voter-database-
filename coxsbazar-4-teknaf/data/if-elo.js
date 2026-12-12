@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:elo"]={"elo":[15018,9563,17554,92,6387,608,203,757,933,10798,1,405,271,32735,56374],"elohadado":[31239,18299,1159],"elohadoto":[50476],"elohadato":[50769],"elolacho":[64868],"elolachuro":[133928]};

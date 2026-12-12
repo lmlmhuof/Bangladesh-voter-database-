@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:tos"]={"tosho":[40756,146985,143822,35408],"tosolimo":[45803,224878,30235,42323,1,26122],"tosijo":[150711],"tosiro":[231247],"tosolimuro":[247559,645],"toshriro":[303200]};

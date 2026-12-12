@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:aib"]={"aibo":[81023,7,8653,87562,1357,901,70,83,120]};

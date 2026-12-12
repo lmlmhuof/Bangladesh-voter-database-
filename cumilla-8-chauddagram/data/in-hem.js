@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:hem"]={"hemolota":[150872,1,36175],"hemika":[184953],"hemona":[194417],"hema":[290934],"hemono":[327828],"hemayo":[374614,22015]};

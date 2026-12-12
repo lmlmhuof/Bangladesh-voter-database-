@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:las"]={"laseongo":[13589],"lasingo":[74677]};

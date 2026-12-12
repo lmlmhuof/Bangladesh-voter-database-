@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ela"]={"elacho":[1223,158213,27729,1162,3,648,552,15,7938,132,556,115],"elajo":[1483,347,194,3],"elamongo":[17705,147182],"elamo":[19251,161523],"eladuro":[19456],"elahadato":[26843],"elahi":[42462,44973,238,105233],"elahodado":[51250],"eladado":[52345],"elahodato":[59873],"elahado":[156366],"elabo":[188329]};

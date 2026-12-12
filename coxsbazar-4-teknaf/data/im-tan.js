@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:tan"]={"tanochingo":[18646],"tanojuma":[142341],"tanojima":[152044],"taniyo":[179689]};

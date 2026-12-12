@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:sat"]={"satobala":[56782]};

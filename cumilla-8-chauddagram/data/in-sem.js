@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:sem"]={"semolo":[37215,262910],"semu":[46951],"sembu":[72903],"semola":[80860,240068],"sembhu":[162832],"semona":[256255,126710,77],"semana":[356542]};

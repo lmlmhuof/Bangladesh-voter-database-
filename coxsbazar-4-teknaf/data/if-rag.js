@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:rag"]={"ragulo":[85814,6747],"ragebulo":[193208,15,1040,151]};

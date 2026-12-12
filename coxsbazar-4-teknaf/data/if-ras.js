@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ras"]={"rashedo":[909,131504,215,33,36062],"rashiongo":[19057,64,3,147778],"raso":[56911],"rashedulo":[67408,1,20794],"rashelo":[89264],"raselo":[104240,96231],"rashiramo":[136604],"rashido":[161038],"rasono":[168432]};

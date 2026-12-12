@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:du"]={"du":[504,0,65119,29502,4294]};

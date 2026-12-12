@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:gob"]={"gobindo":[34854,2489,148088,2447,144090,54134],"gobindro":[367132]};

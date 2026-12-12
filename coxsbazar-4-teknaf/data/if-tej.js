@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:tej"]={"tejondro":[8305,48357,99903],"tejendro":[9459,42363,66433,38316,32253,3919,5049],"tejendrolalo":[51921,37,1,1,1],"tejondo":[195868]};

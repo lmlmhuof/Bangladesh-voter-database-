@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:obh"]={"obhiramo":[1372],"obhinno":[44294],"obhimanyo":[51761],"obhinasho":[188121]};

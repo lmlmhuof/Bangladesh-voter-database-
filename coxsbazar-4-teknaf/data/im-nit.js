@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:nit"]={"nitu":[199901]};

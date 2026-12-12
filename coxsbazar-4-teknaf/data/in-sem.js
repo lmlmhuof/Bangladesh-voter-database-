@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:sem"]={"semi":[52770,64326],"semono":[57735,13420,6748,104940]};

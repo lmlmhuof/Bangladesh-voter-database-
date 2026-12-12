@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:yob"]={"yobaho":[400,14403],"yobairo":[10432],"yobayo":[77599],"yoba":[100625,39115],"yobo":[113090]};

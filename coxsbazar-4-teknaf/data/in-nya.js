@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:nya"]={"nyalacha":[15983],"nya":[19036,46365],"nyansi":[36170,3013],"nyano":[65669]};

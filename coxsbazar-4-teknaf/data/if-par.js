@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:par"]={"parobhejo":[7859,182769,713,3870,40],"partho":[118352],"paruko":[197227]};

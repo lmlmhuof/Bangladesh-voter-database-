@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:nid"]={"nidhano":[102529,94694,698]};

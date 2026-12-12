@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:toc"]={"tocholima":[36157],"tochorero":[104550,453,5],"tochura":[154578,130539],"tochira":[337100,3958,490,169,77691],"tochi":[353129]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:sin"]={"singocha":[74414]};

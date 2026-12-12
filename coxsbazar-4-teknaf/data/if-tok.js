@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:tok"]={"tokikulo":[186274],"tokoluso":[186641],"tokoluchuro":[188915,1175]};

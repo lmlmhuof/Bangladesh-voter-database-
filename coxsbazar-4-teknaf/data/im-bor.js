@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:bor"]={"borniko":[1547,1],"borapainochingo":[19037],"boro":[24130],"boroda":[73861,3,3,1,47],"boru":[110324],"boruja":[114606],"borobi":[149156],"borujano":[185276]};

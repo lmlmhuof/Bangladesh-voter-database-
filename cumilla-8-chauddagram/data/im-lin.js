@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:lin"]={"linufa":[51756,206133,81659],"lina":[134294,9942,181582],"linuyo":[238574]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:don"]={"dona":[18030,2199,49702,1,873,350,210,105247],"dongka":[65650]};

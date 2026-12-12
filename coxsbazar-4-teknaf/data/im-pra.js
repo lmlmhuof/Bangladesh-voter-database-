@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:pra"]={"prachingoma":[34520],"prarthona":[73670],"prakriti":[190794],"pratoja":[197287]};

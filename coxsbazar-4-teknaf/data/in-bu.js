@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:bu"]={"bu":[65725,0]};

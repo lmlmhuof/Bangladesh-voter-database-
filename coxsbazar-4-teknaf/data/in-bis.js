@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:bis"]={"bishaka":[13086],"bishakha":[18746],"bishbaso":[51765,1,113,87,92,48,138192,224,435,4909,2111],"bishbonatho":[51961],"bishokha":[56594],"bishbojito":[56798,131811,1397,788,7107,4],"bisomi":[102728,4860,1481],"bisome":[190446]};

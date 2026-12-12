@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:hri"]={"hridono":[88881,77142,25470,41118,1739,6121,6063],"hridoyo":[144076]};

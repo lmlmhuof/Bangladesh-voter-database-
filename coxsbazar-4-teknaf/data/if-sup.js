@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:sup"]={"supriyo":[12738],"supi":[106637,17604]};

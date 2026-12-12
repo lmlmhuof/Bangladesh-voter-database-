@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:kon"]={"kongongkochu":[34386],"kongongkachu":[34397],"kongohupru":[34412,148,4],"kongo":[34520,163183],"koningo":[65474]};

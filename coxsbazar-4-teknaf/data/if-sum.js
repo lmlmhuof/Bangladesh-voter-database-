@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:sum"]={"sumongo":[5634],"sumodotto":[17276],"sumolo":[17321],"sumono":[56691,125660],"sumonto":[101898,52812]};

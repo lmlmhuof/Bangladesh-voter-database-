@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:rip"]={"ripa":[68623,77415],"ripu":[125681,29]};

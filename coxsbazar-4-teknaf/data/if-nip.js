@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:nip"]={"nipuchingo":[18700],"nipujaino":[18703],"nipeno":[51775],"nipuro":[195144]};

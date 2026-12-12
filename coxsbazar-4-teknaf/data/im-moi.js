@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:moi"]={"moijano":[3096],"moinau":[13328],"moino":[15811],"moichau":[19147],"moimuna":[79568],"moija":[100654],"moina":[109200,54762],"moicho":[141861],"moiso":[147753],"moisa":[148452],"moichami":[165936],"moicha":[167027,1],"moi":[177821]};

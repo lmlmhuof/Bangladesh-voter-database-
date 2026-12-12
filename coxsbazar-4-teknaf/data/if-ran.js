@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ran"]={"rano":[96157,1500,91],"rana":[110115],"ranocha":[119175],"rango":[165969],"rangoongo":[166928],"rani":[180509]};

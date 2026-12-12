@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:had"]={"hadicha":[11714,26,126,123490],"hadisa":[12177,421,39,3596,431],"hadija":[15001,23,1216],"hadeja":[75424,94954],"hadosa":[102236]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:nin"]={"ningoni":[34481],"ningo":[34489,31229,0],"nini":[34567,17,1],"ningokhai":[65566]};

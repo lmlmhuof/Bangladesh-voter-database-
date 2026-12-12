@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:kon"]={"kongolacha":[5984],"konchono":[18734],"konika":[34517,22209,45785,92205],"kona":[40944,10164],"konoko":[46349],"kongo":[65404,118],"konoyo":[65651],"konokochanopa":[93489]};

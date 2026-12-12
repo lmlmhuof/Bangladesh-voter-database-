@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:omm"]={"ommoto":[27010,67444,94000]};

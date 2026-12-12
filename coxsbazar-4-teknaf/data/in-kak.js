@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:kak"]={"kakoli":[2666,8277,60,32524,1411,57673,11053],"kakingo":[19367],"kakoti":[44291],"kakuli":[51360],"kakolima":[53010],"kakhano":[199241]};

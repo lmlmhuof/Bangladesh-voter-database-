@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:hor"]={"horishongokoro":[52011],"horinatho":[52078],"hori":[52129,4392,230,95,28,83,7,16959,1,60491,54481,3396],"horomano":[60651],"horishchondro":[102944]};

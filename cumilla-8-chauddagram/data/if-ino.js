@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ino"]={"inochano":[58110],"inotajo":[63354,51042],"inolamo":[117990,225354],"inochono":[178186],"inocharo":[188052],"inotu":[193814,177519,48885],"inosano":[346292],"ino":[384561]};

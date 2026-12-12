@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:sus"]={"sushilo":[51778,50116,12334,73037,63,9739,169,713],"sushangoko":[60028],"suseno":[103332]};

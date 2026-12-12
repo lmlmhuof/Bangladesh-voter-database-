@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:pre"]={"prema":[6478,2621,47727,16851],"premoshi":[8197]};

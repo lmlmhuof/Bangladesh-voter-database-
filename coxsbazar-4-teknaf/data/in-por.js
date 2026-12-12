@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:por"]={"poroda":[31],"porimolo":[9464,3902,71,38526,53,82144,22419,41312],"poritosho":[17685],"porano":[26350],"porijano":[27156],"porikshito":[52013,143911],"poromi":[56582,50],"porooyo":[59205,39623],"pori":[94729,51902],"porago":[103793],"porddho":[184331],"pordda":[184366]};

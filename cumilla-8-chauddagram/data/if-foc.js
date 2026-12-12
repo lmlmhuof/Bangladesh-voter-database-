@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:foc"]={"fochi":[19274],"focha":[160671],"fochiyo":[166886],"fochu":[295328]};

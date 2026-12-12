@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:tuf"]={"tufura":[111680,67864,59437,32921,56575,1947],"tufanero":[179589],"tufora":[289517]};

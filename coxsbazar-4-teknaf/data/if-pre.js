@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:pre"]={"prera":[19257],"premanondo":[196014,1965]};

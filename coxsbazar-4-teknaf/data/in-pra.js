@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:pra"]={"pranto":[17992,107689,72588,1659],"pramaniko":[50956,40264]};

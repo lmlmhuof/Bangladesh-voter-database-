@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:dot"]={"dotto":[51035,43063,96063,624,2689,2131,1636,762]};

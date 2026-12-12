@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:pai"]={"paingopo":[3431],"painopoongo":[13591],"painopuongo":[13597],"paino":[19134]};

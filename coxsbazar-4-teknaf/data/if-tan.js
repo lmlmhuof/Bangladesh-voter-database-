@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:tan"]={"tanochingo":[18646],"tanipu":[18917,7,115,78,170],"tanoseno":[33419],"tanda":[55753,1543,19,24736,534,13145],"tanoda":[114446],"tano":[170206],"tanobhiro":[177910],"tanu":[185391]};

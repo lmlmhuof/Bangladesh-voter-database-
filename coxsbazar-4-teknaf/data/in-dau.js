@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:dau"]={"daudo":[34283,68718,1928,47303,6825,3655,88,32480],"daudulo":[136112]};

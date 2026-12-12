@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:apt"]={"aptabulo":[98036,67841,63522,8541,40445,1914,91927],"aptabujjamano":[278799]};

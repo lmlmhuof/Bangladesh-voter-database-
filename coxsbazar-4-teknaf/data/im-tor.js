@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:tor"]={"tori":[27382,1,1999,1,9227,8,714,19],"torifa":[51688,98903,1,36524],"toronggo":[56549],"toroni":[102170],"torika":[150031,22,449,9327,25889],"torubala":[190299],"toru":[191574],"torulota":[195990],"toriyo":[196568,83]};

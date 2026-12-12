@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:nom"]={"nomino":[19396,3087],"nomi":[22413,48,136296,11169,20204],"nomongo":[34407],"nomano":[42260,62173,2617],"nommalo":[52547],"nomoroto":[71292],"nomosuno":[128282]};

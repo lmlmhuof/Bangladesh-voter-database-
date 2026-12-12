@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:eho"]={"ehochano":[12006],"eholajo":[42368],"eholachuro":[44359],"eholaduro":[45905],"ehosano":[61577,49794,1,18428,9,67693,89],"ehoteshamulo":[79352],"eholacho":[93140,76391]};

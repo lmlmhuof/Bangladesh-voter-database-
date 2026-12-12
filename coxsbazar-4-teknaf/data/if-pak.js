@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:pak"]={"pakkonya":[18662,265],"pakau":[19320]};

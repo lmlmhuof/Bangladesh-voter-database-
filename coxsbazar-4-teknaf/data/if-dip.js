@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:dip"]={"dipoko":[102499,252,965,83697,545,1546]};
