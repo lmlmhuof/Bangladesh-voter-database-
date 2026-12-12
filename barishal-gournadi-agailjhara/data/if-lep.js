@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:lep"]={"lepalo":[35484,11682,38878,36377,14507,44011],"lepaloda":[107080]};

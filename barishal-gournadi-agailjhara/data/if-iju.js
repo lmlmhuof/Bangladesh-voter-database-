@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:iju"]={"ijute":[128648],"iju":[250069]};

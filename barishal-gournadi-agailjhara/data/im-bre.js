@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:bre"]={"bresi":[36136,66124],"brereshi":[38603],"bresho":[38790,10319,23,110,95,730,9315,21772,6],"bresholota":[43198],"breja":[45386],"breso":[84303],"breshi":[96180,84767],"breshopoti":[285145]};

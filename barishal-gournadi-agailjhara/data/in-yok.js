@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:yok"]={"yokanto":[252335]};

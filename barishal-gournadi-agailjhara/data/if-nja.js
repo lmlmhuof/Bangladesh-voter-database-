@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:nja"]={"njanendro":[60683,13343,35021,16231]};

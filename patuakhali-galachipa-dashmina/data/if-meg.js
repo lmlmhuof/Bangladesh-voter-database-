@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:meg"]={"meghonatho":[6095,216,59623,39038,71223,71034,18192,42293,385,55170],"megonatho":[10383,94335,1]};

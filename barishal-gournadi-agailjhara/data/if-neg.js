@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:neg"]={"negendro":[50013],"negondro":[108323],"negabano":[315412]};

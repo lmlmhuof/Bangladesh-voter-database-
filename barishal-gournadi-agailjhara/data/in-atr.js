@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:atr"]={"atrobo":[91130]};

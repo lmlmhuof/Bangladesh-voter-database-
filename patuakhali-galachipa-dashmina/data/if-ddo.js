@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ddo"]={"ddondajo":[369292,29]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:aak"]={"aakolima":[37163,157643]};

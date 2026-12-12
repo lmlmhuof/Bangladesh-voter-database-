@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:mut"]={"mutuyonjoyo":[48213],"muturuja":[55653],"mutta":[65524],"muthika":[81929],"mutachamo":[162881],"mutalebo":[205473],"muttakino":[214199],"mutti":[247165],"mutubboro":[314495]};

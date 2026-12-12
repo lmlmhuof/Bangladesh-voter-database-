@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:tok"]={"toki":[159654,202457],"tokolu":[287277]};

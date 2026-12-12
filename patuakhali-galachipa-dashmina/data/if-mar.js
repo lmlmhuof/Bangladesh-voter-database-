@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:mar"]={"marufo":[11820,1568,2097,87232,85343,18859,86530,18880,353,38296],"marofoto":[63945,292825],"marooyo":[83838,1429,48548,758],"maroyo":[87677,34474,12423,1,1],"marafoto":[142064],"marbobo":[146571],"marojano":[159107],"marleko":[161358],"marofucho":[182583],"marokoto":[227030],"mareko":[308518],"maro":[370707]};

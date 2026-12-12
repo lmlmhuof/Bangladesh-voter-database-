@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:era"]={"erajo":[185258],"erado":[197190]};

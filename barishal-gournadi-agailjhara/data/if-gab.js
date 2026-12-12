@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:gab"]={"gabriyo":[20597,53072,8968,110,3184,544,56624,27075,58996],"gaboriyo":[235574]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:atu"]={"atulo":[24700,204984,18998]};

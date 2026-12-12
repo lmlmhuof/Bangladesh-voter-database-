@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:eku"]={"ekutuno":[16421,144409,15051,4479,66233],"ekutunnecha":[153827,15111],"ekutono":[155754,4125,1417,8004,6716,4337],"ekutubo":[162621]};

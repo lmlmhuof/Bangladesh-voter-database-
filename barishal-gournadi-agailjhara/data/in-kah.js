@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:kah"]={"kaharo":[121508,67635,111570,1,601],"kahinuro":[135546]};

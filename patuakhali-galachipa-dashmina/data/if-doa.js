@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:doa"]={"doali":[42341,170961,19152]};

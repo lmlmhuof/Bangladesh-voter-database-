@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:tou"]={"touhido":[3167,4032,290239,1127],"touyo":[14219,54361,111152],"tourobo":[24177],"touyobo":[33042],"touhidulo":[210652,4068],"touloksho":[246861]};

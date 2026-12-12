@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:dom"]={"domoyo":[3720,153684],"domonti":[121292]};

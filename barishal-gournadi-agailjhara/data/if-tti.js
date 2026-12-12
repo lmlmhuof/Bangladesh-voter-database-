@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:tti"]={"ttipoti":[271274]};

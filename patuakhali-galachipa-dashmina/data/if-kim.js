@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:kim"]={"kimaro":[14269,133405]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:asp"]={"aspiyo":[59210,7]};

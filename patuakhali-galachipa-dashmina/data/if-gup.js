@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:gup"]={"gupi":[12515,180713,55088,105675]};

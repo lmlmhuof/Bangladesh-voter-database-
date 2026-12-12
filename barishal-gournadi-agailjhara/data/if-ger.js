@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ger"]={"gerdde":[51641,139772],"gerode":[67412,1211,8,1960,785,8565,167643],"gerideali":[68599],"geroda":[98351],"gerajo":[268037],"geromano":[288173]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:gul"]={"gule":[11663,132490,131634,43581],"guloshana":[70480,96932],"gulo":[114917],"guloshono":[128720],"gulonaharo":[136234],"gulobaharo":[142903],"guloshano":[160400,46791,69338],"gulojaro":[165690,45328,6054,54045,3613,4431],"gulobanu":[178015,41116],"gulenuro":[231971],"gulosano":[306516]};

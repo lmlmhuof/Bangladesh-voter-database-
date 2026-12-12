@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ris"]={"rishi":[122245],"rishikesho":[139004],"rishodo":[245526,117118],"rishida":[290435]};

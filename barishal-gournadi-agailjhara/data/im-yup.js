@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:yup"]={"yupno":[196881]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ota"]={"otalo":[18606,8363,1337,5,75874,259313],"otalukodaro":[248438,1,52,105620],"otalukodarongo":[248579]};

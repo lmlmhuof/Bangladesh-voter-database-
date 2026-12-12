@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:rac"]={"rachelo":[120240,210500,38969,3644]};

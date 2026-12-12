@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:jou"]={"joulosi":[1880,80576,45342,3,7870],"joulaso":[25848],"joulasi":[54561,228730,41637],"jouti":[73947,83955],"joula":[114893],"joulumi":[116202],"joulashi":[125414,141694],"joulani":[203526],"joumuno":[283934],"joulusi":[324637]};

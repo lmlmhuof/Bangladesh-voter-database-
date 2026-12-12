@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:pyy"]={"pyyada":[47596]};

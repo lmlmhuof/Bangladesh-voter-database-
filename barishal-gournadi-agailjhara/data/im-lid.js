@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:lid"]={"lidiyo":[25344],"lido":[60524]};

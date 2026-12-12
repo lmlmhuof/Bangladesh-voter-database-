@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:aif"]={"aifuro":[130207]};

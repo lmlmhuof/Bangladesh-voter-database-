@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:dau"]={"daudo":[11654,51472,103854,2724],"dauto":[75319,201452],"dauka":[131650],"dauri":[181737,127492]};

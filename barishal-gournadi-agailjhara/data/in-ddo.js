@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ddo"]={"ddoriyo":[48800,11602,13527,84080,9209,4153],"ddori":[56034,119545]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:tab"]={"tabareko":[33443],"tabaroko":[124072],"taburo":[220590],"tabedo":[274101]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:edu"]={"edulo":[60431,763,20548,117024,28955],"edumailo":[62292,75302],"eduro":[147040],"eduhako":[290096]};

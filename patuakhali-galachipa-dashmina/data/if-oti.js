@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:oti"]={"otindro":[5856,18371,555],"otiyo":[102181]};

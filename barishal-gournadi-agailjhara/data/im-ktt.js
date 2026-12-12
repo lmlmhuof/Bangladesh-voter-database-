@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ktt"]={"ktturuniyo":[1732]};

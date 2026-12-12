@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:hin"]={"hinara":[237065,27197,22000,37974],"hinuro":[356206]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ain"]={"aini":[14638],"ainuno":[99822,54342,23279,80053,39092],"ainuro":[188471],"aina":[347283]};

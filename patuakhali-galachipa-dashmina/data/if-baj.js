@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:baj"]={"bajero":[59860],"bajedo":[84748],"baju":[87617,170042,92371],"bajomohono":[141459],"bajo":[257083,33978]};

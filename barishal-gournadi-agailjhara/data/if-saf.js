@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:saf"]={"safimuddi":[7783],"safiloddino":[32414],"safayo":[34017,42001,613,10426,9864,79955,47153,1320,1349,89],"safijoddino":[65174,1004,1,10128,59121,128200],"safijouddino":[68235,31,328],"safino":[178049],"safauddino":[219086],"safujola":[221101],"safi":[283595]};

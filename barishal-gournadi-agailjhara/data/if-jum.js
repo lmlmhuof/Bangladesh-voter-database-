@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:jum"]={"jumoto":[53223],"jumaroto":[83489],"jummano":[133307],"jumoro":[200575],"jummato":[247056],"jummoto":[248283],"jumokudaro":[314625],"jumbaro":[319843,456]};

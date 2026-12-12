@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:doy"]={"doyo":[13566,128373,4295,109663,72130,34146]};

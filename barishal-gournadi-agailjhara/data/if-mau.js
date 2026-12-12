@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:mau"]={"mauno":[59604,72863,64143,8,13,5226,4131],"maunotaso":[99742]};

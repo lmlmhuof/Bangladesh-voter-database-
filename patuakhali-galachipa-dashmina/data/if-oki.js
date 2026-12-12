@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:oki"]={"okibo":[33285],"okindro":[85552],"okiro":[102943]};

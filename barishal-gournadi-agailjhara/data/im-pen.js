@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:pen"]={"penggula":[193756,367],"penggunola":[193758],"pengogola":[269309,2,1]};
