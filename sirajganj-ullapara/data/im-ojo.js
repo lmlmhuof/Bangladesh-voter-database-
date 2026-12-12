@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ojo"]={"ojobedano":[25708,232774,4828,1,4,40946,1],"ojofa":[54969],"ojoda":[66248],"ojoba":[69150,56301,17503,89302,53110,90,144534],"ojonta":[129773,241630],"ojorobi":[207479,1],"ojobeda":[259452,1],"ojodato":[261545],"ojobahatono":[286304],"ojonto":[413899]};

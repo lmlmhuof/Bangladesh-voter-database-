@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:yuk"]={"yukhi":[203460,1]};

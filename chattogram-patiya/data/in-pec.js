@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:pec"]={"pechu":[61805,16572,34121,6422]};

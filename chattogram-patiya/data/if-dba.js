@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:dba"]={"dbarika":[111776,17239,123,50,21,1515,70240,146474],"dbarikko":[200250],"dbayo":[200256]};

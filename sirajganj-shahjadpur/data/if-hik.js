@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:hik"]={"hikimo":[178341,92,1,39],"hikomoto":[241105]};

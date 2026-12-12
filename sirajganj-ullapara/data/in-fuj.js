@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:fuj"]={"fujuri":[23272,14985],"fujori":[42194,158850],"fuja":[133505]};

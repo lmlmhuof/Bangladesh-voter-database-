@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:idi"]={"idiyo":[278122,20,29,128]};

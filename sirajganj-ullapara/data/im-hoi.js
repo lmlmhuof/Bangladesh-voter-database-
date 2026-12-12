@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:hoi"]={"hoimonti":[3064,279741,724,1],"hoimono":[5182,250895],"hoirobo":[91235],"hoirono":[120143],"hoimobala":[133540],"hoimala":[169362,203,1,159],"hoimoboti":[384050],"hoilo":[458218,1]};

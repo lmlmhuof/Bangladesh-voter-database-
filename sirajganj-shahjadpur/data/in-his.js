@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:his"]={"hisabo":[182006,102003]};

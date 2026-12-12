@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:nni"]={"nnicha":[30484,50689,148272,35712,82206],"nnisa":[92312]};

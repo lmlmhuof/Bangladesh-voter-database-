@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ast"]={"astiko":[8336,1224,5],"astotosho":[130820]};

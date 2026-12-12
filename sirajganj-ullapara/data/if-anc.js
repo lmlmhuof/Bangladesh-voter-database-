@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:anc"]={"anchodo":[44394,367784],"anchado":[333437]};

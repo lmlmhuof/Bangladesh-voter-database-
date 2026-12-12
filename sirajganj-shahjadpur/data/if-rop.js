@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:rop"]={"ropramaniko":[70629],"ropochanodo":[198034]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ont"]={"ontoku":[148760],"ontopuru":[251940],"ontoto":[289095,17566],"onto":[289786]};

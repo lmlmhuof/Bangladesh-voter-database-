@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:bir"]={"birendro":[12555,96363,25209,155632],"birola":[50253],"biraji":[61063,228289],"bireno":[105626,296003,253],"biru":[131431,90515,21955,323],"birajulo":[147138],"biramo":[158552],"biroja":[188627],"biro":[235200],"birono":[253552],"biresho":[376489,29181],"birolo":[438075]};

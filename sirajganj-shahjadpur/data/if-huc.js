@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:huc"]={"huchu":[234950,2384]};

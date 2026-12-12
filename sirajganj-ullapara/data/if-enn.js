@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:enn"]={"ennucho":[181120],"ennocho":[182882,76,447,543],"ennafo":[213768]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:poi"]={"poiito":[134818,3056,710]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ngk"]={"ngki":[39790,190,48892,258619],"ngkoto":[62577]};

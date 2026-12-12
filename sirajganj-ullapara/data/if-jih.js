@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:jih"]={"jihoro":[56287],"jihado":[112685,168738,647,171,20498,64394,25168,59848,1397],"jihiro":[126065],"jihaduro":[246096]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:flu"]={"flura":[311823],"fluoyo":[344346,123,153]};

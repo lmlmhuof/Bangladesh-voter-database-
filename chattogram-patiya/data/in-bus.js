@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:bus"]={"bushora":[94533,24267,21190,99294,31619,52908,5947,7937],"busti":[287621]};

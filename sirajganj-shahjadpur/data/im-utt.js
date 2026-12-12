@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:utt"]={"uttorabala":[110808],"uttomo":[132427],"uttumo":[213133],"uttora":[289455,19929],"uttara":[309356,138]};

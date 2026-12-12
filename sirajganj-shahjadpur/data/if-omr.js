@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:omr"]={"omrito":[115701,138170,57881,93454],"omrilyo":[260551],"omrita":[280789]};

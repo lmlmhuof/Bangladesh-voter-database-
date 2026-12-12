@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:hon"]={"honeno":[11566,401639],"honeso":[52565],"hongo":[89859],"hone":[145729,15913],"hondriso":[150345],"honu":[190254],"hona":[194121,61224,60484],"honifo":[249004],"honi":[305066],"hongoso":[340917]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:lat"]={"latija":[200440],"latifa":[210506],"latuno":[268976],"lateka":[398553],"latifunecha":[401349],"latono":[424241],"lathiyo":[463000]};

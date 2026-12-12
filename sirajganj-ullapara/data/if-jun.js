@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:jun"]={"junu":[106427],"junokaro":[145905],"junabo":[237995],"juniro":[338803],"juno":[366136],"junggu":[427592]};

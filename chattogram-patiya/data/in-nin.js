@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:nin"]={"nintu":[2092],"nina":[77038,226440],"ningoku":[133434]};

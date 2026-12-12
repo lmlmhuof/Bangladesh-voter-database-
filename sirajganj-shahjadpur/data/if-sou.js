@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:sou"]={"souyo":[68956,93329,3130,45053,178458,1,45595,14,30937],"soukoto":[100932],"soudu":[103166],"soudo":[134275,234657],"sourendro":[134816],"souodo":[261012],"soumendro":[307535,4,1071]};

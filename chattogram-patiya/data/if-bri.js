@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:bri"]={"brishoketu":[12802,310,79,19357,90709,107013,2428,423,1],"brindabono":[13219,75054,2139,128,8,35,1,162,888,17062,415,107555,130776],"brindabano":[109110],"bristoketu":[123438],"britisho":[177804],"bristu":[262909]};

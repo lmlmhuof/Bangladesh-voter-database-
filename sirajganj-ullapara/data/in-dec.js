@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:dec"]={"dechero":[6058,8986,8570,15999]};

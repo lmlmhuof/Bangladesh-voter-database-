@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:hen"]={"hena":[62707,3945,5120,12459,60038,65,118,78858],"henoju":[92716]};

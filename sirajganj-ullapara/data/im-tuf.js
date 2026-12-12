@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:tuf"]={"tufani":[53770,34613,10126,77417,13644,26698,54549]};

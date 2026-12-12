@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:nod"]={"nodo":[4189],"noduro":[87481],"nodopali":[187583],"nodima":[196977,77788],"nodi":[287420],"nodija":[321843]};

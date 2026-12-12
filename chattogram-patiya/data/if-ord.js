@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ord"]={"orddhendu":[127106,22873],"ordbendu":[127107,83,22596],"orddhondu":[127108,189079],"ordhendu":[127981,20901,38835,24674,10673,91441],"ordhobindu":[187231],"ordhatoshu":[203752],"ordhangoshu":[259823]};

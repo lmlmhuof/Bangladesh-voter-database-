@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:yun"]={"yundro":[8548,182464],"yuntu":[288768,1]};

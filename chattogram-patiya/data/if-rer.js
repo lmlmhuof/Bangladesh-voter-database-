@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:rer"]={"reroti":[187629,60386]};

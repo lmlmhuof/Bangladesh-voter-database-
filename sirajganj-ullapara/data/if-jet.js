@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:jet"]={"jetono":[16650,85208,1,123474,48815,68,1],"jeteno":[74164]};

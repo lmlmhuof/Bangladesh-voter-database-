@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:tob"]={"tobishya":[116296,135964,1,1,36928],"toba":[211459],"tobishbya":[273445],"tobura":[325281],"tobeda":[482926]};

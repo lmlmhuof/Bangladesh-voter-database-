@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:mem"]={"memboro":[70924,405302],"membaro":[189802,5847,261015]};

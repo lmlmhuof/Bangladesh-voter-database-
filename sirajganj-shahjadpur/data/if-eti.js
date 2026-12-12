@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:eti"]={"eti":[150618,1,1]};

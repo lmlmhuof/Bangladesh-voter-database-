@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:nij"]={"nijimono":[130138],"nijatono":[327755,2,17]};

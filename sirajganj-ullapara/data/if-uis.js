@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:uis"]={"uisufo":[170500,180819,60225]};

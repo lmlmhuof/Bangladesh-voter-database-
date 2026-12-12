@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:poi"]={"poityo":[35626],"poiito":[134818,3766],"poirobi":[237363],"poirabi":[245137],"poitani":[254722],"poidyarani":[375971]};

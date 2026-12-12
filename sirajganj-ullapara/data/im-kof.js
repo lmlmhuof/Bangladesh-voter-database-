@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:kof"]={"kofurono":[87,812,37,6],"kofi":[16271,14547,21023,17184],"kofirono":[27697,4336,36855,39419,287692,74489],"kofera":[61536],"kofitono":[62076],"kofela":[331826]};

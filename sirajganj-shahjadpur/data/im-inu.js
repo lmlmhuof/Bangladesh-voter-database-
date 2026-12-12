@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:inu"]={"inu":[178888,7705,242,1,2,162,311],"inuka":[222095,1,67478],"inufa":[358781]};

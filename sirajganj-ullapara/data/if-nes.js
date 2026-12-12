@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:nes"]={"nesaro":[19620,425193],"nesokaro":[85614,85,137323,223,7861],"neshokaro":[86777,139925,2021,190,3085],"nesokato":[171813],"neskaro":[232256],"nesoro":[330078],"nesabo":[341023],"neshero":[396684]};

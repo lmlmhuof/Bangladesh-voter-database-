@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:kac"]={"kachirono":[2836,327199,20679,11331],"kachimono":[30257],"kacho":[91193],"kachono":[164838,73013],"kachuyo":[174744]};

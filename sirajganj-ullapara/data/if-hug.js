@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:hug"]={"hugora":[312188,2]};

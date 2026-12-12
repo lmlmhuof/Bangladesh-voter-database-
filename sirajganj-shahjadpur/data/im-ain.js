@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ain"]={"aina":[39640],"ainuro":[50831,36,2,142,15,395475,31805,36],"aino":[76691],"ainunnaharo":[257678,117548],"ainuno":[426254]};

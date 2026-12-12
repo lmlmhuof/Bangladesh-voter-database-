@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:lus"]={"lushi":[104535,230338],"lusi":[304732,112361]};

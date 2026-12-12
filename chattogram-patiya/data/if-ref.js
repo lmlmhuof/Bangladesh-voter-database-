@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ref"]={"refoti":[149128],"refaulo":[214337,12],"refayo":[254298,242,1890],"refato":[322707]};

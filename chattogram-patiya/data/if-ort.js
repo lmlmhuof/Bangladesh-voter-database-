@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ort"]={"orthiko":[210594],"orthodorshi":[230334]};

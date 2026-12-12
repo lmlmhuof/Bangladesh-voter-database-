@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:may"]={"mayo":[27450,61801,93359,48410,59836,89626,5058,65],"mayarulo":[60968],"mayomo":[80030]};

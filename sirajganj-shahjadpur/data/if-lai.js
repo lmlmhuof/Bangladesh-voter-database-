@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:lai"]={"laimuddino":[58119],"laimo":[61375],"laita":[237060,84698],"lai":[302057]};

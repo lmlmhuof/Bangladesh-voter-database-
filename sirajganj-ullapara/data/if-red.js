@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:red"]={"redu":[80302,88249,200208],"redooyo":[247090,262]};

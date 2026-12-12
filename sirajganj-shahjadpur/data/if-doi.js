@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:doi"]={"doicha":[49305],"doijo":[96819],"doiha":[347757],"doimo":[478041,993]};

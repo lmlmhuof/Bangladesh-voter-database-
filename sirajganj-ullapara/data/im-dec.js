@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:dec"]={"dechatono":[61000,190579,131,87856],"decha":[107086,2777],"decharobi":[339563,1,1227]};

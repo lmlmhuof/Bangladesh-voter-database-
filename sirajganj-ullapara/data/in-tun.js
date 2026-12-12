@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:tun"]={"tunnecha":[26941],"tuno":[69478,9022,76545,16194,5157,71551,142086],"tunacho":[270492],"tuni":[358671,24634,69477],"tunni":[378151],"tunotuni":[381944],"tunajjina":[398894]};

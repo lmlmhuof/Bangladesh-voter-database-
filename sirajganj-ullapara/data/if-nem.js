@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:nem"]={"nemojiyo":[95870],"nemuddino":[109396]};

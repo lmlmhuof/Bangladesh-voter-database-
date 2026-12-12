@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:rus"]={"rushi":[83593],"rusiyo":[98959],"rushiyo":[116800,213084,21368,101082,6986],"rusana":[247105],"rusa":[342564],"rushona":[374300],"rusho":[410040],"rusopa":[453349]};

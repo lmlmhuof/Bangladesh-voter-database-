@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:sem"]={"semoro":[38346],"semo":[128894,83573],"semonto":[168360],"semmoto":[244114]};
