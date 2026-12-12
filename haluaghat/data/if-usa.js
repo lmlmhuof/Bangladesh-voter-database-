@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:usa"]={"usano":[148921,143018],"usamano":[150360],"usamono":[264900]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:eti"]={"etiuso":[93668],"etima":[103252,25663,41207,81337,12924,155948,1327,35123],"etimunnecha":[151336],"etika":[162485],"etimo":[213494],"etinuro":[315281],"etimono":[354406,109166]};

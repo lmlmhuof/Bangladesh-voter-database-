@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:fra"]={"fransiso":[226123,1006,1168,50450,64560,3,674,9322],"frano":[226769],"franso":[287630],"franosiso":[294328],"franchiso":[300297],"franochiso":[304351]};

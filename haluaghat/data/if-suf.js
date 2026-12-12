@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:suf"]={"sufuro":[9280,15785,13385],"sufiyo":[32390,125400,71736,1239,36870,1023,11408,215,10809,28689,135,22,54269,97760],"sufichanono":[43699],"sufi":[43745],"sufendo":[68018],"sufajjelo":[88569,1621],"suforo":[149918],"sufolalo":[376153],"sufirano":[382576],"sufiulo":[477197]};

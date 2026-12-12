@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ste"]={"steuyo":[34820],"stela":[39590,12293,97986,10564,13,162715,137697,8300],"stelono":[53872,259743],"stepi":[65783],"stenoli":[79787,20435],"steino":[94382],"stenoshono":[156132,304120],"stelino":[318003],"steutiuso":[351006],"steudiyo":[361141]};

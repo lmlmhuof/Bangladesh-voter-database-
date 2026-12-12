@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:net"]={"neta":[8393,711],"netono":[56518,174,2938],"netu":[149120,17812,1116,54,7825],"netali":[166387],"netano":[320714],"netai":[408671]};

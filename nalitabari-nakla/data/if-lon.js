@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:lon"]={"lonchoro":[71475],"loni":[164122,225336],"longokeshoro":[195644,86954,27000,97953,602,19596,652],"longokeshboro":[196737,81870,77,623,123738,34551],"longkeshboro":[257761,100270,855],"longkesboro":[278809],"longgisho":[298043,118],"longonggi":[306681],"longokesboro":[437227]};

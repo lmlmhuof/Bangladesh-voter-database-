@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:oke"]={"oke":[32080,296,30]};

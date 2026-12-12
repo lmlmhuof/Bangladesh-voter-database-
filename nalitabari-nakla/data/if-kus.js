@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:kus"]={"kushroto":[9849,80],"kusumo":[35733,114782,8250,97766,362,350,14564,70782,5413,4171],"kusholo":[64036,15302,13182],"kushumo":[158939],"kushai":[174393],"kusha":[193580,195577],"kushengkoro":[211150],"kushemboro":[211596],"kushocharono":[305869],"kushedo":[306313],"kusho":[306412],"kusolo":[349246],"kusono":[398067]};

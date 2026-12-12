@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:tat"]={"tatono":[74719],"tatulo":[190613,41942],"tatunnaharo":[197734,76772,174838],"tatuno":[261401,9939,5423,3533],"tatiyo":[377861],"tatuyo":[473590]};

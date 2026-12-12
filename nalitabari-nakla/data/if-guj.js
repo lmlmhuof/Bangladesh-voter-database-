@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:guj"]={"gujuro":[42932,318049]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:naf"]={"naficha":[186532],"nafako":[280409,147,37,4,43687],"nafisa":[395642],"nafi":[433074]};

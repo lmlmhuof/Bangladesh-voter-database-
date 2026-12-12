@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:poc"]={"pochi":[56693,414204],"pochuma":[69796],"pochuro":[81797],"pocharo":[90603,196065],"pochondiro":[103438],"pochondi":[107360,71287],"pochondero":[109294,138],"pochonnecha":[140745],"pochila":[154238,81,52,78],"pochoni":[157561],"pochiro":[171042],"pochirono":[171043],"pochu":[173428],"pocha":[243135]};

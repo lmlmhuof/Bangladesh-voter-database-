@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:nao"]={"naoshilo":[1417],"naoyo":[13193,140437,46496,134040],"naoshino":[14639,258,116943,71693]};

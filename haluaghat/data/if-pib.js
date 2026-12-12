@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:pib"]={"pibhosono":[100488],"pibipino":[218702]};

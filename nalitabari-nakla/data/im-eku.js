@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:eku"]={"ekudo":[209503,74979]};

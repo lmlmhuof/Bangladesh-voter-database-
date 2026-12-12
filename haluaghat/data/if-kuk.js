@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:kuk"]={"kukilo":[25005,84578,369],"kukeno":[34725,28736,69],"kukindro":[42725,27874,31,183,31,389438,111],"kukila":[135078],"kuka":[143581,255881],"kukaramo":[149817,140],"kukheroshboro":[256078],"kukesho":[309797,155428],"kukhano":[455156],"kukiso":[470925,7402,797,46,677]};

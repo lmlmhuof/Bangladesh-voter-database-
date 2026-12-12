@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ste"]={"stenoli":[93873,6159,676],"stekeno":[153811],"stenoshono":[155989,304100,154,62]};

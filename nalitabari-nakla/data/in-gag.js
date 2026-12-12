@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:gag"]={"gagora":[296218,22442],"gagra":[303481,5,18303,842,523,685]};

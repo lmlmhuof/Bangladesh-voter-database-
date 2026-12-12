@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:hum"]={"hummano":[7544],"humayo":[32516,13570,73603],"humecha":[34511,144,1100,21210],"humeda":[34885,63070,330567],"humera":[103198],"humoni":[122340],"humirono":[168857,120479],"hummi":[177705],"humotono":[309642],"humena":[322062],"humonara":[358271],"humannesa":[360127],"humano":[375741],"hummono":[429981],"humomono":[431614]};

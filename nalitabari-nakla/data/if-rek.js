@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:rek"]={"rekatullaho":[70466,115883,4,281,204383,48313,156],"rekha":[91322,258,121,187944,14060,220],"rekato":[137982,12241],"rekayo":[186301,654,43891],"rekabali":[193413],"rekatullyaho":[199741],"rekendro":[279118],"rekono":[284997],"rekajo":[416565],"rekatullya":[433978]};

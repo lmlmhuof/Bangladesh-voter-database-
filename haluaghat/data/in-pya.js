@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:pya"]={"pyatriko":[65246,19592,58325,170344],"pyariso":[84648],"pyachela":[155133],"pyarilisho":[155472],"pyarisono":[212817],"pyarijo":[244684],"pyatrishiyo":[313786],"pyatri":[327934],"pyarojo":[345225]};

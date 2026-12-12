@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:fri"]={"fringoni":[1840,459065],"fringo":[75220,239528,21738,45337],"fringochi":[155599,326926],"fringosengo":[211221,9231],"frikila":[218509],"fringosono":[220437],"fringonamo":[311878,32174,15336]};

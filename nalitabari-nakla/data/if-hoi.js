@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:hoi"]={"hoitta":[6486,100],"hoijoddi":[67314,5485],"hoimoddi":[70960],"hoijoddino":[72325,3529,43431,233097,9350,2170,23169,48860],"hoijo":[77601,12321,238488,26073],"hoimoddino":[79643],"hoiloka":[101263],"hoijono":[156938],"hoibolo":[173297,1122],"hoijuddino":[362384],"hoimuddino":[370448],"hoilotano":[406417]};

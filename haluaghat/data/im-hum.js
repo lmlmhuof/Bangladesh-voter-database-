@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:hum"]={"humi":[64532],"humeda":[84122],"humayo":[147856,125323],"humaiyo":[148360,271,686,198],"humecha":[269389],"humujeno":[350769],"huma":[445611]};

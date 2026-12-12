@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:yet"]={"yetra":[213885,10743,73049,20252]};

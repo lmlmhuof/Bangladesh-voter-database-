@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ure"]={"uresho":[84626,9002,709,66190],"ureno":[230828,1,58],"ureso":[324725]};

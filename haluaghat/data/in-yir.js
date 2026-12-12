@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:yir"]={"yiromiyo":[308344,18310,1880,14361]};

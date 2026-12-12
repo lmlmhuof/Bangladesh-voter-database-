@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:iti"]={"itisho":[24056,121177,15982],"iti":[64896,3168,536,10816,243758,38,232],"itihaso":[68867,81],"itishbaro":[152016],"itishboro":[152070,185],"itiso":[317527]};

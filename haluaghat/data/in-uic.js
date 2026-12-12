@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:uic"]={"uicho":[63525],"uichindalo":[64155,738,3,461,2,2691,239,469,11],"uichintalo":[68757]};

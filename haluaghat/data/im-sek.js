@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:sek"]={"sekho":[31592,424914],"sekula":[63182,502,154,58,31,44111,771,153,364078],"sekharo":[87363],"sekojano":[104604],"sekulo":[108006],"sekandoro":[175958],"sekhobanu":[245200],"sekerero":[268532],"seko":[326164,104540,14541,5619,2771,2720,3266],"sekela":[406808],"sekandaro":[447489],"sekatono":[454003]};

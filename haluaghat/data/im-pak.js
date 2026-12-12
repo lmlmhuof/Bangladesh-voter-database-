@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:pak"]={"pakkomoni":[32377,1],"pakhija":[48212],"pakai":[52496,428745],"pakhi":[61007,113117,25867,7825,114749,118736],"pakistano":[76419],"pakodo":[93669],"pakori":[94068,326],"pakiyo":[438830],"pakha":[475454]};

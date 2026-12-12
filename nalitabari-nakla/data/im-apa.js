@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:apa"]={"apaimoni":[221007,1095]};

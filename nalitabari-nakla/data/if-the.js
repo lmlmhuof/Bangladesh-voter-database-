@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:the"]={"thebu":[249427,158139],"thendu":[288145]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:kak"]={"kaka":[159946],"kakosamo":[311679],"kakelo":[399500],"kakeno":[399518,60602],"kakori":[406430]};

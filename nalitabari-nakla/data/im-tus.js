@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:tus"]={"tusto":[37325,144065],"tusorono":[47436],"tustorani":[154676],"tushu":[188864],"tusha":[192206],"tusti":[200184],"tusilo":[214453],"tushi":[230875],"tusharo":[321076]};

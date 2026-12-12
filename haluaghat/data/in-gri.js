@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:gri"]={"gririsho":[32041],"gritu":[32166],"grishtho":[32261,274776],"grishthi":[34872],"grikosengo":[35481],"grihono":[64140],"gritono":[79753],"gribidosono":[144790],"griko":[213567,6029,262092],"grinosono":[306908],"grishtha":[318205],"gringochi":[323333],"grikka":[326086],"grika":[336748],"grinali":[479132]};

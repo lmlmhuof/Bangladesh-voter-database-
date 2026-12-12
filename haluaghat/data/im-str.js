@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:str"]={"stru":[79714],"stri":[448622]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ra"]={"ra":[305773,653,28358,554,138]};

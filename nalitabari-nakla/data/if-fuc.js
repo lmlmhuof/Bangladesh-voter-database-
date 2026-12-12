@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:fuc"]={"fuchi":[252897,18857]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:apo"]={"apotusono":[213628],"aporo":[219087],"apotechano":[229269],"apojuno":[310314],"apobano":[393624],"apojano":[394497]};

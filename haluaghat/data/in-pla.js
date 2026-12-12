@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:pla"]={"planto":[68419,259497],"plabono":[93751,49755,77,9186,97036,61973,39263,34122,9531,139,4638,70270],"planiko":[152782],"plasiko":[152943],"plantiyo":[336374],"platono":[337305],"plasito":[344482],"plabita":[460010]};

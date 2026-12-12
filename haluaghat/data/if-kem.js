@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:kem"]={"kema":[7434,54535],"kemero":[10232],"kemoro":[59823,1,350796],"kemolisho":[62342,251611,17,60],"kemobo":[153057],"kemonosono":[220279],"kemosono":[220294],"kemo":[281017,34],"kemendro":[385663]};

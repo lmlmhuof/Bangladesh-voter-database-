@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:osm"]={"osmano":[35294,4630,34923,80209,64451,93997,157217]};

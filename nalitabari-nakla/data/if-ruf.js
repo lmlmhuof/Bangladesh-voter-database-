@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ruf"]={"rufo":[167672,12085,56249,135,31751],"rufe":[265412],"rufulo":[299574]};

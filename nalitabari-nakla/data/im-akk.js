@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:akk"]={"akku":[43055],"akkaso":[98155,231538],"akki":[180965,195610,25596]};

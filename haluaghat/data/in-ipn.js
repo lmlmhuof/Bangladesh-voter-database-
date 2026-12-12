@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ipn"]={"ipnesiuso":[66382,270899],"ipnosiuso":[70648],"ipnesiyo":[213675],"ipneshiuso":[313573]};

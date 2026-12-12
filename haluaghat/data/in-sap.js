@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:sap"]={"sapiyo":[20126,7,88892,1498,6960,22937,18021,4818,8210,71795,48859],"sapoli":[64743],"sapojono":[306197],"saprina":[309424],"sapira":[360205],"sapola":[417551]};

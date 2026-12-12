@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:bag"]={"bagendro":[44611,262775,3037,894,200],"baghanondo":[45305],"bagoji":[155302,195778],"bagha":[157479,217643],"baguyo":[294209],"bagomaro":[358329],"bagiramo":[366407,637],"bago":[432937],"bagu":[480049]};

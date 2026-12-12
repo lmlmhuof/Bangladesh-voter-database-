@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ten"]={"tenojino":[32211],"tengosu":[51598],"tenojingo":[53623,26217,72910,180237,76207],"tennecha":[81924],"tenu":[100486,28949,338598],"tenda":[153775],"tenisono":[219717],"tenoshono":[323413],"tengoku":[324580]};

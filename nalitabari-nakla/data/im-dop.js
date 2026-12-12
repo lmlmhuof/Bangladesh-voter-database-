@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:dop"]={"dopojano":[249675],"dopo":[287148,55057]};

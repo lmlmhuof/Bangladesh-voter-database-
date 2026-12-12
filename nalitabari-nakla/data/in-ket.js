@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ket"]={"keta":[23867],"ketu":[27522,57681,4340],"ketorina":[219830]};

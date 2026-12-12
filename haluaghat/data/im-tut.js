@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:tut"]={"tuti":[66722,146848],"tutaro":[130591,11111,16,86],"tuta":[246304,50150,5058,66691,1,1,5943,46667],"tutamunnecha":[264701],"tutono":[288093,5290],"tutamuno":[373126,267],"tutomannecha":[388479]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:seg"]={"seguni":[109493,50995,71213,44,389]};

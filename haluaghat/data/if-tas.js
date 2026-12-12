@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:tas"]={"tashono":[5324],"tasomoto":[49205],"tasisiuso":[52482,282175,2097,144752],"tasi":[66132],"tasono":[87135],"tashahuro":[207915],"taseno":[213888],"tasimo":[229208],"tasharofo":[316594,29892],"tasarofo":[316651,223],"tashiso":[350058],"tasisumo":[481200]};

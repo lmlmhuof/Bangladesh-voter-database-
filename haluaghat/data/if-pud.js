@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:pud"]={"puddaro":[196194,7,51950,1232,19,1,1],"puddharo":[419988]};

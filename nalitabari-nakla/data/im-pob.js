@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:pob"]={"pobitra":[14825],"pobhono":[44857],"pobitro":[50120,148994,49193,34343,69654,2,8,141,38390,19787],"pobitrobala":[50123,378805],"pobha":[196474],"poboni":[301117,1411,15760],"pobitto":[428932],"pobibhanu":[437516]};

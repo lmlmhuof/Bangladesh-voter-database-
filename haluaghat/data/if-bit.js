@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:bit"]={"bitisho":[57956,10604,85012],"bitu":[64645,70639,323331,4533,15222],"bitarono":[75754],"bitteso":[80518],"bitono":[145641],"bittu":[153133,4,14],"bitta":[153184],"bithi":[162447,149228],"biti":[162643,155319,16698],"bitonodi":[167927],"bito":[335546,1],"bitromo":[342381],"bitorono":[479062],"bitroso":[482547]};

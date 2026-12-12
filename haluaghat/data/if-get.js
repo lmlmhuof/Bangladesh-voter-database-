@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:get"]={"getono":[43428,49,287],"getindro":[108072]};

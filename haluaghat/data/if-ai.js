@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ai"]={"ai":[67893,103,1,294686,63889]};

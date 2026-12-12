@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:lay"]={"layo":[235025,93371]};

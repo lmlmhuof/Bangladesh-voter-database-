@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:jer"]={"jeromila":[35852,732],"jerumina":[63458,409711],"jeromina":[63929],"jeroi":[153010],"jerai":[153025],"jeroni":[154024],"jero":[186400],"jeri":[219905],"jerila":[220339],"jerota":[236121],"jerino":[268674,24325,37927,144508]};

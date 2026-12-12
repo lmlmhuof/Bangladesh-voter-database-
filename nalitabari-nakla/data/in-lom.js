@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:lom"]={"lomano":[347417,91429],"loma":[431016]};

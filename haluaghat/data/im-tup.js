@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:tup"]={"tupti":[64704,393204],"tupi":[354122],"tuptikona":[466757]};

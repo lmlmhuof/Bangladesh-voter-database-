@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:leh"]={"lehajo":[1106,3,65447,12928,1881,66636,3267,298,46,55,898,33104,29754,81410,52632,47479],"lehu":[14689,122642],"lehajoddino":[31702],"lehaso":[294838],"lehojuddino":[330207],"lehujuddino":[330266],"lehajouddino":[355921]};

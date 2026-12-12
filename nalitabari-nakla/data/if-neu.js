@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:neu"]={"neura":[60370,21],"neuyo":[299411]};

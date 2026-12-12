@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:sec"]={"sechamoni":[63192],"secha":[294607,150199]};

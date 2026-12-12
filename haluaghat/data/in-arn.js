@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:arn"]={"arnita":[20251],"arniso":[65062,293452],"arnista":[70719],"arnika":[80134,3673,86153,48228,59142,38074,10593,11921,9275,10436,12474,60,25858,71610,14645],"arnemenoso":[145183],"arnesto":[231588],"arnesho":[369901],"arna":[397692],"arnibano":[408420],"arnicho":[443828],"arnisho":[460346],"arnollo":[460372]};

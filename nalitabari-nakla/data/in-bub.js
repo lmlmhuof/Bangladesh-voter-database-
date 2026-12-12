@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:bub"]={"buboli":[194537,8350]};

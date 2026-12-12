@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:kuc"]={"kuchobihari":[465],"kucha":[81644],"kuchumoddino":[126744],"kuchono":[131220,232460,3348],"kuchi":[220998],"kuchisangoma":[222133],"kucho":[228741,51147,4395],"kuchimoddino":[262507],"kuchochorono":[305708],"kuchomoddino":[349227],"kucheno":[355294,42279,13052],"kuchumo":[377196],"kuchindro":[438676,1,10]};

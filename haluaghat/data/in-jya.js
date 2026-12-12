@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:jya"]={"jyasna":[52285],"jyakolino":[68969,2254,82343,205029],"jyakosono":[107817],"jyaki":[143407,218705],"jyasomino":[149181,213784],"jyako":[156261],"jyanto":[349838],"jyarelo":[361544],"jyakoshono":[409096]};

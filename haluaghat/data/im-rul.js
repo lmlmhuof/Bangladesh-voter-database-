@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:rul"]={"rulero":[14483,427346],"rulo":[52099,80419,23804,4142,242659,36496,23733,11508],"ruliyo":[136049,257389],"ruli":[312348],"rulonnecha":[329458],"ruleja":[375737],"rulojano":[414966],"rulina":[479982]};

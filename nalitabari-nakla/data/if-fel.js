@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:fel"]={"felu":[253700,144242],"fela":[277760,124237],"felao":[317206]};

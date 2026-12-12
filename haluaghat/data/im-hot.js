@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:hot"]={"hotija":[15433],"hotema":[131649,170793,62746,43136,1],"hotobo":[159729],"hoture":[196583],"hotila":[219923],"hotiko":[238373],"hotikojano":[323825]};

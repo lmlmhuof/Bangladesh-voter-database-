@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:bhe"]={"bhedu":[92729],"bhebolo":[195040],"bheru":[200626,2369],"bhestaro":[280005],"bhelojo":[296298],"bhebu":[406305],"bherutulyaho":[438732]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:lak"]={"lakuyo":[112766],"lakhono":[116810],"lakomano":[170426],"lakosamo":[360617]};

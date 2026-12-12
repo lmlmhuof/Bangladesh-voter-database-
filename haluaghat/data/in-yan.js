@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:yan"]={"yanu":[171078],"yana":[315546],"yano":[475054]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:iny"]={"inyomoni":[306117,236]};

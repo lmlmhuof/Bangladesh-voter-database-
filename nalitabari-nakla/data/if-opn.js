@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:opn"]={"opni":[313609,24534],"opnishboro":[323159,1,1],"opnidalu":[348356,1]};

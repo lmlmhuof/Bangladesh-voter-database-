@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:bad"]={"badoroja":[42512,286196],"badosha":[48031,2176,98106,4062,17845,15400],"badesha":[50334],"badolo":[153782],"badaruno":[172317],"bado":[181437,68436,29139,22855,28031,17],"badho":[287601],"badani":[290844],"badoruja":[374438],"badharani":[402994],"badotono":[418165]};

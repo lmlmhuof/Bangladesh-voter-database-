@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:lik"]={"likhi":[43561,104,321744,116],"lika":[77612],"likha":[365477]};

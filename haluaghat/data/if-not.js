@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:not"]={"notu":[39362,283302],"notumullaho":[39574],"notuyo":[86461,71612,227106],"noti":[94038],"notyo":[143708],"noto":[208092],"notyonondo":[310750],"nothoniyo":[323291],"notuoyo":[328566],"nothuyo":[385682,10568],"notindro":[395836],"nothoyo":[396259,269],"notendro":[422924]};

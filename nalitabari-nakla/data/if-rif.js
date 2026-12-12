@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:rif"]={"rifajo":[89673,311603],"rifato":[126944]};

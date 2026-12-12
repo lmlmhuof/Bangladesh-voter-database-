@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ghe"]={"ghetra":[68400,267876,5142],"gheneno":[68406],"ghegra":[324229],"ghenendro":[440999,432]};

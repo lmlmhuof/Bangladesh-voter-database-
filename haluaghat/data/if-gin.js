@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:gin"]={"ginosono":[2024],"gino":[8772,298792,37448],"ginesho":[53903],"gini":[95699],"gingogato":[211325],"giningo":[218422],"ginoja":[398740],"ginjango":[460774]};

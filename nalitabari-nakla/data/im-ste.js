@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ste"]={"stela":[226146,592,654,36,48592,11906],"stelaro":[296183]};

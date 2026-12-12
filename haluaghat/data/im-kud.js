@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:kud"]={"kudeja":[69122,154,3,574,96,49841,19597,53,39039,79352,199628],"kudumotara":[71646],"kudo":[73750,280273,127910],"kudobanu":[82133,111058,179235],"kudducho":[110421],"kudu":[187419],"kuduni":[323039],"kudibano":[370089],"kudorutuno":[374361],"kudebanu":[416237],"kude":[421423],"kudumi":[422363],"kudila":[440534,2]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:hin"]={"hinu":[14228],"hingoso":[214278],"hinduri":[296702]};

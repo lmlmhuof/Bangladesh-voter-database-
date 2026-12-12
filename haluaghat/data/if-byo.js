@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:byo"]={"byobapiri":[144262],"byonjani":[154050],"byonjono":[156056,67],"byopari":[206962,55804,74774,48149,75942,9307,23,63,79,463,4143]};

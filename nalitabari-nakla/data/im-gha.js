@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:gha"]={"ghagra":[222822,57598,224,36958,47,5898,27626,47,577],"ghanogra":[318523],"ghagodo":[350857],"ghaghodo":[351326]};

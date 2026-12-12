@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:flo"]={"florenso":[322051,35,1188,2,30]};

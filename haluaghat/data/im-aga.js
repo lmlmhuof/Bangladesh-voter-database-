@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:aga"]={"agatha":[51500,1,1,53,951,31653,2220,57417,75930,103791,10800,4044,31876,48],"agaya":[51503],"agastina":[144328],"agato":[145070],"agathanokoreko":[338362]};

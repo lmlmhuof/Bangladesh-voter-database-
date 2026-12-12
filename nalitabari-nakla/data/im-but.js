@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:but"]={"buti":[24661,1088,12406,64690],"buthiyo":[155855],"butima":[188407],"butusori":[293839],"butuli":[351407,15387]};

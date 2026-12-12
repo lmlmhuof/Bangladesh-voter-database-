@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:pad"]={"pado":[19634,1,367395],"padani":[52236,5,1022]};

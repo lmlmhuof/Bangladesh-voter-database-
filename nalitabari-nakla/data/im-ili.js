@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ili"]={"ilicha":[22086,13150,228879],"ilikohano":[89184],"iliko":[213446,5377,3346],"ilikojano":[223230],"ilisha":[227418],"ilima":[251980],"iliyo":[278750],"ili":[386578,61],"ilija":[387248]};
