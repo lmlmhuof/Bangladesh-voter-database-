@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ibe"]={"ibeno":[304202,135210]};

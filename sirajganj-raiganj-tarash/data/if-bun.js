@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:bun"]={"bunu":[1116],"buneto":[5911,2930],"bunedo":[8709],"buno":[10306,324766],"buna":[149258],"bunari":[169908,111717,4],"buni":[176621],"buniyo":[185444],"bundhoyo":[186921],"bunoyo":[264379],"bunda":[295452,19384,149],"bunde":[316219],"bunoto":[326830],"bunadi":[347642],"bunode":[353132],"bunato":[409984,543],"bundhu":[434333]};

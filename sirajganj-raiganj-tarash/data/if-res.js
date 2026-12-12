@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:res"]={"resatojalo":[234524],"reshajjolo":[242832],"reshado":[325794],"reshadojolo":[325796,26]};

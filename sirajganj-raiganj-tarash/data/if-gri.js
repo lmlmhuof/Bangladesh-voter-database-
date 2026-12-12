@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:gri"]={"gridhari":[7985],"gridhoro":[329549]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:kya"]={"kyalimento":[51858],"kyapreno":[233526,4819,3060,2],"kyapryano":[247443]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:kya"]={"kyameli":[113864],"kyarima":[187976],"kyathi":[191507],"kyainocha":[390205]};

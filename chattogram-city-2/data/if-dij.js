@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:dij"]={"dijendro":[20259,35020,69052,33564,70167,128605,13718,49177,46535],"dijondro":[54897],"dijoyo":[81014],"dijeno":[101195],"dijolalo":[324352,19,14949,3032],"dijendrolalo":[487497]};

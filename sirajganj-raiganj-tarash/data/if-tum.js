@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:tum"]={"tumona":[14676,140,156,17,81,2]};

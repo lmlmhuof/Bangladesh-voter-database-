@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:bem"]={"bemogo":[1274,102281]};

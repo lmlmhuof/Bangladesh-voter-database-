@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:stu"]={"stujo":[55768],"stunti":[83203,41367,80351,3910,2,12555,189301,118775],"sturicho":[274759],"stushotoro":[369316]};

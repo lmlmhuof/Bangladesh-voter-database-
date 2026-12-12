@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:edi"]={"edipo":[304009,1]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:mik"]={"mikailo":[50206],"mikaro":[56269,153900],"mikodaro":[254909],"mikunjo":[514622]};

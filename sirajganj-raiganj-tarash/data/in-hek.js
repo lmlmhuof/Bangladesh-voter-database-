@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:hek"]={"hekomoto":[12309,93228,47008,10377,12116,48144,26528,7597,52213,31662,10269,6066,7945,6876,38510],"hekimo":[140038],"hekomano":[315452],"hekomotullaho":[389075],"hekomudulo":[426605]};

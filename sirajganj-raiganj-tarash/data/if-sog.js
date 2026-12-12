@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:sog"]={"sogiro":[74078],"sogeto":[234298,654],"sogero":[234598],"sogedo":[235099],"sogeno":[238938],"sogora":[246635],"sogesboro":[248179],"sogato":[392926,1994,29855,15294]};

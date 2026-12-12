@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:dep"]={"depuli":[289713,40848]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:lad"]={"ladaro":[17872],"ladu":[213421,40675],"ladeno":[237644,2545],"ladelo":[243480],"lada":[491927]};

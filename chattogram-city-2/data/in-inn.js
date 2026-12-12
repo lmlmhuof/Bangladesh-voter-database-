@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:inn"]={"inna":[267740],"innaho":[305581],"inni":[319656]};

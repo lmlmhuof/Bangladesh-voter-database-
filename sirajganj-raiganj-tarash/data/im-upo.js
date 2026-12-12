@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:upo"]={"uporani":[14906],"upojano":[131976,1,295,1,35709],"uporegiyo":[178320],"uposi":[178438],"upodesho":[205769,549]};

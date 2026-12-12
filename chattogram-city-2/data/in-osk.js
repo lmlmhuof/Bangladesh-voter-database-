@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:osk"]={"oskaro":[163242,325495]};

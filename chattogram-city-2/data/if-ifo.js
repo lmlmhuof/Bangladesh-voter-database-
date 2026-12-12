@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ifo"]={"iforo":[14638],"ifotakharo":[19965],"ifotekharo":[48693,1364,13988,1639,684,1,129414,362,1577,4944,46069,221,25482,874,787,2,79,5441,3821,32667],"ifotekaro":[48747,30442],"ifotikharo":[102272,4439,53,384,56,113580],"ifoteharo":[204376],"ifotekharulo":[308384],"ifotekharuddino":[327616],"ifolo":[463327,702]};

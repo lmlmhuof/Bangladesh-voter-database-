@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:byo"]={"byopari":[84103,113809,112456,109296],"byosu":[263425]};

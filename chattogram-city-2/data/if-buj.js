@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:buj"]={"bujjujo":[27829],"bujorucho":[64421,12256,37112,12024,44301,111531],"bujururo":[65549],"bujoluro":[149001],"bujuruto":[153514],"bujuroto":[197600],"bujuruko":[206174],"bujurucho":[235894],"bujo":[252403],"bujoruko":[268855],"buja":[398970]};

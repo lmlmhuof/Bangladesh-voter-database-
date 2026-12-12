@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:res"]={"reshu":[33717],"resobi":[152081],"reshodo":[201715,22442,19387],"reshono":[233890],"resoto":[253823]};

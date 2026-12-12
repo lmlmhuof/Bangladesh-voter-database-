@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:hak"]={"hakimuno":[179677],"hakima":[203467,1672,64438],"hakitono":[245396],"hakera":[274403],"hakimo":[368714,68222,154]};

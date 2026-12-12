@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:mum"]={"muminulo":[27671],"mumotajo":[30359],"mumotahena":[55633],"mumota":[61228],"mumotahinaho":[107526,162984],"mumotahino":[135019,226424],"mumino":[168499,9088,43950,1464,106640,3356,4760,21127,53266,7906],"mumuru":[168730],"muminuro":[222957],"mumu":[283283,148696],"muminino":[335486]};

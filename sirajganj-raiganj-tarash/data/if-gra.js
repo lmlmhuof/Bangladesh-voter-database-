@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:gra"]={"gramo":[114347,162555],"gramobokhoso":[276945]};

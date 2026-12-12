@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ope"]={"opeyo":[67729,995],"opela":[111705],"opera":[140559]};

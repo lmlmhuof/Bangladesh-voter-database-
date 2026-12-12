@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:uic"]={"uichondro":[51495,1729],"uichupo":[166510,210366],"uichondrbodo":[546974]};

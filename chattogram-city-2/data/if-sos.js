@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:sos"]={"sosolemo":[17332],"soshilo":[22500,152876],"sosodo":[55074],"sostosho":[93890],"sosodaro":[166697],"soseno":[169096],"soshi":[176193],"sostofa":[188345],"sosino":[250183],"sosodhoro":[311072],"soshodhoro":[311713],"soshoda":[360045],"sosholo":[399320],"soselo":[408819],"soshangoko":[474044,1],"soshangokoro":[482703]};

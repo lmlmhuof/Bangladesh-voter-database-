@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:pao"]={"paomocha":[86129,21745,913,45223,1686,18553,112787,1,2,4882,95454],"paomucha":[407320]};

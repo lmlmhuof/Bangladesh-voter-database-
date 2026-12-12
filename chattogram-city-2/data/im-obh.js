@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:obh"]={"obhosairo":[60475],"obhiyo":[83977],"obhirono":[85617,108453],"obhiruno":[115943,28721],"obhi":[119040,130892,232595],"obhilasho":[175861,218129],"obhibhaboko":[222750],"obhijano":[233892,20796],"obhida":[329003],"obhoyo":[368793],"obhilaso":[394105,20185,42264,14150,207,69,12789],"obhita":[534135]};

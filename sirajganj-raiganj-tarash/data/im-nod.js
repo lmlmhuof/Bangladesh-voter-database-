@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:nod"]={"nodori":[127674],"nodi":[188412,152369]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:jur"]={"jurujano":[99920],"jurokudano":[99986],"juratono":[236880],"juroma":[288920],"jurina":[329989],"jurato":[421011],"jura":[431700]};

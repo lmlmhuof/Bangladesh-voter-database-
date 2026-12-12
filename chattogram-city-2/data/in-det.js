@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:det"]={"deti":[36243],"dettoyo":[84144,260173,176]};

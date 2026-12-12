@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:jem"]={"jemi":[3440],"jemola":[48168],"jemela":[136820,218685,175,17921],"jemoni":[160688,15951,401,3],"jemba":[304610,1,491,63841,50462,227,142,128],"jembe":[304677],"jembatuno":[331685],"jembatono":[353037,40368],"jemobatono":[353762],"jemmatuno":[362390],"jemogatono":[362403]};

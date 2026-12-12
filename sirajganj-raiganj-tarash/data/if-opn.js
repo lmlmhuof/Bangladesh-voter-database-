@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:opn"]={"opnishboro":[442642,44,1]};

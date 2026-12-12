@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:dde"]={"ddediso":[509200,578],"ddedriso":[509621]};

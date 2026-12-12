@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:jud"]={"judo":[16688,36569],"juddino":[33225,91730,10070,40797,42343,52147,1865],"judristiro":[50357],"judristi":[210812],"juduro":[267299],"juda":[280683],"judhisti":[351917],"judhisto":[411895]};

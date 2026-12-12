@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:pen"]={"pentu":[45195],"penu":[53900,239132],"penoka":[210830],"peno":[210852]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:nor"]={"norendro":[7740],"norujahano":[11528,344086],"norojahano":[15616,262863,117602],"noro":[75107],"norunnaharo":[154758,11526,115156,30460,57601],"normola":[328302],"norichano":[427457]};

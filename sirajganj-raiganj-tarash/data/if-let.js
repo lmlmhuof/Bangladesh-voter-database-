@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:let"]={"letono":[59883,4828],"leturiyo":[114442]};

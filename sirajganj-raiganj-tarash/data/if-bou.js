@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:bou"]={"bouddino":[11855],"boufo":[21603],"bouddonatho":[28220,209815,143493],"bouddho":[30198,93697,115818,23836,6,53,1,53734,1],"bouddo":[161571,34549,6701],"boulla":[185830],"boudyonatho":[239372,70625],"bouddhonatho":[262376,77092],"boudbonatho":[263162],"bouragi":[269370],"boujobasi":[317396],"boudyo":[369027]};

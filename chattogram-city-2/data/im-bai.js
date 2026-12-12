@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:bai"]={"bailya":[13301,421947,832,4710],"baillya":[103557,71375],"baima":[106148],"bailla":[114767],"bairono":[206913],"baina":[238311],"baituno":[238327,175915,91250],"baino":[272244],"baila":[277838],"baitta":[304125],"baicha":[372090],"baisunnesa":[401511],"baitunuro":[422274],"baile":[522237]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:arc"]={"archona":[195412],"archono":[238903],"archchona":[288723]};

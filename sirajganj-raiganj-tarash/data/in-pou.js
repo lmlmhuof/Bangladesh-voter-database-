@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:pou"]={"poulinuso":[13616],"poushi":[14555],"pousha":[127381],"pousho":[248733,77513],"poushoramo":[259465,34855]};

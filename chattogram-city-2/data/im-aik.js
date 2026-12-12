@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:aik"]={"aika":[73933],"aikunnecha":[517840]};

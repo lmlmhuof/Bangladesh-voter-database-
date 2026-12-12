@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:per"]={"peri":[111736,261420],"pera":[172318],"peroto":[288977],"perera":[508718],"peralo":[511034]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:apn"]={"apneso":[13400],"apnesho":[69931,115830]};

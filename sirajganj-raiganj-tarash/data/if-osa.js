@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:osa"]={"osamano":[229342,45290,107357,34766],"osashi":[239809],"osamono":[363975,79987],"osahako":[440860]};

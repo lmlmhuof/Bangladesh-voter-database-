@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:gai"]={"gaijo":[68440],"gaino":[129443,4228,37797,105218],"gaijuddino":[194082]};

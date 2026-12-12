@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:lip"]={"lipotono":[11580,35553],"lipocharo":[25387],"lipu":[280581],"lipono":[317762]};

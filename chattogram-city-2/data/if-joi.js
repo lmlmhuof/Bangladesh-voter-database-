@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:joi"]={"joino":[73574,164421,204125],"joinono":[95845],"joidulo":[99403,100207,20878,33016,189352],"joidoro":[122514,111414],"joiyo":[137948,253954],"joidi":[216205],"joidhono":[231178],"joidhoro":[242252],"joidaro":[255660],"joitindro":[445974],"joitu":[475332]};

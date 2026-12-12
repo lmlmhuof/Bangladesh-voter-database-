@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ikh"]={"ikhotaruddino":[71995],"ikhotiyo":[72159,39661,203410],"ikhoboro":[107499],"ikhoteyo":[315104,34]};

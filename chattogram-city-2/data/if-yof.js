@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:yof"]={"yofuro":[383010,70768]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:umi"]={"umido":[112535,242812,28775,260,205],"umiro":[437835,3,246]};

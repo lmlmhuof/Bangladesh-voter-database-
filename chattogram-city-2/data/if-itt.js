@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:itt"]={"itteyo":[311430,133]};

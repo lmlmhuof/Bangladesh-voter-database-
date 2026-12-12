@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:dik"]={"dikochanodo":[231884,1,573],"dikochano":[284504],"dikochanono":[284847]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:yot"]={"yoti":[12478,40438,42081,29420,79347,129338,145347,63,2,31225],"yotika":[51807,447979,41],"yotila":[52247,190414],"yotiprobha":[124317],"yotimoyo":[221022],"yotisho":[284711,171492],"yotuna":[321073],"yotora":[334719],"yotuma":[381953,545,740,2,239],"yotindro":[477330],"yotobala":[482695],"yotibala":[541935]};

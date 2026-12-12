@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ini"]={"iniyo":[97614],"ini":[116598],"inino":[337296]};

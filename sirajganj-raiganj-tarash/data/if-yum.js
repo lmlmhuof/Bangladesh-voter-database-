@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:yum"]={"yumolo":[47564,1]};

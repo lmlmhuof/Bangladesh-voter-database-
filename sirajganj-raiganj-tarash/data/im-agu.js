@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:agu"]={"aguno":[144951,65870],"aguni":[169530,403,123585],"agudo":[171235],"aguri":[174378],"agumoni":[181296,82081],"agurobi":[246605]};

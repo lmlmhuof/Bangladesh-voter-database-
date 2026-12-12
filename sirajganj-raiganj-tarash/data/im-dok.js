@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:dok"]={"dokhi":[19014],"dokhe":[23172,138,4,5],"dokhejano":[34109],"dokhoni":[51270],"dokshobala":[66591,196069,6929,66091,70440],"dokshorani":[141993],"doksho":[168570,55033,14296,1612,28556,11609,9373,37782,44507,21614,13017],"dokhila":[179291,485],"dokshina":[263976],"dokoro":[330832],"dokhodeja":[346902]};

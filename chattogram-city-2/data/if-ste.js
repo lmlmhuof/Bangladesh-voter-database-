@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ste"]={"steurenso":[38244],"steuteno":[153255]};
