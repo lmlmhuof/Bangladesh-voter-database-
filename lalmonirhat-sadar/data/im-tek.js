@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:tek"]={"tekobani":[241219,1470]};

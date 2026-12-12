@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:lat"]={"latifono":[20190],"latofuno":[203148]};

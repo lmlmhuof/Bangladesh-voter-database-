@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:tas"]={"tasano":[89021],"taso":[354841]};

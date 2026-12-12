@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:mag"]={"maguri":[2680],"magoferato":[281561,140],"maghui":[301390]};

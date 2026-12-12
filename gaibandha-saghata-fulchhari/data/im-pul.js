@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:pul"]={"pulopomo":[54718],"pulomuli":[117126],"pulo":[125020,100892],"puloki":[169006,184674],"pulomoti":[266317],"puli":[283885],"pulani":[295784]};

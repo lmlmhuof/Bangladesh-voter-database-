@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:fay"]={"fayo":[18568,120857,50648,105,66040,2908]};

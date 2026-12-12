@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:nut"]={"nutofuno":[147912],"nutofulo":[154491],"nutofunna":[181753],"nutulo":[195950],"nutofa":[271341],"nutima":[346137],"nutono":[378297]};

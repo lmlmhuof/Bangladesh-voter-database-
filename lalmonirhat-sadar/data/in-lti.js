@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:lti"]={"ltino":[106555]};

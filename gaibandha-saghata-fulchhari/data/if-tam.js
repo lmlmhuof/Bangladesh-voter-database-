@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:tam"]={"tamiro":[18105],"tamejo":[129346],"tamumiyo":[143902],"tamijo":[272992],"tamosero":[286214],"tamojero":[320927],"tamulya":[332032],"tambuli":[357182]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:fes"]={"fesoku":[23476,5307,854,64302],"fesokuto":[38694],"feshoku":[43628],"feshokura":[75561],"fesoka":[285966]};

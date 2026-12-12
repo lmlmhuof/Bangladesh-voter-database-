@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:dok"]={"doksho":[41410,147122,15131,73169,17907,2345,56,1143],"dokani":[74309],"dokhina":[151473,873,213427],"dokshomoyo":[284539],"dokshobala":[297096],"dokshorani":[306523]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ghe"]={"ghechu":[3858,80692,6742,2385],"gherokatu":[13220],"ghena":[99127],"gheru":[135527],"ghetu":[137263,7199,11040],"ghenggaru":[147021],"ghengogaru":[154770],"gherogheru":[157763],"ghechulo":[168268],"ghengoraro":[220684],"ghengotu":[283489],"ghengogaro":[290444]};

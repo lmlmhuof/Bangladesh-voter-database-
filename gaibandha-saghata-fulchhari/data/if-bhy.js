@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:bhy"]={"bhyata":[240043,670,18]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:gid"]={"gido":[70008,121524]};

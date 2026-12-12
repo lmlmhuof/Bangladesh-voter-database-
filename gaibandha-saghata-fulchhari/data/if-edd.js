@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:edd"]={"eddaso":[264639,825,12]};

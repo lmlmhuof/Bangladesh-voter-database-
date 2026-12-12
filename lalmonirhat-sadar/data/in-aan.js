@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:aan"]={"aanokhi":[50963,112523,10501]};

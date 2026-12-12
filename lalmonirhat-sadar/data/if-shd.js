@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:shd"]={"shdolo":[97707,35271,82270]};

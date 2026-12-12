@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:baj"]={"bajoforo":[101402,66671],"bajoporo":[168998]};

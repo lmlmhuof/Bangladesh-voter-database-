@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:dam"]={"damoyo":[136723,83],"damo":[221197,37428,42004]};

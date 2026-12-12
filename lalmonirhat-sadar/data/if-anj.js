@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:anj"]={"anjumano":[3364,24362,276110],"anju":[24278,197178,3710,323,73013],"anjurulo":[123383],"anjono":[188541]};

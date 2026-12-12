@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:rig"]={"righiyo":[300576,1]};

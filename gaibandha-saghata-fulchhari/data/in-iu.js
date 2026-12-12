@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:iu"]={"iu":[95980,49,82979,31680,92594]};

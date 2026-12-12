@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:go"]={"go":[111341,1,22050,28652]};

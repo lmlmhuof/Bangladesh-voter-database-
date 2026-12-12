@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:kuk"]={"kukileshboro":[16705,446,35172,20133,95910,38816,14063,78100,4190],"kukilo":[62110,51,2989,27248,34352,3,9638,782,398,41512,5,114,95058,28673,11],"kukelerosboro":[167315],"kukora":[170872],"kukilesboro":[178508],"kukaro":[200293],"kukeleshboro":[227440],"kukila":[277332]};

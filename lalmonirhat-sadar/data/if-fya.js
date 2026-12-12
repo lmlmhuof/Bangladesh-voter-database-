@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:fya"]={"fyasoku":[53984],"fyaktori":[61088],"fyaladdi":[115466],"fyakosu":[269035]};

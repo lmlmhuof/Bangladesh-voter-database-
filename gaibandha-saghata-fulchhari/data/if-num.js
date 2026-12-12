@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:num"]={"numula":[6560],"numohammado":[21773],"numu":[76906,80164],"numuro":[101215,57692,28547,3454],"numiruddino":[149363],"numiro":[280025]};

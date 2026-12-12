@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:pak"]={"pakoyo":[47143,136234],"pakhi":[80100],"pakiyo":[283456]};

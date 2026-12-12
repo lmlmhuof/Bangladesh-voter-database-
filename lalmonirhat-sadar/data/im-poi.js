@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:poi"]={"poimono":[3629,1037,72384,64723,128971,3046,31880],"poibono":[3781],"poirono":[4827],"poiyo":[10311,137532],"poima":[11689,142,39358,833,134342],"poiroma":[21592],"poilo":[151688],"poirolo":[183000]};

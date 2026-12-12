@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:tep"]={"tepodo":[14996,50275],"tepu":[42367,81631,30045],"tepomoyo":[79293],"tepuramo":[229783]};

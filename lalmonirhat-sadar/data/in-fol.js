@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:fol"]={"folo":[4861,6504,19794,4441,393,10313,8878,3793,23304,159163],"folila":[22641],"foleshbori":[72052,85561],"folodhoro":[80269],"foloti":[138323]};

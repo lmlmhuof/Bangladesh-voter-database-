@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:res"]={"resharoto":[41373],"resadulo":[311995]};

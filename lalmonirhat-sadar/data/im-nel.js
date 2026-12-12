@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:nel"]={"neloli":[9989,1],"nelochani":[63292,4921,4531,2,30568,73,73150,41467,41],"nelochari":[63556],"nelochanibormono":[71643],"nelomoyo":[89279],"nelona":[97676],"nelo":[193068,54677]};

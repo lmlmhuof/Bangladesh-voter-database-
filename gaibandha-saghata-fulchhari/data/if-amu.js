@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:amu"]={"amubo":[18825],"amuro":[34057,35472,229846],"amuruddino":[89295],"amurulo":[224150],"amu":[235930,140090],"amuddino":[288505],"amulo":[313476,13788]};

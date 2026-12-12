@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:tuk"]={"tukolirani":[2785],"tuki":[2849,145348,103585,16674,61],"tukosi":[9454,18639,3339,98,407,1194,4048,1],"tukomi":[33141],"tukila":[69519],"tukoni":[90600],"tukimono":[143192],"tuku":[221197]};

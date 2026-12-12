@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:lic"]={"lichu":[13627,289526,12]};

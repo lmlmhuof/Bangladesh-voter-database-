@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:bar"]={"barono":[2784],"bara":[19118,12756,19606,10519,1290,1143,130,215,22832,45170,776,83900,86541],"barni":[63908,16197,536],"baroti":[70057],"baruna":[79732],"bareka":[172649],"barimono":[199144],"bareyo":[200310],"baro":[207120],"barochani":[253757],"barchcha":[262830],"barijano":[277404],"bari":[284152],"barubala":[301554]};

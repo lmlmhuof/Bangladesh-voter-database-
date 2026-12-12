@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:adi"]={"adi":[55352,34885,145866,23145],"adibulla":[131553],"adimo":[144700],"adibullaho":[214693],"adiboulla":[279400],"adiyo":[296215],"adilo":[309579],"adibulya":[358419],"adisti":[360477],"adiro":[364419]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:and"]={"andai":[13192,662,51855],"andaru":[52988,73317,115153],"andharu":[168006],"andarimoyo":[228939],"andesori":[265478]};

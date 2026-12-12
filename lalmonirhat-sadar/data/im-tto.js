@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:tto"]={"ttoshona":[28100],"ttosona":[28129,137239,86394],"ttolema":[28536],"tto":[40205],"ttobeda":[54706],"ttopena":[57431,343],"ttobejono":[57690],"ttokimono":[97384],"ttochimono":[159990],"ttomina":[216174],"ttohijono":[253022],"ttochima":[254063],"ttoyo":[258615],"ttofa":[278179],"ttochirono":[296802],"ttomejono":[301284]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ipi"]={"ipiyo":[94764,165003],"ipino":[199609]};

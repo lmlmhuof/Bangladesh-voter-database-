@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ong"]={"onggorani":[37124],"ongokono":[44058,50932],"onggobala":[86245],"ongoguni":[86358],"ongogona":[162645],"ongogu":[179662,193150],"onggo":[194017],"onggoni":[211706,115856],"ongkita":[215904,112478],"ongokuro":[229318],"ongogo":[229697],"onggolota":[230826],"onggu":[237799],"ongguni":[247813],"ongogi":[378249]};

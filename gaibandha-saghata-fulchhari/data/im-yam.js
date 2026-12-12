@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:yam"]={"yamini":[28655,70416,55298,49251,91844,46222],"yamirono":[70344]};

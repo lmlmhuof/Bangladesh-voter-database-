@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ifr"]={"ifroimo":[289270]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:gok"]={"gokirono":[164592,71276,114936],"gokurono":[164792,43095,2,74606],"gokhirono":[177899,172999],"gokholi":[239875]};

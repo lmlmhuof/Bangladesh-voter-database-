@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:inj"]={"injilo":[6524,45,73604,42310,7168,215828,4],"injino":[100594],"injaro":[213694,2],"injalo":[357507,2,2,1,1]};

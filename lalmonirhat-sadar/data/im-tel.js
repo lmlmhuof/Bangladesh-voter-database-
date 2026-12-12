@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:tel"]={"telejono":[14787],"telomoi":[33426],"telogachi":[64456],"telogani":[64786],"teleyo":[276032],"telejano":[301217]};

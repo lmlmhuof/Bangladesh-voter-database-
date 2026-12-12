@@ -1,0 +1,1 @@
+window.__detchunk=window.__detchunk||{};window.__detchunk["2012"]="eNrt1zEKwkAUhOE6niIHCNh4QIO1pSha2MhsKhErbfQqcxTfLthoYWw0gb9Zkt0XvmEIhFhrp4V1te5W5zSvrJVTa52tm7Up676pnxuxHvNknj+VB/N5HF8sxdanyWo2MSgoKCgoKCgoKCgoKCjoyFBaB/3x+9UDoXhQUFBQUFBQUFDQN3RXrg9OyziavtxTN3/VoKCgoKCgoF+i2xiqh/WJJ9JII9EDkYhEpKFFog7q+FukBwA1qYc=";

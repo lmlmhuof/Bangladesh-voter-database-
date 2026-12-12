@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:kya"]={"kyamejono":[3955,13463,5710,1,148018,86549],"kyatokyati":[18286],"kyachuyo":[102961],"kyachali":[127976,44693],"kyatho":[136097],"kyadoro":[158057],"kyati":[185952],"kyalani":[204262,41689],"kyato":[204269,23591],"kyamobhano":[213282],"kyashobhano":[213598],"kyaro":[223296],"kyabotojono":[248303],"kyatoketi":[298916]};

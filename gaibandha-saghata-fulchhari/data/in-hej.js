@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:hej"]={"heju":[36205],"hejatono":[80143],"hejoratulo":[333658]};

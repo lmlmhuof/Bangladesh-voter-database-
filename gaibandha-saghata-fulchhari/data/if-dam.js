@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:dam"]={"damejo":[3796],"damulla":[29232,41413,99502,166641,601],"damochedo":[30648],"damuro":[35814],"damulya":[57197,309,384,23324,223646,71203],"damosero":[67313],"damo":[103253,2509,111492,52113,11915],"damicho":[132207],"damajo":[172977],"damu":[237307,90817],"damokudaro":[267464],"damuliyo":[312380]};

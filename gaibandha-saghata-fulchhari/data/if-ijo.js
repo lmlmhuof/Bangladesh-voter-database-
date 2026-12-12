@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ijo"]={"ijo":[19457,34252,139203,7931,561,99910],"ijoto":[33006,121595],"ijojako":[99797],"ijoro":[162167],"ijojjoto":[183261],"ijoroto":[200118,30340],"ijoharo":[226967,49884],"ijohako":[236265],"ijomadulo":[320379],"ijobo":[332014],"ijotoali":[346561]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:dop"]={"dopuro":[3760,45003,1233],"dopiro":[48762,181372],"dopero":[89724,1],"doporoto":[189482],"doporo":[194765],"doptomano":[230502]};

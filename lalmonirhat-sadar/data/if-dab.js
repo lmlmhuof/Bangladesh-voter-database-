@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:dab"]={"dabolu":[22908,79935,58534,136607],"dabiyo":[44248],"dabaru":[56471],"dabejo":[176960,120375],"dabu":[196456,13942,20166],"dabolaho":[220819]};

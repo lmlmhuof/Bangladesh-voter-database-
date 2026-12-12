@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:faj"]={"fajilo":[1916,31729,25351,41787,108,24,212697],"fajimo":[106174],"fajo":[152142,191689],"fajolulo":[156604],"fajirono":[220643],"faju":[233010,645],"fajajjamano":[328012],"fajimuddino":[330412],"fajelo":[365654]};

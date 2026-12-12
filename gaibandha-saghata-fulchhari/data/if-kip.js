@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:kip"]={"kipato":[194975,11435,73,53241,72398],"kipedo":[362999]};

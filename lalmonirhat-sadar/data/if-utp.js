@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:utp"]={"utpolo":[296399,11081]};

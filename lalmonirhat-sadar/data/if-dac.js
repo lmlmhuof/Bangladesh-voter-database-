@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:dac"]={"dachi":[134177],"dachero":[198903,2,1640,62424,27544,6376]};

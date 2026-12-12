@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:get"]={"getoyo":[317108]};

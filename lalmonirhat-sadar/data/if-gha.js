@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:gha"]={"ghatiyo":[28165,19620,6113,139168,1252,969,2571,964],"ghayo":[216803,385],"ghauyo":[296619,8]};

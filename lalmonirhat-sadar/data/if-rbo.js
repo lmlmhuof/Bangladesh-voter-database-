@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:rbo"]={"rbomono":[12322,369,59784,16717,50118,44358]};

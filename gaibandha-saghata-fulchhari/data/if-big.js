@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:big"]={"bigochano":[1022],"biguramo":[281558,2911],"bigana":[281807],"bigu":[284470],"bigabi":[285279],"bigona":[292575],"bigani":[327967]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:bej"]={"bejendro":[38450,39105,216347],"bejeno":[38472,225227],"bejaro":[85452],"bejeshoro":[95709],"bejendronatho":[315083]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:osi"]={"osiyo":[74245,23879],"osiro":[74628,134799],"osi":[115292,58400,3550,32988,56044],"osimamudo":[116612],"osiko":[168388],"osiuro":[201302],"osimo":[250498,41619,73,53],"osiujjamano":[257094],"osito":[262944]};

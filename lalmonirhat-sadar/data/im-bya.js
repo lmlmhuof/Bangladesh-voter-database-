@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:bya"]={"byati":[70037],"byanarji":[108759,62130,92990,133,2826,148,143,25346],"byangomoyo":[114124],"byanjo":[114125],"byapari":[130535,149130]};

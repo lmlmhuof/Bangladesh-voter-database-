@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:est"]={"estabo":[36728],"estehamo":[42915],"estano":[159534],"esta":[185535,15],"esto":[291015],"estajo":[297005]};

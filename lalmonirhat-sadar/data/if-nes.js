@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:nes"]={"nesabo":[55296,100866,45070],"nesaruddino":[95737],"nesa":[112128],"neshomotullaho":[131655],"neshofoto":[151949]};

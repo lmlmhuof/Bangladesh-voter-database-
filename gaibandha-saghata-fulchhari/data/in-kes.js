@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:kes"]={"keshomoti":[18601,188],"kesto":[32064],"keshobo":[32074,185470,119555,3704,18882],"keshorani":[49077],"keshochondro":[82291],"keshomoto":[103522,10045,6954],"keshero":[104604],"kesomoto":[108851,11973],"kesho":[184931,114452,44510],"keshiyo":[237004],"keshorobi":[259679],"keshobi":[317182]};

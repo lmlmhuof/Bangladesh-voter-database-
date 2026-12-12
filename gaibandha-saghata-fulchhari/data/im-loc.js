@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:loc"]={"lochomoni":[92987,2],"lochomi":[97816,1000,2]};

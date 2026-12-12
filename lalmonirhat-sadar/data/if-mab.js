@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:mab"]={"mabiyo":[51963],"mabudo":[54795,526,2868,123,11775,232484],"mabejo":[57797,4093],"mabegomomudo":[86255],"mabudulo":[235550]};

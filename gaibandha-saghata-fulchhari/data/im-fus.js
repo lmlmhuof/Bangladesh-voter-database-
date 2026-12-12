@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:fus"]={"fuso":[77049],"fusosheto":[183740],"fusosali":[297231],"fusalo":[337492]};

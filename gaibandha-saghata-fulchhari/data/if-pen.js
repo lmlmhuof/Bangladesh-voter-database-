@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:pen"]={"penesho":[40906,109575],"penu":[112873,180182,2510],"peneka":[151001]};

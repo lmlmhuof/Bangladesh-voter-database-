@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ken"]={"kenu":[9297,336582],"kendalu":[98094,37395,26654,24961,153690,21,14229],"kendaru":[98790,74135],"kenodalu":[162021],"kento":[178187],"kenojalu":[183695],"kenda":[186813],"kendola":[218658],"kenchayo":[227073],"kenojule":[234044],"keno":[250398],"kenojulo":[251785],"kenuramo":[296812]};

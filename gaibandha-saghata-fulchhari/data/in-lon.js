@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:lon"]={"longoku":[34882],"longokoramo":[87337]};

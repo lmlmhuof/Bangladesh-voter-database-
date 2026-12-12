@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:deu"]={"deuki":[282220],"deuyo":[348877,1,1,387,1078]};

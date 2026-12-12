@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:pok"]={"poka":[85699],"pokoro":[269698,60657,2,3901],"pokora":[342678,1658]};

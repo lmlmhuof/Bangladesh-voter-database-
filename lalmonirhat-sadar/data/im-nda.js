@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:nda"]={"ndanochono":[7669],"ndapi":[25709,246436,33293],"ndamo":[163889],"ndangolo":[199663],"ndamola":[212823],"ndanoda":[215931],"ndado":[227245],"ndalochai":[238184,1741],"ndamolota":[239996],"ndamamoi":[295361],"ndama":[299557]};

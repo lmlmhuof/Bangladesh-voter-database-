@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:nep"]={"nepurojano":[16211],"nepali":[30291,226215],"nepashi":[48121,16081,86338],"nepasi":[50684,48101,43461,9653,112928,41718],"nepeno":[148007],"nepa":[227224,74508],"nepo":[236436]};

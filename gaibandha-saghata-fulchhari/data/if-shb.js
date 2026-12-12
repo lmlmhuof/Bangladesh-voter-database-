@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:shb"]={"shboshodhoro":[52847,3,283354,284],"shboshi":[76306],"shboro":[153240],"shboshbodhoro":[192654],"shborbeshboro":[228611],"shboroto":[314671],"shborbeshoro":[314701],"shbosho":[335392]};

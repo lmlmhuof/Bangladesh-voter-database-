@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:uch"]={"uchchodhi":[31395],"uchima":[35780],"uchiyo":[48938],"uchchobi":[61828,172,3799,2131,273,2443,1,319,3735,13490],"uchoma":[84992,39777,125],"uchcha":[88140],"uchimono":[148321,120818],"uchiruno":[300242]};
