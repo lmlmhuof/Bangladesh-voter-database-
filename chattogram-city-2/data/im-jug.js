@@ -1,1 +1,1 @@
-window.__idx=window.__idx||{};window.__idx["m:jug"]={"jugo":[50489,230854],"jugolo":[64509],"jugona":[86911],"jugola":[86912],"jugomaroyo":[154129],"jugobala":[281344],"juguro":[295934]};
+window.__idx=window.__idx||{};window.__idx["m:jug"]={"jugo":[50489,230973],"jugolo":[64509],"jugona":[86911],"jugola":[86912],"jugomaroyo":[154129],"jugobala":[281463],"juguro":[296203]};

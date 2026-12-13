@@ -1,1 +1,1 @@
-window.__idx=window.__idx||{};window.__idx["f:yoy"]={"yoyo":[284471,223822]};
+window.__idx=window.__idx||{};window.__idx["f:yoy"]={"yoyo":[284635,223658]};

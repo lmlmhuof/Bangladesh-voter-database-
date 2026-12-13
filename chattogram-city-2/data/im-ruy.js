@@ -1,1 +1,1 @@
-window.__idx=window.__idx||{};window.__idx["m:ruy"]={"ruyo":[225339,83544]};
+window.__idx=window.__idx||{};window.__idx["m:ruy"]={"ruyo":[225339,84008]};

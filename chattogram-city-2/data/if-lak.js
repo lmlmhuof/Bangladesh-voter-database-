@@ -1,1 +1,1 @@
-window.__idx=window.__idx||{};window.__idx["f:lak"]={"lakosu":[200738,16644],"lakochu":[227824],"laki":[294090,109,257935]};
+window.__idx=window.__idx||{};window.__idx["f:lak"]={"lakosu":[200738,16644],"lakochu":[227824],"laki":[294344,109,257681]};

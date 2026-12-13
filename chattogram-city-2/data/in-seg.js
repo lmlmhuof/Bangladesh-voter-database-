@@ -1,1 +1,1 @@
-window.__idx=window.__idx||{};window.__idx["n:seg"]={"segupta":[24188,47959,51659,59966],"segufa":[26821,37298,15882,796,201590,122441,103786],"segufota":[289750],"segufta":[316886],"seguno":[457568,27458]};
+window.__idx=window.__idx||{};window.__idx["n:seg"]={"segupta":[24188,47959,51659,59966],"segufa":[26821,37298,15882,796,201724,122307,103786],"segufota":[289989],"segufta":[317453],"seguno":[457568,27458]};

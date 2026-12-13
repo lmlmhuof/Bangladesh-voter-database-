@@ -1,1 +1,1 @@
-window.__idx=window.__idx||{};window.__idx["f:mya"]={"myalokamo":[53405],"myanosono":[299278],"myanejaro":[357859]};
+window.__idx=window.__idx||{};window.__idx["f:mya"]={"myalokamo":[53405],"myanosono":[299592],"myanejaro":[357859]};

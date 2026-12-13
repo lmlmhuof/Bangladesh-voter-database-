@@ -1,1 +1,1 @@
-window.__idx=window.__idx||{};window.__idx["f:buf"]={"bufa":[95863,204998],"bufojolo":[121793,99541]};
+window.__idx=window.__idx||{};window.__idx["f:buf"]={"bufa":[95863,205357],"bufojolo":[121793,99541]};

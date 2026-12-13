@@ -1,1 +1,1 @@
-window.__idx=window.__idx||{};window.__idx["f:tta"]={"ttacharyyo":[220812,197711],"ttaro":[296185]};
+window.__idx=window.__idx||{};window.__idx["f:tta"]={"ttacharyyo":[220812,197711],"ttaro":[296454]};

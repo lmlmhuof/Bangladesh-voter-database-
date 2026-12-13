@@ -1,1 +1,1 @@
-window.__idx=window.__idx||{};window.__idx["n:nuk"]={"nukaido":[298065],"nuka":[543017]};
+window.__idx=window.__idx||{};window.__idx["n:nuk"]={"nukaido":[298334],"nuka":[543017]};

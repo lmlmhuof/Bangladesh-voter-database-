@@ -1,1 +1,1 @@
-window.__idx=window.__idx||{};window.__idx["m:poy"]={"poyo":[106026,39688,146039]};
+window.__idx=window.__idx||{};window.__idx["m:poy"]={"poyo":[106026,39688,146293]};

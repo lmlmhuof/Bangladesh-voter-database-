@@ -1,1 +1,1 @@
-window.__idx=window.__idx||{};window.__idx["n:obu"]={"obujo":[51800,317852],"obulo":[291713],"oburo":[291987]};
+window.__idx=window.__idx||{};window.__idx["n:obu"]={"obujo":[51800,317852],"obulo":[291967],"oburo":[292241]};

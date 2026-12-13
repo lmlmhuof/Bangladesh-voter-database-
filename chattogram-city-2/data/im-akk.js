@@ -1,1 +1,1 @@
-window.__idx=window.__idx||{};window.__idx["m:akk"]={"akkuruno":[91283],"akkuraro":[312322]};
+window.__idx=window.__idx||{};window.__idx["m:akk"]={"akkuruno":[91283],"akkuraro":[312829]};

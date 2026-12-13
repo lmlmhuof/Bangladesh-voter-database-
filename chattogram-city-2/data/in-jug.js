@@ -1,1 +1,1 @@
-window.__idx=window.__idx||{};window.__idx["n:jug"]={"jugolo":[88034,195238]};
+window.__idx=window.__idx||{};window.__idx["n:jug"]={"jugolo":[88034,195387]};

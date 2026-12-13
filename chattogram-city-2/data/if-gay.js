@@ -1,1 +1,1 @@
-window.__idx=window.__idx||{};window.__idx["f:gay"]={"gayo":[148656,175242]};
+window.__idx=window.__idx||{};window.__idx["f:gay"]={"gayo":[148656,175970]};

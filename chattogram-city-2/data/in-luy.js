@@ -1,1 +1,1 @@
-window.__idx=window.__idx||{};window.__idx["n:luy"]={"luyotofunnecha":[302562]};
+window.__idx=window.__idx||{};window.__idx["n:luy"]={"luyotofunnecha":[302966]};

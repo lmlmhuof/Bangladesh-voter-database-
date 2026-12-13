@@ -1,1 +1,1 @@
-window.__idx=window.__idx||{};window.__idx["f:rif"]={"rifoko":[48604,60759],"rifato":[66652,221506]};
+window.__idx=window.__idx||{};window.__idx["f:rif"]={"rifoko":[48604,60759],"rifato":[66652,221730]};

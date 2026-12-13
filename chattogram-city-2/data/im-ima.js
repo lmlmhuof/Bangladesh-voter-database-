@@ -1,1 +1,1 @@
-window.__idx=window.__idx||{};window.__idx["m:ima"]={"imamo":[64170,224997,35589,136791],"imano":[186863,888,98527,142664,42554],"imatuno":[248591,488],"imamojano":[288634],"imanojano":[292091]};
+window.__idx=window.__idx||{};window.__idx["m:ima"]={"imamo":[64170,225236,36105,136036],"imano":[186863,888,98751,142440,42554],"imatuno":[248591,488],"imamojano":[288873],"imanojano":[292345]};

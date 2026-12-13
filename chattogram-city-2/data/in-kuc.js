@@ -1,1 +1,1 @@
-window.__idx=window.__idx||{};window.__idx["n:kuc"]={"kuchumo":[328999]};
+window.__idx=window.__idx||{};window.__idx["n:kuc"]={"kuchumo":[329813]};

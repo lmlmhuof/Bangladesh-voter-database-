@@ -1,1 +1,1 @@
-window.__idx=window.__idx||{};window.__idx["f:lip"]={"lipu":[328535],"lipotono":[398245]};
+window.__idx=window.__idx||{};window.__idx["f:lip"]={"lipu":[329335],"lipotono":[398245]};

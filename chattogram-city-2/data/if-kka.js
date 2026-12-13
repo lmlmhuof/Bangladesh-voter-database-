@@ -1,1 +1,1 @@
-window.__idx=window.__idx||{};window.__idx["f:kka"]={"kkari":[310082]};
+window.__idx=window.__idx||{};window.__idx["f:kka"]={"kkari":[310560]};

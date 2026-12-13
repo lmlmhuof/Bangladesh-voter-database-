@@ -1,1 +1,1 @@
-window.__idx=window.__idx||{};window.__idx["m:mug"]={"mugoro":[325940]};
+window.__idx=window.__idx||{};window.__idx["m:mug"]={"mugoro":[326710]};

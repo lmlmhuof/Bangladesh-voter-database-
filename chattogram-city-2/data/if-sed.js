@@ -1,1 +1,1 @@
-window.__idx=window.__idx||{};window.__idx["f:sed"]={"sedriko":[52909],"sedeko":[326630]};
+window.__idx=window.__idx||{};window.__idx["f:sed"]={"sedriko":[52909],"sedeko":[327415]};

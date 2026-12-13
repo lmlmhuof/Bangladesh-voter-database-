@@ -1,1 +1,1 @@
-window.__idx=window.__idx||{};window.__idx["m:mib"]={"mibola":[294606]};
+window.__idx=window.__idx||{};window.__idx["m:mib"]={"mibola":[294875]};

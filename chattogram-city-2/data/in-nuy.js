@@ -1,1 +1,1 @@
-window.__idx=window.__idx||{};window.__idx["n:nuy"]={"nuyo":[123763,1,174405]};
+window.__idx=window.__idx||{};window.__idx["n:nuy"]={"nuyo":[123763,1,174674]};

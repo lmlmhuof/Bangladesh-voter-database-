@@ -1,1 +1,1 @@
-window.__idx=window.__idx||{};window.__idx["n:bkk"]={"bkkorosiddiko":[220389],"bkkoro":[284304,255388]};
+window.__idx=window.__idx||{};window.__idx["n:bkk"]={"bkkorosiddiko":[220389],"bkkoro":[284453,255239]};

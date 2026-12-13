@@ -1,1 +1,1 @@
-window.__idx=window.__idx||{};window.__idx["m:pam"]={"pambiyo":[95330],"pampi":[183832],"pamo":[288896],"pama":[376223,1]};
+window.__idx=window.__idx||{};window.__idx["m:pam"]={"pambiyo":[95330],"pampi":[183832],"pamo":[289135],"pama":[376223,1]};

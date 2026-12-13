@@ -1,1 +1,1 @@
-window.__idx=window.__idx||{};window.__idx["m:uju"]={"ujubi":[286673,654,1767]};
+window.__idx=window.__idx||{};window.__idx["m:uju"]={"ujubi":[286897,654,1782]};

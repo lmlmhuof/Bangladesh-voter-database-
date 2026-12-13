@@ -1,1 +1,1 @@
-window.__idx=window.__idx||{};window.__idx["n:khi"]={"khiyo":[35204,64642,5156,64013],"khijiro":[172850,144574,80306],"khisa":[220068,768],"khituno":[311900]};
+window.__idx=window.__idx||{};window.__idx["n:khi"]={"khiyo":[35204,64642,5156,64013],"khijiro":[172850,145156,79724],"khisa":[220068,768],"khituno":[312392]};

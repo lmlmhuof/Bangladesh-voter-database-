@@ -1,1 +1,1 @@
-window.__idx=window.__idx||{};window.__idx["m:nua"]={"nuanggijo":[330440]};
+window.__idx=window.__idx||{};window.__idx["m:nua"]={"nuanggijo":[331298]};

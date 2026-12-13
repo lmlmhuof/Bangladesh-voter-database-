@@ -1,1 +1,1 @@
-window.__idx=window.__idx||{};window.__idx["f:rui"]={"ruilapru":[260509],"rui":[317899,141195]};
+window.__idx=window.__idx||{};window.__idx["f:rui"]={"ruilapru":[260509],"rui":[318481,140613]};

@@ -1,1 +1,1 @@
-window.__idx=window.__idx||{};window.__idx["n:dij"]={"dijono":[165684,378228],"dijolalo":[324204],"dijeno":[367350]};
+window.__idx=window.__idx||{};window.__idx["n:dij"]={"dijono":[165684,378228],"dijolalo":[324944],"dijeno":[367350]};

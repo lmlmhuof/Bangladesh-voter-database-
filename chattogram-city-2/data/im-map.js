@@ -1,1 +1,1 @@
-window.__idx=window.__idx||{};window.__idx["m:map"]={"mapuja":[146991],"mapula":[284602]};
+window.__idx=window.__idx||{};window.__idx["m:map"]={"mapuja":[146991],"mapula":[284766]};

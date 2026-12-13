@@ -1,1 +1,1 @@
-window.__idx=window.__idx||{};window.__idx["f:nao"]={"naosha":[169237],"naoshado":[280181,39607],"naoyo":[424584,20978,10259]};
+window.__idx=window.__idx||{};window.__idx["f:nao"]={"naosha":[169237],"naoshado":[280210,40175],"naoyo":[424584,20978,10259]};
